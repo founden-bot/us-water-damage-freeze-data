@@ -1,14 +1,14 @@
-# US Water Damage, Hard-Freeze Pipe Risk, and FEMA Flood Claims Dataset (269 Cities, 51 States)
+# US Water Damage, Hard-Freeze Pipe Risk, and FEMA Flood Claims Dataset (1,606 Cities, 51 States)
 
 Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://waterdamagerepair.now/), combining federal climate normals, housing age, regional price levels, and flood insurance payout records across the United States.
 
 - **Interactive Restoration Cost Calculator:** [waterdamagerepair.now/calculator](https://waterdamagerepair.now/calculator)
-- **269-City Frozen & Burst Pipe Risk Database:** [waterdamagerepair.now/frozen-pipes](https://waterdamagerepair.now/frozen-pipes)
+- **1,606-City Frozen & Burst Pipe Risk Database:** [waterdamagerepair.now/frozen-pipes](https://waterdamagerepair.now/frozen-pipes)
 - **Archived Zenodo DOI:** [10.5281/zenodo.24709981](https://doi.org/10.5281/zenodo.24709981)
 
 ## Files in this Repository
 
-1. `data/us-cities-hard-freeze-pipe-risk.csv` (269 rows): Every US city of 100,000+ residents (Census Vintage 2024) with NOAA NCEI 1991-2020 U.S. Climate Normals (average nights/year below 32F, 20F, 10F, and 0F; median first and last 20F hard-freeze dates), Census ACS 2020-2024 housing age and home value, and BEA 2024 Regional Price Parities (RPP) cost multipliers.
+1. `data/us-cities-hard-freeze-pipe-risk.csv` (1,606 rows): Every US city and town of 25,000+ residents (Census Vintage 2024) with NOAA NCEI 1991-2020 U.S. Climate Normals (average nights/year below 32F, 20F, 10F, and 0F; median first and last 20F hard-freeze dates), Census ACS 2020-2024 housing age and home value, and BEA 2024 Regional Price Parities (RPP) cost multipliers.
 2. `data/us-states-fema-flood-claims.csv` (51 rows): State-level OpenFEMA National Flood Insurance Program (NFIP) redacted claim counts, cumulative and 10-year paid totals, median claim payout, active flood policies, and FEMA water and winter disaster declarations since 2000.
 
 ## Top 20 US Cities by Annual Hard-Freeze Nights (<= 20F)
@@ -17,26 +17,26 @@ Pipes in unheated spaces face elevated freeze and burst risk below 20F outdoor t
 
 | City | Population (2024) | Nights <= 20F / yr | Typical 20F Season | Median Year Built | Homes Pre-1970 | BEA RPP (US=100) |
 | --- | ---: | ---: | --- | ---: | ---: | ---: |
-| [Fargo, ND](https://waterdamagerepair.now/water-damage-restoration/fargo-nd) | 136,285 | 107.6 | 10-31 to 04-11 | 1991 | 24% | 90.9 |
-| [Sioux Falls, SD](https://waterdamagerepair.now/water-damage-restoration/sioux-falls-sd) | 209,289 | 90.4 | 11-04 to 04-04 | 1993 | 25% | 90.6 |
-| [Rochester, MN](https://waterdamagerepair.now/water-damage-restoration/rochester-mn) | 123,624 | 86.4 | 11-05 to 04-02 | 1989 | 29% | 90.8 |
-| [Pueblo, CO](https://waterdamagerepair.now/water-damage-restoration/pueblo-co) | 111,166 | 84.1 | 11-04 to 03-27 | 1965 | 55% | 91.8 |
-| [Minneapolis, MN](https://waterdamagerepair.now/water-damage-restoration/minneapolis-mn) | 428,579 | 81.8 | 11-13 to 03-29 | 1951 | 64% | 104.8 |
-| [St. Paul, MN](https://waterdamagerepair.now/water-damage-restoration/saint-paul-mn) | 307,465 | 80.5 | 11-12 to 03-28 | 1952 | 68% | 104.8 |
-| [Green Bay, WI](https://waterdamagerepair.now/water-damage-restoration/green-bay-wi) | 106,311 | 76.1 | 11-17 to 03-29 | 1971 | 48% | 93.1 |
-| [Madison, WI](https://waterdamagerepair.now/water-damage-restoration/madison-wi) | 285,300 | 71.4 | 11-13 to 03-30 | 1980 | 38% | 97.3 |
-| [Lincoln, NE](https://waterdamagerepair.now/water-damage-restoration/lincoln-ne) | 300,619 | 68.7 | 11-08 to 03-27 | 1982 | 34% | 91.6 |
-| [Colorado Springs, CO](https://waterdamagerepair.now/water-damage-restoration/colorado-springs-co) | 493,554 | 68.1 | 11-04 to 04-01 | 1986 | 23% | 100.7 |
-| [Ann Arbor, MI](https://waterdamagerepair.now/water-damage-restoration/ann-arbor-mi) | 122,925 | 63.9 | 11-10 to 04-02 | 1971 | 48% | 100.9 |
-| [Joliet, IL](https://waterdamagerepair.now/water-damage-restoration/joliet-il) | 151,837 | 61.7 | 11-12 to 03-24 | 1985 | 39% | 103.6 |
-| [Greeley, CO](https://waterdamagerepair.now/water-damage-restoration/greeley-co) | 114,363 | 61.7 | 11-06 to 03-26 | 1985 | 27% | 100.2 |
-| [Denver, CO](https://waterdamagerepair.now/water-damage-restoration/denver-co) | 729,019 | 61.5 | 11-06 to 03-29 | 1975 | 44% | 105.8 |
-| [Aurora, CO](https://waterdamagerepair.now/water-damage-restoration/aurora-co) | 403,130 | 61.5 | 11-06 to 03-29 | 1985 | 14% | 105.8 |
-| [Thornton, CO](https://waterdamagerepair.now/water-damage-restoration/thornton-co) | 146,689 | 61.5 | 11-06 to 03-29 | 1997 | 9% | 105.8 |
-| [Arvada, CO](https://waterdamagerepair.now/water-damage-restoration/arvada-co) | 121,873 | 61.5 | 11-06 to 03-29 | 1979 | 27% | 105.8 |
-| [Westminster, CO](https://waterdamagerepair.now/water-damage-restoration/westminster-co) | 115,302 | 61.5 | 11-06 to 03-29 | 1987 | 13% | 105.8 |
-| [Rockford, IL](https://waterdamagerepair.now/water-damage-restoration/rockford-il) | 147,486 | 61.1 | 11-19 to 03-21 | 1963 | 60% | 92.2 |
-| [Aurora, IL](https://waterdamagerepair.now/water-damage-restoration/aurora-il) | 180,710 | 59.8 | 11-21 to 03-20 | 1987 | 32% | 103.6 |
+| [Fairbanks, AK](https://waterdamagerepair.now/water-damage-restoration/fairbanks-ak) | 31,732 | 173.8 | 10-08 to 04-20 | 1979 | 28% | 103.208 |
+| [Grand Forks, ND](https://waterdamagerepair.now/water-damage-restoration/grand-forks-nd) | 59,845 | 117.4 | 10-26 to 04-13 | 1984 | 26% | 86.663 |
+| [Williston, ND](https://waterdamagerepair.now/water-damage-restoration/williston-nd) | 28,821 | 116.4 | 10-16 to 04-17 | 2003 | 25% | 88.959 |
+| [Butte-Silver Bow, MT](https://waterdamagerepair.now/water-damage-restoration/butte-silver-bow-mt) | 35,480 | 115.3 | 10-12 to 04-26 | 1957 | 60% | 94.645 |
+| [Laramie, WY](https://waterdamagerepair.now/water-damage-restoration/laramie-wy) | 32,957 | 113.1 | 10-12 to 05-02 | 1977 | 37% | 92.691 |
+| [Bismarck, ND](https://waterdamagerepair.now/water-damage-restoration/bismarck-nd) | 77,772 | 110.4 | 10-24 to 04-14 | 1985 | 26% | 91.024 |
+| [Aberdeen, SD](https://waterdamagerepair.now/water-damage-restoration/aberdeen-sd) | 27,919 | 110.1 | 10-24 to 04-11 | 1972 | 47% | 88.586 |
+| [Anchorage, AK](https://waterdamagerepair.now/water-damage-restoration/anchorage-ak) | 289,600 | 108.4 | 10-25 to 04-04 | 1982 | 17% | 105.42 |
+| [Fargo, ND](https://waterdamagerepair.now/water-damage-restoration/fargo-nd) | 136,285 | 107.6 | 10-31 to 04-11 | 1991 | 24% | 90.871 |
+| [Moorhead, MN](https://waterdamagerepair.now/water-damage-restoration/moorhead-mn) | 45,726 | 107.6 | 10-31 to 04-11 | 1983 | 34% | 90.871 |
+| [West Fargo, ND](https://waterdamagerepair.now/water-damage-restoration/west-fargo-nd) | 41,027 | 107.6 | 10-31 to 04-11 | 2004 | 8% | 90.871 |
+| [Dickinson, ND](https://waterdamagerepair.now/water-damage-restoration/dickinson-nd) | 25,695 | 105.7 | 10-20 to 04-17 | 1987 | 25% | 88.959 |
+| [Minot, ND](https://waterdamagerepair.now/water-damage-restoration/minot-nd) | 47,440 | 105.3 | 10-28 to 04-10 | 1983 | 32% | 87.028 |
+| [Duluth, MN](https://waterdamagerepair.now/water-damage-restoration/duluth-mn) | 87,986 | 104.5 | 11-05 to 04-11 | 1951 | 68% | 88.768 |
+| [Superior, WI](https://waterdamagerepair.now/water-damage-restoration/superior-wi) | 26,620 | 104.5 | 11-05 to 04-11 | 1957 | 64% | 88.768 |
+| [Bozeman, MT](https://waterdamagerepair.now/water-damage-restoration/bozeman-mt) | 57,894 | 103.5 | 10-19 to 04-15 | 2000 | 21% | 102.51 |
+| [St. Cloud, MN](https://waterdamagerepair.now/water-damage-restoration/saint-cloud-mn) | 72,145 | 102.5 | 11-01 to 04-06 | 1981 | 33% | 87.632 |
+| [Eagle Mountain, UT](https://waterdamagerepair.now/water-damage-restoration/eagle-mountain-ut) | 60,575 | 94.0 | 10-16 to 04-19 | 2012 | 1% | 98.232 |
+| [Eau Claire, WI](https://waterdamagerepair.now/water-damage-restoration/eau-claire-wi) | 72,331 | 91.8 | 11-05 to 04-05 | 1975 | 42% | 92.796 |
+| [Austin, MN](https://waterdamagerepair.now/water-damage-restoration/austin-mn) | 26,690 | 91.7 | 11-05 to 04-01 | 1957 | 68% | 98.621 |
 
 ## Top 15 US States by Cumulative FEMA NFIP Flood Payouts
 
@@ -67,7 +67,7 @@ Pipes in unheated spaces face elevated freeze and burst risk below 20F outdoor t
 
 ## Primary Federal Sources
 
-- **NOAA NCEI** U.S. Climate Normals (1991-2020), nearest first-order station normals.
+- **NOAA NCEI** U.S. Climate Normals (1991-2020), nearest station with temperature normals (a first-order airport station within 40 km where there is one).
 - **U.S. Census Bureau** Vintage 2024 Population Estimates and ACS 2020-2024 5-Year Estimates.
 - **Bureau of Economic Analysis (BEA)** 2024 Regional Price Parities (all items, MSA level).
 - **FEMA / OpenFEMA** Redacted NFIP Claims and Disaster Declarations Summaries.
