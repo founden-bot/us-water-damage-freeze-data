@@ -1,16 +1,16 @@
-# US Water Damage, Hard-Freeze Pipe Risk, and FEMA Flood Claims Dataset (2,142 Cities and Towns, 51 States)
+# US Water Damage, Hard-Freeze Pipe Risk, and FEMA Flood Claims Dataset (2,808 Cities and Towns, 51 States)
 
 Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://waterdamagerepair.now/), combining federal climate normals, housing age, regional price levels, and flood insurance payout records across the United States.
 
 - **Interactive Restoration Cost Calculator:** [waterdamagerepair.now/calculator](https://waterdamagerepair.now/calculator)
-- **2,142-Town Frozen & Burst Pipe Risk Database:** [waterdamagerepair.now/frozen-pipes](https://waterdamagerepair.now/frozen-pipes)
-- **Archived Zenodo DOI:** [10.5281/zenodo.24709981](https://doi.org/10.5281/zenodo.24709981)
+- **2,808-Town Frozen & Burst Pipe Risk Database:** [waterdamagerepair.now/frozen-pipes](https://waterdamagerepair.now/frozen-pipes)
+- **Archived Zenodo DOI:** [10.5281/zenodo.24910436](https://doi.org/10.5281/zenodo.24910436)
 
 ## Files in this Repository
 
-1. `data/us-cities-hard-freeze-pipe-risk.csv` (2,142 rows): Every US city and town of 25,000+ residents, plus the largest town of 10,000+ in each county that has none (Census Vintage 2024; 1,195 counties) with NOAA NCEI 1991-2020 U.S. Climate Normals (average nights/year below 32F, 20F, 10F, and 0F; median first and last 20F hard-freeze dates), Census ACS 2020-2024 housing age and home value, and BEA 2024 Regional Price Parities (RPP) cost multipliers.
+1. `data/us-cities-hard-freeze-pipe-risk.csv` (2,808 rows): Every US city and town of 25,000+ residents, the largest town of 10,000+ in each other county, and every town of 10,000+ in US metros of 1,000,000+ (Census Vintage 2024) with NOAA NCEI 1991-2020 U.S. Climate Normals (average nights/year below 32F, 20F, 10F, and 0F; median first and last 20F hard-freeze dates), Census ACS 2020-2024 housing age and home value, and BEA 2024 Regional Price Parities (RPP) cost multipliers.
 2. `data/us-states-fema-flood-claims.csv` (51 rows): State-level OpenFEMA National Flood Insurance Program (NFIP) redacted claim counts, cumulative and 10-year paid totals, median claim payout, active flood policies, and FEMA water and winter disaster declarations since 2000.
-3. `data/us-emergency-plumbing-cities.csv` (75 rows): Local 2026 residential emergency plumbing benchmarks for 75 US cities, combining BEA Regional Price Parities, BLS OEWS plumber median hourly wages, Census County Business Patterns plumbing contractor counts, NOAA 1991-2020 hard-freeze nights, and local burst-pipe and slab-leak repair cost estimates.
+3. `data/us-emergency-plumbing-cities.csv` (612 rows): Local 2026 residential emergency plumbing benchmarks for 612 major and metro-suburb US cities (full nationwide 2,808-town coverage at waterdamagerepair.now/plumbing), combining BEA Regional Price Parities, BLS OEWS plumber median hourly wages, Census County Business Patterns plumbing contractor counts, NOAA 1991-2020 hard-freeze nights, and local burst-pipe and slab-leak repair cost estimates.
 
 ## Top 20 US Cities and Towns by Annual Hard-Freeze Nights (<= 20F)
 
@@ -24,7 +24,7 @@ Pipes in unheated spaces face elevated freeze and burst risk below 20F outdoor t
 | [Bemidji, MN](https://waterdamagerepair.now/water-damage-restoration/bemidji-mn) | 15,733 | 118.1 | 11-01 to 04-17 | 1982 | 36% | 98.621 |
 | [Grand Forks, ND](https://waterdamagerepair.now/water-damage-restoration/grand-forks-nd) | 59,845 | 117.4 | 10-26 to 04-13 | 1984 | 26% | 86.663 |
 | [Williston, ND](https://waterdamagerepair.now/water-damage-restoration/williston-nd) | 28,821 | 116.4 | 10-16 to 04-17 | 2003 | 25% | 88.959 |
-| [Butte-Silver Bow, MT](https://waterdamagerepair.now/water-damage-restoration/butte-silver-bow-mt) | 35,480 | 115.3 | 10-12 to 04-26 | 1957 | 60% | 94.645 |
+| [Butte, MT](https://waterdamagerepair.now/water-damage-restoration/butte-mt) | 35,480 | 115.3 | 10-12 to 04-26 | 1957 | 60% | 94.645 |
 | [Laramie, WY](https://waterdamagerepair.now/water-damage-restoration/laramie-wy) | 32,957 | 113.1 | 10-12 to 05-02 | 1977 | 37% | 92.691 |
 | [Grand Rapids, MN](https://waterdamagerepair.now/water-damage-restoration/grand-rapids-mn) | 11,244 | 112.5 | 11-01 to 04-15 | 1978 | 37% | 98.621 |
 | [Jamestown, ND](https://waterdamagerepair.now/water-damage-restoration/jamestown-nd) | 15,789 | 111.6 | 10-27 to 04-12 | 1974 | 42% | 88.959 |
@@ -61,12 +61,12 @@ Pipes in unheated spaces face elevated freeze and burst risk below 20F outdoor t
 
 ## Homeowner & Research Guides
 
-- [Hard-Freeze Dates Across 269 US Cities](https://waterdamagerepair.now/blog/hard-freeze-dates-us-cities)
+- [Hard-Freeze Dates Across 2,808 US Cities](https://waterdamagerepair.now/blog/hard-freeze-dates-us-cities)
 - [Burst Pipe: Should You Call a Plumber or a Water Damage Restoration Company First?](https://waterdamagerepair.now/blog/plumber-vs-water-damage-restoration-company)
 - [Does Homeowners Insurance Cover Frozen and Burst Pipes?](https://waterdamagerepair.now/blog/does-homeowners-insurance-cover-frozen-burst-pipes)
 - [Commercial Dehumidifier vs. Hiring a Restoration Crew: Cost Breakdown](https://waterdamagerepair.now/blog/water-damage-dehumidifier-rental-vs-buying-cost)
 
-## 24/7 Emergency Plumber & Winter Burst-Pipe Cost Guides (75 US Cities)
+## 24/7 Emergency Plumber & Winter Burst-Pipe Cost Guides (2,808 US Cities)
 
 Dedicated city-level 2026 residential emergency plumbing, burst-pipe, and frozen-pipe cost guides combining BEA local price levels, BLS OEWS plumber wages, Census County Business Patterns contractor counts, and NOAA 1991-2020 hard-freeze normals:
 
@@ -76,7 +76,12 @@ Dedicated city-level 2026 residential emergency plumbing, burst-pipe, and frozen
   - [Portland, OR](https://waterdamagerepair.now/plumbing/portland-or) · [Vancouver, WA](https://waterdamagerepair.now/plumbing/vancouver-wa) · [Salem, OR](https://waterdamagerepair.now/plumbing/salem-or) · [Beaverton, OR](https://waterdamagerepair.now/plumbing/beaverton-or)
   - [Charlotte, NC](https://waterdamagerepair.now/plumbing/charlotte-nc) · [Concord, NC](https://waterdamagerepair.now/plumbing/concord-nc) · [Richmond, VA](https://waterdamagerepair.now/plumbing/richmond-va) · [Allentown, PA](https://waterdamagerepair.now/plumbing/allentown-pa)
   - [Ogden, UT](https://waterdamagerepair.now/plumbing/ogden-ut) · [Layton, UT](https://waterdamagerepair.now/plumbing/layton-ut) · [Fort Worth, TX](https://waterdamagerepair.now/plumbing/fort-worth-tx) · [Austin, TX](https://waterdamagerepair.now/plumbing/austin-tx)
-  - [Phoenix, AZ](https://waterdamagerepair.now/plumbing/phoenix-az) · [Mesa, AZ](https://waterdamagerepair.now/plumbing/mesa-az) · [Los Angeles, CA](https://waterdamagerepair.now/plumbing/los-angeles-ca) · [Anaheim, CA](https://waterdamagerepair.now/plumbing/anaheim-ca)
+  - [Phoenix, AZ](https://waterdamagerepair.now/plumbing/phoenix-az) · [Mesa, AZ](https://waterdamagerepair.now/plumbing/mesa-az) · [Irving, TX](https://waterdamagerepair.now/plumbing/irving-tx) · [Concord, CA](https://waterdamagerepair.now/plumbing/concord-ca)
+  - [Arvada, CO](https://waterdamagerepair.now/plumbing/arvada-co) · [Westminster, CO](https://waterdamagerepair.now/plumbing/westminster-co) · [Thornton, CO](https://waterdamagerepair.now/plumbing/thornton-co) · [Denver, CO](https://waterdamagerepair.now/plumbing/denver-co)
+  - [Joliet, IL](https://waterdamagerepair.now/plumbing/joliet-il) · [Fishers, IN](https://waterdamagerepair.now/plumbing/fishers-in) · [Carmel, IN](https://waterdamagerepair.now/plumbing/carmel-in) · [Independence, MO](https://waterdamagerepair.now/plumbing/independence-mo) · [Columbia, MO](https://waterdamagerepair.now/plumbing/columbia-mo)
+  - [Brockton, MA](https://waterdamagerepair.now/plumbing/brockton-ma) · [Cambridge, MA](https://waterdamagerepair.now/plumbing/cambridge-ma) · [Overland Park, KS](https://waterdamagerepair.now/plumbing/overland-park-ks) · [Warren, MI](https://waterdamagerepair.now/plumbing/warren-mi) · [Plymouth, MN](https://waterdamagerepair.now/plumbing/plymouth-mn)
+- **Featured Winter Suburb Water Damage Restoration Cost Guides:**
+  - [Arvada, CO](https://waterdamagerepair.now/water-damage-restoration/arvada-co) · [Westminster, CO](https://waterdamagerepair.now/water-damage-restoration/westminster-co) · [Thornton, CO](https://waterdamagerepair.now/water-damage-restoration/thornton-co) · [Joliet, IL](https://waterdamagerepair.now/water-damage-restoration/joliet-il) · [Fishers, IN](https://waterdamagerepair.now/water-damage-restoration/fishers-in) · [Carmel, IN](https://waterdamagerepair.now/water-damage-restoration/carmel-in) · [Independence, MO](https://waterdamagerepair.now/water-damage-restoration/independence-mo) · [Columbia, MO](https://waterdamagerepair.now/water-damage-restoration/columbia-mo) · [Brockton, MA](https://waterdamagerepair.now/water-damage-restoration/brockton-ma) · [Overland Park, KS](https://waterdamagerepair.now/water-damage-restoration/overland-park-ks) · [Lexington, KY](https://waterdamagerepair.now/water-damage-restoration/lexington-ky) · [Bend, OR](https://waterdamagerepair.now/water-damage-restoration/bend-or)
 
 ## Primary Federal Sources
 
@@ -87,4 +92,4 @@ Dedicated city-level 2026 residential emergency plumbing, burst-pipe, and frozen
 
 ## License & Citation
 
-Released under **CC BY 4.0**. If you use this dataset in journalism, research, or software, please cite `WaterDamageRepair.Now` (DOI: `10.5281/zenodo.24709981`) and link to `https://waterdamagerepair.now/frozen-pipes`.
+Released under **CC BY 4.0**. If you use this dataset in journalism, research, or software, please cite `WaterDamageRepair.Now` (DOI: `10.5281/zenodo.24910436`) and link to `https://waterdamagerepair.now/frozen-pipes`.
