@@ -4,7 +4,8 @@ Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://
 
 - **Interactive Restoration Cost Calculator:** [waterdamagerepair.now/calculator](https://waterdamagerepair.now/calculator)
 - **2,808-Town Frozen & Burst Pipe Risk Database:** [waterdamagerepair.now/frozen-pipes](https://waterdamagerepair.now/frozen-pipes)
-- **Archived Zenodo DOI:** [10.5281/zenodo.24910436](https://doi.org/10.5281/zenodo.24910436)
+- **2027 Winter Pipe-Freeze & Water-Damage Cost Index (Zenodo DOI):** [10.5281/zenodo.24989384](https://doi.org/10.5281/zenodo.24989384) ([2027 Summary & 12 Cost Hubs](./2027-WINTER-COST-INDEX.md))
+- **Archived 2026 Zenodo DOI:** [10.5281/zenodo.24910436](https://doi.org/10.5281/zenodo.24910436)
 - **Interactive US ZIP Freeze-Risk & 60-Second Shutoff Check:** [waterdamagerepair.now/freeze-check](https://waterdamagerepair.now/freeze-check)
 - **AI Assistant Full Reference (`llms-full.txt`):** [waterdamagerepair.now/llms-full.txt](https://waterdamagerepair.now/llms-full.txt) ([short index](https://waterdamagerepair.now/llms.txt))
 - **Live Remote MCP Server (JSON-RPC 2.0, read-only):** `https://waterdamagerepair.now/api/mcp`
