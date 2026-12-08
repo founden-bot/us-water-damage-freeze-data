@@ -10,6 +10,7 @@ Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://
 
 1. `data/us-cities-hard-freeze-pipe-risk.csv` (2,142 rows): Every US city and town of 25,000+ residents, plus the largest town of 10,000+ in each county that has none (Census Vintage 2024; 1,195 counties) with NOAA NCEI 1991-2020 U.S. Climate Normals (average nights/year below 32F, 20F, 10F, and 0F; median first and last 20F hard-freeze dates), Census ACS 2020-2024 housing age and home value, and BEA 2024 Regional Price Parities (RPP) cost multipliers.
 2. `data/us-states-fema-flood-claims.csv` (51 rows): State-level OpenFEMA National Flood Insurance Program (NFIP) redacted claim counts, cumulative and 10-year paid totals, median claim payout, active flood policies, and FEMA water and winter disaster declarations since 2000.
+3. `data/us-emergency-plumbing-cities.csv` (75 rows): Local 2026 residential emergency plumbing benchmarks for 75 US cities, combining BEA Regional Price Parities, BLS OEWS plumber median hourly wages, Census County Business Patterns plumbing contractor counts, NOAA 1991-2020 hard-freeze nights, and local burst-pipe and slab-leak repair cost estimates.
 
 ## Top 20 US Cities and Towns by Annual Hard-Freeze Nights (<= 20F)
 
