@@ -1,0 +1,133 @@
+{
+  "dataset": "2027 US Winter Pipe-Freeze & Water-Damage Cost Index",
+  "publisher": "WaterDamageRepair.Now (O-mega Enterprise, Inc.)",
+  "license": "CC-BY-4.0",
+  "published_date": "2026-12-08",
+  "cities_count": 2808,
+  "interactive_zip_tool": "https://waterdamagerepair.now/freeze-check",
+  "cost_calculator": "https://waterdamagerepair.now/calculator",
+  "remote_mcp_server": "https://waterdamagerepair.now/api/mcp",
+  "llms_full_txt": "https://waterdamagerepair.now/llms-full.txt",
+  "situations": [
+    {
+      "slug": "burst-pipe",
+      "name": "Burst pipe",
+      "title": "Burst Pipe Repair and Water Damage Cost",
+      "url": "https://waterdamagerepair.now/cost/burst-pipe",
+      "typical_range": "$1,409 to $6,400",
+      "low_usd": 1409,
+      "high_usd": 6400,
+      "avg_usd": 3904
+    },
+    {
+      "slug": "frozen-pipes",
+      "name": "Frozen pipes",
+      "title": "Frozen Pipe Damage Cost and What to Do",
+      "url": "https://waterdamagerepair.now/cost/frozen-pipes",
+      "typical_range": "$1,409 to $6,400",
+      "low_usd": 1409,
+      "high_usd": 6400,
+      "avg_usd": 3904
+    },
+    {
+      "slug": "flooded-basement",
+      "name": "Flooded basement",
+      "title": "Flooded Basement Cleanup Cost",
+      "url": "https://waterdamagerepair.now/cost/flooded-basement",
+      "typical_range": "$500 to $80,000",
+      "low_usd": 500,
+      "high_usd": 80000,
+      "avg_usd": null
+    },
+    {
+      "slug": "ceiling-leak",
+      "name": "Ceiling leak",
+      "title": "Water-Damaged Ceiling Repair Cost",
+      "url": "https://waterdamagerepair.now/cost/ceiling-leak",
+      "typical_range": "$450 to $1,600",
+      "low_usd": 450,
+      "high_usd": 1600,
+      "avg_usd": null
+    },
+    {
+      "slug": "appliance-leak",
+      "name": "Appliance or water heater leak",
+      "title": "Water Heater and Appliance Leak Damage Cost",
+      "url": "https://waterdamagerepair.now/cost/appliance-leak",
+      "typical_range": "$1,409 to $6,400",
+      "low_usd": 1409,
+      "high_usd": 6400,
+      "avg_usd": 3904
+    },
+    {
+      "slug": "sewage-backup",
+      "name": "Sewage backup",
+      "title": "Sewage Backup Cleanup Cost",
+      "url": "https://waterdamagerepair.now/cost/sewage-backup",
+      "typical_range": "$2,000 to $7,000",
+      "low_usd": 2000,
+      "high_usd": 7000,
+      "avg_usd": null
+    },
+    {
+      "slug": "roof-leak",
+      "name": "Roof leak",
+      "title": "Roof Leak Water Damage Cost",
+      "url": "https://waterdamagerepair.now/cost/roof-leak",
+      "typical_range": "$360 to $1,550",
+      "low_usd": 360,
+      "high_usd": 1550,
+      "avg_usd": null
+    },
+    {
+      "slug": "slab-leak",
+      "name": "Slab leak",
+      "title": "Slab Leak Repair Cost",
+      "url": "https://waterdamagerepair.now/cost/slab-leak",
+      "typical_range": "$700 to $5,000",
+      "low_usd": 700,
+      "high_usd": 5000,
+      "avg_usd": null
+    },
+    {
+      "slug": "flood-damage",
+      "name": "Flood damage",
+      "title": "Flood Damage Restoration Cost",
+      "url": "https://waterdamagerepair.now/cost/flood-damage",
+      "typical_range": "$15,000 to $100,000",
+      "low_usd": 15000,
+      "high_usd": 100000,
+      "avg_usd": null
+    },
+    {
+      "slug": "mold-remediation",
+      "name": "Mold after water damage",
+      "title": "Mold Remediation Cost After Water Damage",
+      "url": "https://waterdamagerepair.now/cost/mold-remediation",
+      "typical_range": "$1,223 to $3,758",
+      "low_usd": 1223,
+      "high_usd": 3758,
+      "avg_usd": 2369
+    },
+    {
+      "slug": "fire-smoke-damage",
+      "name": "Fire and smoke damage",
+      "title": "Fire and Smoke Damage Restoration Cost",
+      "url": "https://waterdamagerepair.now/cost/fire-smoke-damage",
+      "typical_range": "$3,083 to $52,031",
+      "low_usd": 3083,
+      "high_usd": 52031,
+      "avg_usd": 27477
+    },
+    {
+      "slug": "biohazard-cleanup",
+      "name": "Biohazard and trauma cleanup",
+      "title": "Biohazard and Trauma Cleanup Cost",
+      "url": "https://waterdamagerepair.now/cost/biohazard-cleanup",
+      "typical_range": "$1,500 to $5,000",
+      "low_usd": 1500,
+      "high_usd": 5000,
+      "avg_usd": null
+    }
+  ]
+}
