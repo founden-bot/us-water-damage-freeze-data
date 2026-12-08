@@ -1,76 +1,613 @@
-city,state,slug,population,bea_rpp,noaa_nights_below_20f,bls_plumber_hourly_usd,census_plumbing_firms,burst_pipe_low_usd,burst_pipe_high_usd,slab_leak_low_usd,slab_leak_high_usd,guide_url
-Los Angeles,CA,los-angeles-ca,3878704,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/los-angeles-ca
-Phoenix,AZ,phoenix-az,1673164,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/phoenix-az
-Fort Worth,TX,fort-worth-tx,1008106,103.09,3.1,29.45,631,155,3090,515,4120,https://waterdamagerepair.now/plumbing/fort-worth-tx
-Austin,TX,austin-tx,993588,98.066,0.3,30.2,369,145,2940,490,3920,https://waterdamagerepair.now/plumbing/austin-tx
-Charlotte,NC,charlotte-nc,943476,97.348,7.2,28.22,300,145,2920,485,3890,https://waterdamagerepair.now/plumbing/charlotte-nc
-Portland,OR,portland-or,635749,105.421,1.3,48.56,171,160,3160,525,4220,https://waterdamagerepair.now/plumbing/portland-or
-Tucson,AZ,tucson-az,554013,96.896,0.2,28.4,346,145,2910,485,3880,https://waterdamagerepair.now/plumbing/tucson-az
-Mesa,AZ,mesa-az,517151,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/mesa-az
-Long Beach,CA,long-beach-ca,450901,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/long-beach-ca
-Oakland,CA,oakland-ca,443554,115.613,0,37.44,373,175,3470,580,4620,https://waterdamagerepair.now/plumbing/oakland-ca
-Minneapolis,MN,minneapolis-mn,428579,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/minneapolis-mn
-Arlington,TX,arlington-tx,403672,103.09,2.6,29.45,631,155,3090,515,4120,https://waterdamagerepair.now/plumbing/arlington-tx
-Anaheim,CA,anaheim-ca,344561,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/anaheim-ca
-Stockton,CA,stockton-ca,324975,105.089,0.1,30.24,202,160,3150,525,4200,https://waterdamagerepair.now/plumbing/stockton-ca
-Irvine,CA,irvine-ca,318683,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/irvine-ca
-Santa Ana,CA,santa-ana-ca,316184,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/santa-ana-ca
-St. Paul,MN,saint-paul-mn,307465,104.822,80.5,48.86,91,155,3140,525,4190,https://waterdamagerepair.now/plumbing/saint-paul-mn
-Gilbert,AZ,gilbert-az,288790,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/gilbert-az
-Chandler,AZ,chandler-az,281231,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/chandler-az
-Glendale,AZ,glendale-az,258143,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/glendale-az
-Scottsdale,AZ,scottsdale-az,246170,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/scottsdale-az
-Richmond,VA,richmond-va,233655,97.858,11.6,29.56,49,145,2940,490,3910,https://waterdamagerepair.now/plumbing/richmond-va
-Santa Clarita,CA,santa-clarita-ca,229159,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/santa-clarita-ca
-Fremont,CA,fremont-ca,228192,115.613,0,37.44,373,175,3470,580,4620,https://waterdamagerepair.now/plumbing/fremont-ca
-Peoria,AZ,peoria-az,199924,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/peoria-az
-Vancouver,WA,vancouver-wa,198992,105.421,1.3,48.56,199,160,3160,525,4220,https://waterdamagerepair.now/plumbing/vancouver-wa
-Huntington Beach,CA,huntington-beach-ca,193151,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/huntington-beach-ca
-Tempe,AZ,tempe-az,190114,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/tempe-az
-Glendale,CA,glendale-ca,187823,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/glendale-ca
-Salem,OR,salem-or,180406,103.649,2.4,38.76,92,155,3110,520,4150,https://waterdamagerepair.now/plumbing/salem-or
-Garden Grove,CA,garden-grove-ca,172361,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/garden-grove-ca
-Surprise,AZ,surprise-az,167564,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/surprise-az
-Lancaster,CA,lancaster-ca,167426,113.566,9.4,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/lancaster-ca
-Palmdale,CA,palmdale-ca,162536,113.566,2.5,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/palmdale-ca
-Hayward,CA,hayward-ca,158440,115.613,0,37.44,373,175,3470,580,4620,https://waterdamagerepair.now/plumbing/hayward-ca
-Pomona,CA,pomona-ca,147966,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/pomona-ca
-Fullerton,CA,fullerton-ca,140054,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/fullerton-ca
-Torrance,CA,torrance-ca,139576,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/torrance-ca
-Orange,CA,orange-ca,137941,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/orange-ca
-Pasadena,CA,pasadena-ca,137195,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/pasadena-ca
-Allentown,PA,allentown-pa,127138,99.968,39.6,31.22,89,150,3000,500,4000,https://waterdamagerepair.now/plumbing/allentown-pa
-Concord,CA,concord-ca,124016,115.613,0,37.44,324,175,3470,580,4620,https://waterdamagerepair.now/plumbing/concord-ca
-Berkeley,CA,berkeley-ca,121749,115.613,0,37.44,373,175,3470,580,4620,https://waterdamagerepair.now/plumbing/berkeley-ca
-Antioch,CA,antioch-ca,118453,115.613,0,37.44,324,175,3470,580,4620,https://waterdamagerepair.now/plumbing/antioch-ca
-Goodyear,AZ,goodyear-az,118186,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/goodyear-az
-Concord,NC,concord-nc,112395,97.348,7.2,28.22,112,145,2920,485,3890,https://waterdamagerepair.now/plumbing/concord-nc
-Reading,PA,reading-pa,96000,97.06,32.2,29.99,157,145,2910,485,3880,https://waterdamagerepair.now/plumbing/reading-pa
-Ogden,UT,ogden-ut,88656,100.349,37.8,31.18,122,150,3010,500,4010,https://waterdamagerepair.now/plumbing/ogden-ut
-Bloomington,MN,bloomington-mn,88344,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/bloomington-mn
-Gastonia,NC,gastonia-nc,85535,97.348,7.1,28.22,90,145,2920,485,3890,https://waterdamagerepair.now/plumbing/gastonia-nc
-Layton,UT,layton-ut,84348,100.349,37.8,31.18,157,150,3010,500,4010,https://waterdamagerepair.now/plumbing/layton-ut
-Brooklyn Park,MN,brooklyn-park-mn,82893,104.822,87,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/brooklyn-park-mn
-Plymouth,MN,plymouth-mn,78551,104.822,87,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/plymouth-mn
-Rock Hill,SC,rock-hill-sc,75798,97.348,8.6,28.22,98,145,2920,485,3890,https://waterdamagerepair.now/plumbing/rock-hill-sc
-Blaine,MN,blaine-mn,75172,104.822,87,48.86,142,155,3140,525,4190,https://waterdamagerepair.now/plumbing/blaine-mn
-Maple Grove,MN,maple-grove-mn,72739,104.822,87,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/maple-grove-mn
-Huntersville,NC,huntersville-nc,67087,97.348,7.2,28.22,300,145,2920,485,3890,https://waterdamagerepair.now/plumbing/huntersville-nc
-Coon Rapids,MN,coon-rapids-mn,63807,104.822,87,48.86,142,155,3140,525,4190,https://waterdamagerepair.now/plumbing/coon-rapids-mn
-Eden Prairie,MN,eden-prairie-mn,62905,104.822,81.4,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/eden-prairie-mn
-Kannapolis,NC,kannapolis-nc,60521,97.348,11.2,28.22,112,145,2920,485,3890,https://waterdamagerepair.now/plumbing/kannapolis-nc
-Edina,MN,edina-mn,53564,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/edina-mn
-Minnetonka,MN,minnetonka-mn,52651,104.822,81.4,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/minnetonka-mn
-St. Louis Park,MN,saint-louis-park-mn,49899,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/saint-louis-park-mn
-Keller,TX,keller-tx,46643,103.09,5.2,29.45,631,155,3090,515,4120,https://waterdamagerepair.now/plumbing/keller-tx
-Bountiful,UT,bountiful-ut,45024,100.349,32.1,31.18,157,150,3010,500,4010,https://waterdamagerepair.now/plumbing/bountiful-ut
-Indian Trail,NC,indian-trail-nc,43867,97.348,6.8,28.22,140,145,2920,485,3890,https://waterdamagerepair.now/plumbing/indian-trail-nc
-Maplewood,MN,maplewood-mn,40142,104.822,80.5,48.86,91,155,3140,525,4190,https://waterdamagerepair.now/plumbing/maplewood-mn
-Monroe,NC,monroe-nc,40054,97.348,6.8,28.22,140,145,2920,485,3890,https://waterdamagerepair.now/plumbing/monroe-nc
-Syracuse,UT,syracuse-ut,38999,100.349,37.8,31.18,157,150,3010,500,4010,https://waterdamagerepair.now/plumbing/syracuse-ut
-Roy,UT,roy-ut,38719,100.349,37.8,31.18,122,150,3010,500,4010,https://waterdamagerepair.now/plumbing/roy-ut
-Longview,WA,longview-wa,38294,97.545,6.3,38.8,37,145,2930,490,3900,https://waterdamagerepair.now/plumbing/longview-wa
-Kennesaw,GA,kennesaw-ga,37740,100.058,8.1,28.07,210,150,3000,500,4000,https://waterdamagerepair.now/plumbing/kennesaw-ga
-Richfield,MN,richfield-mn,36491,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/richfield-mn
-Fort Mill,SC,fort-mill-sc,36244,97.348,8.6,28.22,98,145,2920,485,3890,https://waterdamagerepair.now/plumbing/fort-mill-sc
-Roseville,MN,roseville-mn,35637,104.822,80.5,48.86,91,155,3140,525,4190,https://waterdamagerepair.now/plumbing/roseville-mn
+city,state,population,nights_below_20f,bea_rpp,burst_pipe_low_usd,burst_pipe_high_usd,slab_leak_low_usd,slab_leak_high_usd,plumber_median_hourly_usd,county_plumbing_firms,plumbing_page,restoration_page
+New York,NY,8478072,17.1,112.563,170,3380,565,4500,37.79,784,https://waterdamagerepair.now/plumbing/new-york-ny,https://waterdamagerepair.now/water-damage-restoration/new-york-ny
+Los Angeles,CA,3878704,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/los-angeles-ca,https://waterdamagerepair.now/water-damage-restoration/los-angeles-ca
+Chicago,IL,2721308,41.2,103.595,155,3110,520,4140,49.7,1377,https://waterdamagerepair.now/plumbing/chicago-il,https://waterdamagerepair.now/water-damage-restoration/chicago-il
+Houston,TX,2390125,0,98.629,150,2960,495,3950,29.47,1187,https://waterdamagerepair.now/plumbing/houston-tx,https://waterdamagerepair.now/water-damage-restoration/houston-tx
+Phoenix,AZ,1673164,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/phoenix-az,https://waterdamagerepair.now/water-damage-restoration/phoenix-az
+Philadelphia,PA,1573916,19.5,102.554,155,3080,515,4100,35.99,225,https://waterdamagerepair.now/plumbing/philadelphia-pa,https://waterdamagerepair.now/water-damage-restoration/philadelphia-pa
+San Antonio,TX,1526656,0.4,94.716,140,2840,475,3790,27.97,523,https://waterdamagerepair.now/plumbing/san-antonio-tx,https://waterdamagerepair.now/water-damage-restoration/san-antonio-tx
+San Diego,CA,1404452,0,111.887,170,3360,560,4480,34.86,1072,https://waterdamagerepair.now/plumbing/san-diego-ca,https://waterdamagerepair.now/water-damage-restoration/san-diego-ca
+Dallas,TX,1326087,1.6,103.09,155,3090,515,4120,29.45,727,https://waterdamagerepair.now/plumbing/dallas-tx,https://waterdamagerepair.now/water-damage-restoration/dallas-tx
+Jacksonville,FL,1009833,0,99.484,150,2980,495,3980,28.33,388,https://waterdamagerepair.now/plumbing/jacksonville-fl,https://waterdamagerepair.now/water-damage-restoration/jacksonville-fl
+Fort Worth,TX,1008106,3.1,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/fort-worth-tx,https://waterdamagerepair.now/water-damage-restoration/fort-worth-tx
+San Jose,CA,997368,0,110.423,165,3310,550,4420,51.71,512,https://waterdamagerepair.now/plumbing/san-jose-ca,https://waterdamagerepair.now/water-damage-restoration/san-jose-ca
+Austin,TX,993588,0.3,98.066,145,2940,490,3920,30.2,369,https://waterdamagerepair.now/plumbing/austin-tx,https://waterdamagerepair.now/water-damage-restoration/austin-tx
+Charlotte,NC,943476,7.2,97.348,145,2920,485,3890,28.22,300,https://waterdamagerepair.now/plumbing/charlotte-nc,https://waterdamagerepair.now/water-damage-restoration/charlotte-nc
+Columbus,OH,933263,33.6,95.469,145,2860,475,3820,30.41,240,https://waterdamagerepair.now/plumbing/columbus-oh,https://waterdamagerepair.now/water-damage-restoration/columbus-oh
+Indianapolis,IN,891484,37.3,95.696,145,2870,480,3830,37.01,223,https://waterdamagerepair.now/plumbing/indianapolis-in,https://waterdamagerepair.now/water-damage-restoration/indianapolis-in
+San Francisco,CA,827526,0,115.613,175,3470,580,4620,37.44,162,https://waterdamagerepair.now/plumbing/san-francisco-ca,https://waterdamagerepair.now/water-damage-restoration/san-francisco-ca
+Seattle,WA,780995,1.5,111.133,165,3330,555,4450,45.78,468,https://waterdamagerepair.now/plumbing/seattle-wa,https://waterdamagerepair.now/water-damage-restoration/seattle-wa
+Denver,CO,729019,61.5,105.782,160,3170,530,4230,30.72,159,https://waterdamagerepair.now/plumbing/denver-co,https://waterdamagerepair.now/water-damage-restoration/denver-co
+Oklahoma City,OK,712919,15.2,90.408,135,2710,450,3620,28.44,307,https://waterdamagerepair.now/plumbing/oklahoma-city-ok,https://waterdamagerepair.now/water-damage-restoration/oklahoma-city-ok
+Nashville,TN,704963,13.7,96.338,145,2890,480,3850,28.9,196,https://waterdamagerepair.now/plumbing/nashville-tn,https://waterdamagerepair.now/water-damage-restoration/nashville-tn
+Washington,DC,702250,9.9,108.884,165,3270,545,4360,34.55,37,https://waterdamagerepair.now/plumbing/washington-dc,https://waterdamagerepair.now/water-damage-restoration/washington-dc
+El Paso,TX,681723,2,89.912,135,2700,450,3600,25.75,219,https://waterdamagerepair.now/plumbing/el-paso-tx,https://waterdamagerepair.now/water-damage-restoration/el-paso-tx
+Las Vegas,NV,678922,0,100.215,150,3010,500,4010,28.7,631,https://waterdamagerepair.now/plumbing/las-vegas-nv,https://waterdamagerepair.now/water-damage-restoration/las-vegas-nv
+Boston,MA,673458,28.8,108.266,160,3250,540,4330,46.52,123,https://waterdamagerepair.now/plumbing/boston-ma,https://waterdamagerepair.now/water-damage-restoration/boston-ma
+Detroit,MI,645705,41,100.298,150,3010,500,4010,41.53,301,https://waterdamagerepair.now/plumbing/detroit-mi,https://waterdamagerepair.now/water-damage-restoration/detroit-mi
+Louisville,KY,640796,20.4,93.074,140,2790,465,3720,35.91,242,https://waterdamagerepair.now/plumbing/louisville-ky,https://waterdamagerepair.now/water-damage-restoration/louisville-ky
+Portland,OR,635749,1.3,105.421,160,3160,525,4220,48.56,171,https://waterdamagerepair.now/plumbing/portland-or,https://waterdamagerepair.now/water-damage-restoration/portland-or
+Memphis,TN,610919,5.9,92.179,140,2770,460,3690,28.22,221,https://waterdamagerepair.now/plumbing/memphis-tn,https://waterdamagerepair.now/water-damage-restoration/memphis-tn
+Baltimore,MD,568271,8.8,104.487,155,3130,520,4180,30.38,82,https://waterdamagerepair.now/plumbing/baltimore-md,https://waterdamagerepair.now/water-damage-restoration/baltimore-md
+Milwaukee,WI,563531,52.4,96.937,145,2910,485,3880,40.72,140,https://waterdamagerepair.now/plumbing/milwaukee-wi,https://waterdamagerepair.now/water-damage-restoration/milwaukee-wi
+Albuquerque,NM,560326,12.7,95.546,145,2870,480,3820,30.72,238,https://waterdamagerepair.now/plumbing/albuquerque-nm,https://waterdamagerepair.now/water-damage-restoration/albuquerque-nm
+Tucson,AZ,554013,0.2,96.896,145,2910,485,3880,28.4,346,https://waterdamagerepair.now/plumbing/tucson-az,https://waterdamagerepair.now/water-damage-restoration/tucson-az
+Fresno,CA,550105,0,102.158,155,3060,510,4090,30.96,229,https://waterdamagerepair.now/plumbing/fresno-ca,https://waterdamagerepair.now/water-damage-restoration/fresno-ca
+Sacramento,CA,535798,0,106.67,160,3200,535,4270,31.35,461,https://waterdamagerepair.now/plumbing/sacramento-ca,https://waterdamagerepair.now/water-damage-restoration/sacramento-ca
+Atlanta,GA,520070,4.3,100.058,150,3000,500,4000,28.07,124,https://waterdamagerepair.now/plumbing/atlanta-ga,https://waterdamagerepair.now/water-damage-restoration/atlanta-ga
+Mesa,AZ,517151,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/mesa-az,https://waterdamagerepair.now/water-damage-restoration/mesa-az
+Kansas City,MO,516032,30.7,92.543,140,2780,465,3700,36.61,193,https://waterdamagerepair.now/plumbing/kansas-city-mo,https://waterdamagerepair.now/water-damage-restoration/kansas-city-mo
+Raleigh,NC,499825,7.6,98.157,145,2940,490,3930,29.1,395,https://waterdamagerepair.now/plumbing/raleigh-nc,https://waterdamagerepair.now/water-damage-restoration/raleigh-nc
+Colorado Springs,CO,493554,68.1,100.707,150,3020,505,4030,29.09,260,https://waterdamagerepair.now/plumbing/colorado-springs-co,https://waterdamagerepair.now/water-damage-restoration/colorado-springs-co
+Omaha,NE,489265,57.7,91.911,140,2760,460,3680,30.48,190,https://waterdamagerepair.now/plumbing/omaha-ne,https://waterdamagerepair.now/water-damage-restoration/omaha-ne
+Miami,FL,487014,0,114.155,170,3420,570,4570,27.77,1046,https://waterdamagerepair.now/plumbing/miami-fl,https://waterdamagerepair.now/water-damage-restoration/miami-fl
+Virginia Beach,VA,454808,4.6,97.941,145,2940,490,3920,29.75,175,https://waterdamagerepair.now/plumbing/virginia-beach-va,https://waterdamagerepair.now/water-damage-restoration/virginia-beach-va
+Long Beach,CA,450901,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/long-beach-ca,https://waterdamagerepair.now/water-damage-restoration/long-beach-ca
+Oakland,CA,443554,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/oakland-ca,https://waterdamagerepair.now/water-damage-restoration/oakland-ca
+Minneapolis,MN,428579,81.8,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/minneapolis-mn,https://waterdamagerepair.now/water-damage-restoration/minneapolis-mn
+Bakersfield,CA,417468,0,100.886,150,3030,505,4040,31.95,208,https://waterdamagerepair.now/plumbing/bakersfield-ca,https://waterdamagerepair.now/water-damage-restoration/bakersfield-ca
+Tulsa,OK,415154,16.2,89.214,135,2680,445,3570,28.58,247,https://waterdamagerepair.now/plumbing/tulsa-ok,https://waterdamagerepair.now/water-damage-restoration/tulsa-ok
+Tampa,FL,414547,0,100.89,150,3030,505,4040,25,631,https://waterdamagerepair.now/plumbing/tampa-fl,https://waterdamagerepair.now/water-damage-restoration/tampa-fl
+Arlington,TX,403672,2.6,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/arlington-tx,https://waterdamagerepair.now/water-damage-restoration/arlington-tx
+Aurora,CO,403130,61.5,105.782,160,3170,530,4230,30.72,251,https://waterdamagerepair.now/plumbing/aurora-co,https://waterdamagerepair.now/water-damage-restoration/aurora-co
+Wichita,KS,400991,32.1,88.946,135,2670,445,3560,29.3,170,https://waterdamagerepair.now/plumbing/wichita-ks,https://waterdamagerepair.now/water-damage-restoration/wichita-ks
+Cleveland,OH,365379,28.9,93.923,140,2820,470,3760,30.3,312,https://waterdamagerepair.now/plumbing/cleveland-oh,https://waterdamagerepair.now/water-damage-restoration/cleveland-oh
+New Orleans,LA,362701,0.1,92.597,140,2780,465,3700,30.03,41,https://waterdamagerepair.now/plumbing/new-orleans-la,https://waterdamagerepair.now/water-damage-restoration/new-orleans-la
+Henderson,NV,350039,0,100.215,150,3010,500,4010,28.7,631,https://waterdamagerepair.now/plumbing/henderson-nv,https://waterdamagerepair.now/water-damage-restoration/henderson-nv
+Honolulu,HI,344967,0,110.961,165,3330,555,4440,39,249,https://waterdamagerepair.now/plumbing/honolulu-hi,https://waterdamagerepair.now/water-damage-restoration/honolulu-hi
+Anaheim,CA,344561,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/anaheim-ca,https://waterdamagerepair.now/water-damage-restoration/anaheim-ca
+Orlando,FL,334854,0,101.418,150,3040,505,4060,26.62,454,https://waterdamagerepair.now/plumbing/orlando-fl,https://waterdamagerepair.now/water-damage-restoration/orlando-fl
+Lexington,KY,329437,26.2,92.889,140,2790,465,3720,29.75,109,https://waterdamagerepair.now/plumbing/lexington-ky,https://waterdamagerepair.now/water-damage-restoration/lexington-ky
+Stockton,CA,324975,0.1,105.089,160,3150,525,4200,30.24,202,https://waterdamagerepair.now/plumbing/stockton-ca,https://waterdamagerepair.now/water-damage-restoration/stockton-ca
+Riverside,CA,323757,0,106.442,160,3190,530,4260,30.73,879,https://waterdamagerepair.now/plumbing/riverside-ca,https://waterdamagerepair.now/water-damage-restoration/riverside-ca
+Irvine,CA,318683,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/irvine-ca,https://waterdamagerepair.now/water-damage-restoration/irvine-ca
+Corpus Christi,TX,317317,0,92.671,140,2780,465,3710,28.56,133,https://waterdamagerepair.now/plumbing/corpus-christi-tx,https://waterdamagerepair.now/water-damage-restoration/corpus-christi-tx
+Newark,NJ,317303,20.1,112.563,170,3380,565,4500,37.79,200,https://waterdamagerepair.now/plumbing/newark-nj,https://waterdamagerepair.now/water-damage-restoration/newark-nj
+Santa Ana,CA,316184,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/santa-ana-ca,https://waterdamagerepair.now/water-damage-restoration/santa-ana-ca
+Cincinnati,OH,314915,29.3,95.37,145,2860,475,3810,31.33,220,https://waterdamagerepair.now/plumbing/cincinnati-oh,https://waterdamagerepair.now/water-damage-restoration/cincinnati-oh
+Pittsburgh,PA,307668,36.2,94.671,140,2840,475,3790,33.7,450,https://waterdamagerepair.now/plumbing/pittsburgh-pa,https://waterdamagerepair.now/water-damage-restoration/pittsburgh-pa
+St. Paul,MN,307465,80.5,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/saint-paul-mn,https://waterdamagerepair.now/water-damage-restoration/saint-paul-mn
+Greensboro,NC,307381,10.2,92.865,140,2790,465,3710,27.65,191,https://waterdamagerepair.now/plumbing/greensboro-nc,https://waterdamagerepair.now/water-damage-restoration/greensboro-nc
+Jersey City,NJ,302824,20.1,112.563,170,3380,565,4500,37.79,90,https://waterdamagerepair.now/plumbing/jersey-city-nj,https://waterdamagerepair.now/water-damage-restoration/jersey-city-nj
+Durham,NC,301870,7.6,97.572,145,2930,490,3900,28.9,77,https://waterdamagerepair.now/plumbing/durham-nc,https://waterdamagerepair.now/water-damage-restoration/durham-nc
+Lincoln,NE,300619,68.7,91.581,135,2750,460,3660,29.17,121,https://waterdamagerepair.now/plumbing/lincoln-ne,https://waterdamagerepair.now/water-damage-restoration/lincoln-ne
+North Las Vegas,NV,294034,0,100.215,150,3010,500,4010,28.7,631,https://waterdamagerepair.now/plumbing/north-las-vegas-nv,https://waterdamagerepair.now/water-damage-restoration/north-las-vegas-nv
+Plano,TX,293286,5.4,103.09,155,3090,515,4120,29.45,264,https://waterdamagerepair.now/plumbing/plano-tx,https://waterdamagerepair.now/water-damage-restoration/plano-tx
+Anchorage,AK,289600,108.4,105.42,160,3160,525,4220,45,89,https://waterdamagerepair.now/plumbing/anchorage-ak,https://waterdamagerepair.now/water-damage-restoration/anchorage-ak
+Gilbert,AZ,288790,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/gilbert-az,https://waterdamagerepair.now/water-damage-restoration/gilbert-az
+Madison,WI,285300,71.4,97.287,145,2920,485,3890,40.94,128,https://waterdamagerepair.now/plumbing/madison-wi,https://waterdamagerepair.now/water-damage-restoration/madison-wi
+Reno,NV,281714,25.1,101.014,150,3030,505,4040,37.03,170,https://waterdamagerepair.now/plumbing/reno-nv,https://waterdamagerepair.now/water-damage-restoration/reno-nv
+Chandler,AZ,281231,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/chandler-az,https://waterdamagerepair.now/water-damage-restoration/chandler-az
+St. Louis,MO,279695,29.2,95.088,145,2850,475,3800,37.02,58,https://waterdamagerepair.now/plumbing/saint-louis-mo,https://waterdamagerepair.now/water-damage-restoration/saint-louis-mo
+Chula Vista,CA,278546,0,111.887,170,3360,560,4480,34.86,1072,https://waterdamagerepair.now/plumbing/chula-vista-ca,https://waterdamagerepair.now/water-damage-restoration/chula-vista-ca
+Buffalo,NY,276617,50,95.844,145,2880,480,3830,34.73,240,https://waterdamagerepair.now/plumbing/buffalo-ny,https://waterdamagerepair.now/water-damage-restoration/buffalo-ny
+Fort Wayne,IN,273203,46.1,92.572,140,2780,465,3700,37.07,136,https://waterdamagerepair.now/plumbing/fort-wayne-in,https://waterdamagerepair.now/water-damage-restoration/fort-wayne-in
+Lubbock,TX,272086,14.6,91.317,135,2740,455,3650,23.54,137,https://waterdamagerepair.now/plumbing/lubbock-tx,https://waterdamagerepair.now/water-damage-restoration/lubbock-tx
+St. Petersburg,FL,267102,0,100.89,150,3030,505,4040,25,486,https://waterdamagerepair.now/plumbing/saint-petersburg-fl,https://waterdamagerepair.now/water-damage-restoration/saint-petersburg-fl
+Toledo,OH,265638,43.9,91.455,135,2740,455,3660,32.18,99,https://waterdamagerepair.now/plumbing/toledo-oh,https://waterdamagerepair.now/water-damage-restoration/toledo-oh
+Laredo,TX,261260,0,86.956,130,2610,435,3480,22.28,54,https://waterdamagerepair.now/plumbing/laredo-tx,https://waterdamagerepair.now/water-damage-restoration/laredo-tx
+Port St. Lucie,FL,258575,0,100.228,150,3010,500,4010,24.52,169,https://waterdamagerepair.now/plumbing/port-saint-lucie-fl,https://waterdamagerepair.now/water-damage-restoration/port-saint-lucie-fl
+Glendale,AZ,258143,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/glendale-az,https://waterdamagerepair.now/water-damage-restoration/glendale-az
+Irving,TX,258060,2.5,103.09,155,3090,515,4120,29.45,727,https://waterdamagerepair.now/plumbing/irving-tx,https://waterdamagerepair.now/water-damage-restoration/irving-tx
+Winston-Salem,NC,255769,8.1,92.043,140,2760,460,3680,23.67,116,https://waterdamagerepair.now/plumbing/winston-salem-nc,https://waterdamagerepair.now/water-damage-restoration/winston-salem-nc
+Chesapeake,VA,254997,4.5,97.941,145,2940,490,3920,29.75,127,https://waterdamagerepair.now/plumbing/chesapeake-va,https://waterdamagerepair.now/water-damage-restoration/chesapeake-va
+Garland,TX,250431,1.6,103.09,155,3090,515,4120,29.45,727,https://waterdamagerepair.now/plumbing/garland-tx,https://waterdamagerepair.now/water-damage-restoration/garland-tx
+Scottsdale,AZ,246170,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/scottsdale-az,https://waterdamagerepair.now/water-damage-restoration/scottsdale-az
+Boise,ID,237963,23,98.391,150,2950,490,3940,27.38,212,https://waterdamagerepair.now/plumbing/boise-id,https://waterdamagerepair.now/water-damage-restoration/boise-id
+Hialeah,FL,235388,0,114.155,170,3420,570,4570,27.77,1046,https://waterdamagerepair.now/plumbing/hialeah-fl,https://waterdamagerepair.now/water-damage-restoration/hialeah-fl
+Frisco,TX,235208,5.4,103.09,155,3090,515,4120,29.45,264,https://waterdamagerepair.now/plumbing/frisco-tx,https://waterdamagerepair.now/water-damage-restoration/frisco-tx
+Richmond,VA,233655,11.6,97.858,145,2940,490,3910,29.56,49,https://waterdamagerepair.now/plumbing/richmond-va,https://waterdamagerepair.now/water-damage-restoration/richmond-va
+Cape Coral,FL,233025,0,102.349,155,3070,510,4090,24.85,550,https://waterdamagerepair.now/plumbing/cape-coral-fl,https://waterdamagerepair.now/water-damage-restoration/cape-coral-fl
+Norfolk,VA,231105,2.5,97.941,145,2940,490,3920,29.75,57,https://waterdamagerepair.now/plumbing/norfolk-va,https://waterdamagerepair.now/water-damage-restoration/norfolk-va
+Spokane,WA,230609,22.6,100.346,150,3010,500,4010,35,179,https://waterdamagerepair.now/plumbing/spokane-wa,https://waterdamagerepair.now/water-damage-restoration/spokane-wa
+Huntsville,AL,230402,8.4,93.072,140,2790,465,3720,27.42,124,https://waterdamagerepair.now/plumbing/huntsville-al,https://waterdamagerepair.now/water-damage-restoration/huntsville-al
+Santa Clarita,CA,229159,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/santa-clarita-ca,https://waterdamagerepair.now/water-damage-restoration/santa-clarita-ca
+Tacoma,WA,228202,0.5,111.133,165,3330,555,4450,45.78,271,https://waterdamagerepair.now/plumbing/tacoma-wa,https://waterdamagerepair.now/water-damage-restoration/tacoma-wa
+Fremont,CA,228192,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/fremont-ca,https://waterdamagerepair.now/water-damage-restoration/fremont-ca
+McKinney,TX,227526,5.4,103.09,155,3090,515,4120,29.45,264,https://waterdamagerepair.now/plumbing/mckinney-tx,https://waterdamagerepair.now/water-damage-restoration/mckinney-tx
+San Bernardino,CA,224775,0,106.442,160,3190,530,4260,30.73,563,https://waterdamagerepair.now/plumbing/san-bernardino-ca,https://waterdamagerepair.now/water-damage-restoration/san-bernardino-ca
+Baton Rouge,LA,220907,0.6,90.78,135,2720,455,3630,35.69,137,https://waterdamagerepair.now/plumbing/baton-rouge-la,https://waterdamagerepair.now/water-damage-restoration/baton-rouge-la
+Modesto,CA,220592,0,104.108,155,3120,520,4160,30.42,146,https://waterdamagerepair.now/plumbing/modesto-ca,https://waterdamagerepair.now/water-damage-restoration/modesto-ca
+Fontana,CA,218455,0,106.442,160,3190,530,4260,30.73,563,https://waterdamagerepair.now/plumbing/fontana-ca,https://waterdamagerepair.now/water-damage-restoration/fontana-ca
+Salt Lake City,UT,217783,32.1,100.868,150,3030,505,4030,31.15,481,https://waterdamagerepair.now/plumbing/salt-lake-city-ut,https://waterdamagerepair.now/water-damage-restoration/salt-lake-city-ut
+Moreno Valley,CA,213919,0.1,106.442,160,3190,530,4260,30.73,879,https://waterdamagerepair.now/plumbing/moreno-valley-ca,https://waterdamagerepair.now/water-damage-restoration/moreno-valley-ca
+Des Moines,IA,213096,59.2,91.701,140,2750,460,3670,36.08,141,https://waterdamagerepair.now/plumbing/des-moines-ia,https://waterdamagerepair.now/water-damage-restoration/des-moines-ia
+Worcester,MA,211286,53.3,102.523,155,3080,515,4100,39.55,328,https://waterdamagerepair.now/plumbing/worcester-ma,https://waterdamagerepair.now/water-damage-restoration/worcester-ma
+Yonkers,NY,211040,14.2,112.563,170,3380,565,4500,37.79,493,https://waterdamagerepair.now/plumbing/yonkers-ny,https://waterdamagerepair.now/water-damage-restoration/yonkers-ny
+Fayetteville,NC,209496,4.2,91.978,140,2760,460,3680,24.87,91,https://waterdamagerepair.now/plumbing/fayetteville-nc,https://waterdamagerepair.now/water-damage-restoration/fayetteville-nc
+Sioux Falls,SD,209289,90.4,90.631,135,2720,455,3630,26.44,81,https://waterdamagerepair.now/plumbing/sioux-falls-sd,https://waterdamagerepair.now/water-damage-restoration/sioux-falls-sd
+Grand Prairie,TX,207331,2.6,103.09,155,3090,515,4120,29.45,727,https://waterdamagerepair.now/plumbing/grand-prairie-tx,https://waterdamagerepair.now/water-damage-restoration/grand-prairie-tx
+Rochester,NY,207282,53.2,97.035,145,2910,485,3880,35.38,202,https://waterdamagerepair.now/plumbing/rochester-ny,https://waterdamagerepair.now/water-damage-restoration/rochester-ny
+Tallahassee,FL,205089,1.4,93.919,140,2820,470,3760,23.34,98,https://waterdamagerepair.now/plumbing/tallahassee-fl,https://waterdamagerepair.now/water-damage-restoration/tallahassee-fl
+Little Rock,AR,204774,6,89.364,135,2680,445,3570,23.65,127,https://waterdamagerepair.now/plumbing/little-rock-ar,https://waterdamagerepair.now/water-damage-restoration/little-rock-ar
+Amarillo,TX,203729,28.2,91.82,140,2750,460,3670,26.91,61,https://waterdamagerepair.now/plumbing/amarillo-tx,https://waterdamagerepair.now/water-damage-restoration/amarillo-tx
+Overland Park,KS,202893,36.5,92.543,140,2780,465,3700,36.61,181,https://waterdamagerepair.now/plumbing/overland-park-ks,https://waterdamagerepair.now/water-damage-restoration/overland-park-ks
+Columbus,GA,201830,1.6,89.296,135,2680,445,3570,22.79,42,https://waterdamagerepair.now/plumbing/columbus-ga,https://waterdamagerepair.now/water-damage-restoration/columbus-ga
+Augusta,GA,201737,4.6,91.903,140,2760,460,3680,26.29,49,https://waterdamagerepair.now/plumbing/augusta-ga,https://waterdamagerepair.now/water-damage-restoration/augusta-ga
+Mobile,AL,201367,0.5,88.098,130,2640,440,3520,28.56,135,https://waterdamagerepair.now/plumbing/mobile-al,https://waterdamagerepair.now/water-damage-restoration/mobile-al
+Oxnard,CA,200616,0,110.534,165,3320,555,4420,29.95,335,https://waterdamagerepair.now/plumbing/oxnard-ca,https://waterdamagerepair.now/water-damage-restoration/oxnard-ca
+Grand Rapids,MI,200117,52.3,95.546,145,2870,480,3820,38.67,203,https://waterdamagerepair.now/plumbing/grand-rapids-mi,https://waterdamagerepair.now/water-damage-restoration/grand-rapids-mi
+Peoria,AZ,199924,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/peoria-az,https://waterdamagerepair.now/water-damage-restoration/peoria-az
+Vancouver,WA,198992,1.3,105.421,160,3160,525,4220,48.56,199,https://waterdamagerepair.now/plumbing/vancouver-wa,https://waterdamagerepair.now/water-damage-restoration/vancouver-wa
+Knoxville,TN,198722,10.5,92.569,140,2780,465,3700,28.78,169,https://waterdamagerepair.now/plumbing/knoxville-tn,https://waterdamagerepair.now/water-damage-restoration/knoxville-tn
+Birmingham,AL,196357,6.2,91.644,135,2750,460,3670,28.89,220,https://waterdamagerepair.now/plumbing/birmingham-al,https://waterdamagerepair.now/water-damage-restoration/birmingham-al
+Montgomery,AL,195818,3,89.682,135,2690,450,3590,27.87,53,https://waterdamagerepair.now/plumbing/montgomery-al,https://waterdamagerepair.now/water-damage-restoration/montgomery-al
+Providence,RI,194706,34,101.773,155,3050,510,4070,38.37,262,https://waterdamagerepair.now/plumbing/providence-ri,https://waterdamagerepair.now/water-damage-restoration/providence-ri
+Huntington Beach,CA,193151,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/huntington-beach-ca,https://waterdamagerepair.now/water-damage-restoration/huntington-beach-ca
+Brownsville,TX,191967,0,85.975,130,2580,430,3440,22.53,71,https://waterdamagerepair.now/plumbing/brownsville-tx,https://waterdamagerepair.now/water-damage-restoration/brownsville-tx
+Chattanooga,TN,191496,6.9,91.464,135,2740,455,3660,28.23,125,https://waterdamagerepair.now/plumbing/chattanooga-tn,https://waterdamagerepair.now/water-damage-restoration/chattanooga-tn
+Fort Lauderdale,FL,190641,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/fort-lauderdale-fl,https://waterdamagerepair.now/water-damage-restoration/fort-lauderdale-fl
+Tempe,AZ,190114,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/tempe-az,https://waterdamagerepair.now/water-damage-restoration/tempe-az
+Akron,OH,189664,44.4,93.37,140,2800,465,3730,30.5,129,https://waterdamagerepair.now/plumbing/akron-oh,https://waterdamagerepair.now/water-damage-restoration/akron-oh
+Glendale,CA,187823,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/glendale-ca,https://waterdamagerepair.now/water-damage-restoration/glendale-ca
+Clarksville,TN,185690,19.7,90.947,135,2730,455,3640,28.33,56,https://waterdamagerepair.now/plumbing/clarksville-tn,https://waterdamagerepair.now/water-damage-restoration/clarksville-tn
+Ontario,CA,185285,0,106.442,160,3190,530,4260,30.73,563,https://waterdamagerepair.now/plumbing/ontario-ca,https://waterdamagerepair.now/water-damage-restoration/ontario-ca
+Newport News,VA,183056,8.1,97.941,145,2940,490,3920,29.75,46,https://waterdamagerepair.now/plumbing/newport-news-va,https://waterdamagerepair.now/water-damage-restoration/newport-news-va
+Elk Grove,CA,182797,0,106.67,160,3200,535,4270,31.35,461,https://waterdamagerepair.now/plumbing/elk-grove-ca,https://waterdamagerepair.now/water-damage-restoration/elk-grove-ca
+Cary,NC,182659,7.6,98.157,145,2940,490,3930,29.1,395,https://waterdamagerepair.now/plumbing/cary-nc,https://waterdamagerepair.now/water-damage-restoration/cary-nc
+Aurora,IL,180710,59.8,103.595,155,3110,520,4140,49.7,222,https://waterdamagerepair.now/plumbing/aurora-il,https://waterdamagerepair.now/water-damage-restoration/aurora-il
+Salem,OR,180406,2.4,103.649,155,3110,520,4150,38.76,92,https://waterdamagerepair.now/plumbing/salem-or,https://waterdamagerepair.now/water-damage-restoration/salem-or
+Pembroke Pines,FL,179326,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/pembroke-pines-fl,https://waterdamagerepair.now/water-damage-restoration/pembroke-pines-fl
+Eugene,OR,178786,2.6,101.568,150,3050,510,4060,40.82,104,https://waterdamagerepair.now/plumbing/eugene-or,https://waterdamagerepair.now/water-damage-restoration/eugene-or
+Santa Rosa,CA,177524,0.1,107.784,160,3230,540,4310,31.11,262,https://waterdamagerepair.now/plumbing/santa-rosa-ca,https://waterdamagerepair.now/water-damage-restoration/santa-rosa-ca
+Rancho Cucamonga,CA,176675,0,106.442,160,3190,530,4260,30.73,563,https://waterdamagerepair.now/plumbing/rancho-cucamonga-ca,https://waterdamagerepair.now/water-damage-restoration/rancho-cucamonga-ca
+Shreveport,LA,176578,1.6,84.766,125,2540,425,3390,28.71,94,https://waterdamagerepair.now/plumbing/shreveport-la,https://waterdamagerepair.now/water-damage-restoration/shreveport-la
+Garden Grove,CA,172361,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/garden-grove-ca,https://waterdamagerepair.now/water-damage-restoration/garden-grove-ca
+Oceanside,CA,170941,0,111.887,170,3360,560,4480,34.86,1072,https://waterdamagerepair.now/plumbing/oceanside-ca,https://waterdamagerepair.now/water-damage-restoration/oceanside-ca
+Fort Collins,CO,170924,59.7,101.128,150,3030,505,4050,29.14,185,https://waterdamagerepair.now/plumbing/fort-collins-co,https://waterdamagerepair.now/water-damage-restoration/fort-collins-co
+Springfield,MO,170596,25.7,88.585,135,2660,445,3540,29.52,97,https://waterdamagerepair.now/plumbing/springfield-mo,https://waterdamagerepair.now/water-damage-restoration/springfield-mo
+Murfreesboro,TN,168387,13.7,96.338,145,2890,480,3850,28.9,90,https://waterdamagerepair.now/plumbing/murfreesboro-tn,https://waterdamagerepair.now/water-damage-restoration/murfreesboro-tn
+Surprise,AZ,167564,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/surprise-az,https://waterdamagerepair.now/water-damage-restoration/surprise-az
+Lancaster,CA,167426,9.4,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/lancaster-ca,https://waterdamagerepair.now/water-damage-restoration/lancaster-ca
+Denton,TX,165998,6.2,103.09,155,3090,515,4120,29.45,234,https://waterdamagerepair.now/plumbing/denton-tx,https://waterdamagerepair.now/water-damage-restoration/denton-tx
+Roseville,CA,163304,0.2,106.67,160,3200,535,4270,31.35,209,https://waterdamagerepair.now/plumbing/roseville-ca,https://waterdamagerepair.now/water-damage-restoration/roseville-ca
+Palmdale,CA,162536,2.5,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/palmdale-ca,https://waterdamagerepair.now/water-damage-restoration/palmdale-ca
+Corona,CA,161540,0,106.442,160,3190,530,4260,30.73,879,https://waterdamagerepair.now/plumbing/corona-ca,https://waterdamagerepair.now/water-damage-restoration/corona-ca
+Salinas,CA,160783,0,109.042,165,3270,545,4360,30.98,131,https://waterdamagerepair.now/plumbing/salinas-ca,https://waterdamagerepair.now/water-damage-restoration/salinas-ca
+Killeen,TX,160616,2.7,91.132,135,2730,455,3650,27.22,94,https://waterdamagerepair.now/plumbing/killeen-tx,https://waterdamagerepair.now/water-damage-restoration/killeen-tx
+Paterson,NJ,160463,22.3,112.563,170,3380,565,4500,37.79,215,https://waterdamagerepair.now/plumbing/paterson-nj,https://waterdamagerepair.now/water-damage-restoration/paterson-nj
+Alexandria,VA,159102,9.9,108.884,165,3270,545,4360,34.55,22,https://waterdamagerepair.now/plumbing/alexandria-va,https://waterdamagerepair.now/water-damage-restoration/alexandria-va
+Hollywood,FL,159073,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/hollywood-fl,https://waterdamagerepair.now/water-damage-restoration/hollywood-fl
+Hayward,CA,158440,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/hayward-ca,https://waterdamagerepair.now/water-damage-restoration/hayward-ca
+Charleston,SC,157665,0.1,100.962,150,3030,505,4040,27.58,151,https://waterdamagerepair.now/plumbing/charleston-sc,https://waterdamagerepair.now/water-damage-restoration/charleston-sc
+Macon,GA,157056,3.4,88.528,135,2660,445,3540,23.13,27,https://waterdamagerepair.now/plumbing/macon-ga,https://waterdamagerepair.now/water-damage-restoration/macon-ga
+Lakewood,CO,156868,61.5,105.782,160,3170,530,4230,30.72,316,https://waterdamagerepair.now/plumbing/lakewood-co,https://waterdamagerepair.now/water-damage-restoration/lakewood-co
+Sunnyvale,CA,156792,0,110.423,165,3310,550,4420,51.71,512,https://waterdamagerepair.now/plumbing/sunnyvale-ca,https://waterdamagerepair.now/water-damage-restoration/sunnyvale-ca
+Kansas City,KS,156752,30.7,92.543,140,2780,465,3700,36.61,47,https://waterdamagerepair.now/plumbing/kansas-city-ks,https://waterdamagerepair.now/water-damage-restoration/kansas-city-ks
+Springfield,MA,154888,59.7,96.061,145,2880,480,3840,44.27,122,https://waterdamagerepair.now/plumbing/springfield-ma,https://waterdamagerepair.now/water-damage-restoration/springfield-ma
+Bellevue,WA,154377,1.6,111.133,165,3330,555,4450,45.78,468,https://waterdamagerepair.now/plumbing/bellevue-wa,https://waterdamagerepair.now/water-damage-restoration/bellevue-wa
+Naperville,IL,153124,59.8,103.595,155,3110,520,4140,49.7,388,https://waterdamagerepair.now/plumbing/naperville-il,https://waterdamagerepair.now/water-damage-restoration/naperville-il
+Joliet,IL,151837,61.7,103.595,155,3110,520,4140,49.7,293,https://waterdamagerepair.now/plumbing/joliet-il,https://waterdamagerepair.now/water-damage-restoration/joliet-il
+Bridgeport,CT,151599,26.1,106.864,160,3210,535,4270,38.32,98,https://waterdamagerepair.now/plumbing/bridgeport-ct,https://waterdamagerepair.now/water-damage-restoration/bridgeport-ct
+Mesquite,TX,150140,1.6,103.09,155,3090,515,4120,29.45,727,https://waterdamagerepair.now/plumbing/mesquite-tx,https://waterdamagerepair.now/water-damage-restoration/mesquite-tx
+Pasadena,TX,149617,0,98.629,150,2960,495,3950,29.47,1187,https://waterdamagerepair.now/plumbing/pasadena-tx,https://waterdamagerepair.now/water-damage-restoration/pasadena-tx
+Olathe,KS,149035,36.5,92.543,140,2780,465,3700,36.61,181,https://waterdamagerepair.now/plumbing/olathe-ks,https://waterdamagerepair.now/water-damage-restoration/olathe-ks
+Escondido,CA,148847,0.2,111.887,170,3360,560,4480,34.86,1072,https://waterdamagerepair.now/plumbing/escondido-ca,https://waterdamagerepair.now/water-damage-restoration/escondido-ca
+Savannah,GA,148808,0.7,95.206,145,2860,475,3810,29.1,85,https://waterdamagerepair.now/plumbing/savannah-ga,https://waterdamagerepair.now/water-damage-restoration/savannah-ga
+McAllen,TX,148782,0,85.895,130,2580,430,3440,22.17,138,https://waterdamagerepair.now/plumbing/mcallen-tx,https://waterdamagerepair.now/water-damage-restoration/mcallen-tx
+Gainesville,FL,148720,0.3,96.733,145,2900,485,3870,24.81,81,https://waterdamagerepair.now/plumbing/gainesville-fl,https://waterdamagerepair.now/water-damage-restoration/gainesville-fl
+Pomona,CA,147966,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/pomona-ca,https://waterdamagerepair.now/water-damage-restoration/pomona-ca
+Rockford,IL,147486,61.1,92.154,140,2760,460,3690,45.31,88,https://waterdamagerepair.now/plumbing/rockford-il,https://waterdamagerepair.now/water-damage-restoration/rockford-il
+Thornton,CO,146689,61.5,105.782,160,3170,530,4230,30.72,268,https://waterdamagerepair.now/plumbing/thornton-co,https://waterdamagerepair.now/water-damage-restoration/thornton-co
+Waco,TX,146608,2.2,92.55,140,2780,465,3700,27.67,109,https://waterdamagerepair.now/plumbing/waco-tx,https://waterdamagerepair.now/water-damage-restoration/waco-tx
+Visalia,CA,146271,0.4,99.825,150,2990,500,3990,29.19,104,https://waterdamagerepair.now/plumbing/visalia-ca,https://waterdamagerepair.now/water-damage-restoration/visalia-ca
+Syracuse,NY,146097,57.3,95.742,145,2870,480,3830,32.23,134,https://waterdamagerepair.now/plumbing/syracuse-ny,https://waterdamagerepair.now/water-damage-restoration/syracuse-ny
+Columbia,SC,144788,1.8,93.662,140,2810,470,3750,25.04,91,https://waterdamagerepair.now/plumbing/columbia-sc,https://waterdamagerepair.now/water-damage-restoration/columbia-sc
+Midland,TX,143687,6.2,95.783,145,2870,480,3830,29.18,69,https://waterdamagerepair.now/plumbing/midland-tx,https://waterdamagerepair.now/water-damage-restoration/midland-tx
+Miramar,FL,143242,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/miramar-fl,https://waterdamagerepair.now/water-damage-restoration/miramar-fl
+Palm Bay,FL,142023,0,100.005,150,3000,500,4000,28.74,269,https://waterdamagerepair.now/plumbing/palm-bay-fl,https://waterdamagerepair.now/water-damage-restoration/palm-bay-fl
+Jackson,MS,141449,2,89.048,135,2670,445,3560,27.48,49,https://waterdamagerepair.now/plumbing/jackson-ms,https://waterdamagerepair.now/water-damage-restoration/jackson-ms
+Coral Springs,FL,140808,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/coral-springs-fl,https://waterdamagerepair.now/water-damage-restoration/coral-springs-fl
+Victorville,CA,140721,2.1,106.442,160,3190,530,4260,30.73,563,https://waterdamagerepair.now/plumbing/victorville-ca,https://waterdamagerepair.now/water-damage-restoration/victorville-ca
+Elizabeth,NJ,140413,20.1,112.563,170,3380,565,4500,37.79,207,https://waterdamagerepair.now/plumbing/elizabeth-nj,https://waterdamagerepair.now/water-damage-restoration/elizabeth-nj
+Fullerton,CA,140054,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/fullerton-ca,https://waterdamagerepair.now/water-damage-restoration/fullerton-ca
+Meridian,ID,139740,23,98.391,150,2950,490,3940,27.38,212,https://waterdamagerepair.now/plumbing/meridian-id,https://waterdamagerepair.now/water-damage-restoration/meridian-id
+Torrance,CA,139576,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/torrance-ca,https://waterdamagerepair.now/water-damage-restoration/torrance-ca
+Stamford,CT,139134,31.5,106.864,160,3210,535,4270,38.32,263,https://waterdamagerepair.now/plumbing/stamford-ct,https://waterdamagerepair.now/water-damage-restoration/stamford-ct
+West Valley City,UT,138144,32.1,100.868,150,3030,505,4030,31.15,481,https://waterdamagerepair.now/plumbing/west-valley-city-ut,https://waterdamagerepair.now/water-damage-restoration/west-valley-city-ut
+Orange,CA,137941,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/orange-ca,https://waterdamagerepair.now/water-damage-restoration/orange-ca
+Cedar Rapids,IA,137904,70.3,88.963,135,2670,445,3560,40.01,69,https://waterdamagerepair.now/plumbing/cedar-rapids-ia,https://waterdamagerepair.now/water-damage-restoration/cedar-rapids-ia
+Warren,MI,137686,41,100.298,150,3010,500,4010,41.53,261,https://waterdamagerepair.now/plumbing/warren-mi,https://waterdamagerepair.now/water-damage-restoration/warren-mi
+Hampton,VA,137596,5.6,97.941,145,2940,490,3920,29.75,39,https://waterdamagerepair.now/plumbing/hampton-va,https://waterdamagerepair.now/water-damage-restoration/hampton-va
+New Haven,CT,137562,29.4,104.559,155,3140,525,4180,37.32,196,https://waterdamagerepair.now/plumbing/new-haven-ct,https://waterdamagerepair.now/water-damage-restoration/new-haven-ct
+Pasadena,CA,137195,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/pasadena-ca,https://waterdamagerepair.now/water-damage-restoration/pasadena-ca
+Kent,WA,136588,1,111.133,165,3330,555,4450,45.78,468,https://waterdamagerepair.now/plumbing/kent-wa,https://waterdamagerepair.now/water-damage-restoration/kent-wa
+Dayton,OH,136346,39.7,92.694,140,2780,465,3710,30.26,140,https://waterdamagerepair.now/plumbing/dayton-oh,https://waterdamagerepair.now/water-damage-restoration/dayton-oh
+Fargo,ND,136285,107.6,90.871,135,2730,455,3630,30.46,90,https://waterdamagerepair.now/plumbing/fargo-nd,https://waterdamagerepair.now/water-damage-restoration/fargo-nd
+Lewisville,TX,135983,2.5,103.09,155,3090,515,4120,29.45,234,https://waterdamagerepair.now/plumbing/lewisville-tx,https://waterdamagerepair.now/water-damage-restoration/lewisville-tx
+Carrollton,TX,135456,2.5,103.09,155,3090,515,4120,29.45,234,https://waterdamagerepair.now/plumbing/carrollton-tx,https://waterdamagerepair.now/water-damage-restoration/carrollton-tx
+Round Rock,TX,135359,0.3,98.066,145,2940,490,3920,30.2,267,https://waterdamagerepair.now/plumbing/round-rock-tx,https://waterdamagerepair.now/water-damage-restoration/round-rock-tx
+Sterling Heights,MI,134342,51.8,100.298,150,3010,500,4010,41.53,261,https://waterdamagerepair.now/plumbing/sterling-heights-mi,https://waterdamagerepair.now/water-damage-restoration/sterling-heights-mi
+Santa Clara,CA,133132,0,110.423,165,3310,550,4420,51.71,512,https://waterdamagerepair.now/plumbing/santa-clara-ca,https://waterdamagerepair.now/water-damage-restoration/santa-clara-ca
+Norman,OK,131010,15.2,90.408,135,2710,450,3620,28.44,128,https://waterdamagerepair.now/plumbing/norman-ok,https://waterdamagerepair.now/water-damage-restoration/norman-ok
+Columbia,MO,130900,34.8,89.438,135,2680,445,3580,27.89,64,https://waterdamagerepair.now/plumbing/columbia-mo,https://waterdamagerepair.now/water-damage-restoration/columbia-mo
+Abilene,TX,130501,5.6,90.364,135,2710,450,3610,24.9,58,https://waterdamagerepair.now/plumbing/abilene-tx,https://waterdamagerepair.now/water-damage-restoration/abilene-tx
+Pearland,TX,129620,0,98.629,150,2960,495,3950,29.47,115,https://waterdamagerepair.now/plumbing/pearland-tx,https://waterdamagerepair.now/water-damage-restoration/pearland-tx
+Athens,GA,128691,4.4,93.343,140,2800,465,3730,27.76,15,https://waterdamagerepair.now/plumbing/athens-ga,https://waterdamagerepair.now/water-damage-restoration/athens-ga
+College Station,TX,128023,0.7,90.951,135,2730,455,3640,23.93,82,https://waterdamagerepair.now/plumbing/college-station-tx,https://waterdamagerepair.now/water-damage-restoration/college-station-tx
+Clovis,CA,127993,0,102.158,155,3060,510,4090,30.96,229,https://waterdamagerepair.now/plumbing/clovis-ca,https://waterdamagerepair.now/water-damage-restoration/clovis-ca
+West Palm Beach,FL,127744,0,114.155,170,3420,570,4570,27.77,711,https://waterdamagerepair.now/plumbing/west-palm-beach-fl,https://waterdamagerepair.now/water-damage-restoration/west-palm-beach-fl
+Allentown,PA,127138,39.6,99.968,150,3000,500,4000,31.22,89,https://waterdamagerepair.now/plumbing/allentown-pa,https://waterdamagerepair.now/water-damage-restoration/allentown-pa
+North Charleston,SC,126005,1.1,100.962,150,3030,505,4040,27.58,151,https://waterdamagerepair.now/plumbing/north-charleston-sc,https://waterdamagerepair.now/water-damage-restoration/north-charleston-sc
+Simi Valley,CA,125778,0,110.534,165,3320,555,4420,29.95,335,https://waterdamagerepair.now/plumbing/simi-valley-ca,https://waterdamagerepair.now/water-damage-restoration/simi-valley-ca
+Topeka,KS,125467,39.9,88.82,135,2660,445,3550,36.1,49,https://waterdamagerepair.now/plumbing/topeka-ks,https://waterdamagerepair.now/water-damage-restoration/topeka-ks
+Wilmington,NC,125284,2.2,96.422,145,2890,480,3860,27.11,124,https://waterdamagerepair.now/plumbing/wilmington-nc,https://waterdamagerepair.now/water-damage-restoration/wilmington-nc
+Lakeland,FL,124990,0,97.141,145,2910,485,3890,24.62,231,https://waterdamagerepair.now/plumbing/lakeland-fl,https://waterdamagerepair.now/water-damage-restoration/lakeland-fl
+Thousand Oaks,CA,124229,0,110.534,165,3320,555,4420,29.95,335,https://waterdamagerepair.now/plumbing/thousand-oaks-ca,https://waterdamagerepair.now/water-damage-restoration/thousand-oaks-ca
+Concord,CA,124016,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/concord-ca,https://waterdamagerepair.now/water-damage-restoration/concord-ca
+Rochester,MN,123624,86.4,90.821,135,2720,455,3630,40.81,41,https://waterdamagerepair.now/plumbing/rochester-mn,https://waterdamagerepair.now/water-damage-restoration/rochester-mn
+Vallejo,CA,123475,0.5,108.479,165,3250,540,4340,34.41,110,https://waterdamagerepair.now/plumbing/vallejo-ca,https://waterdamagerepair.now/water-damage-restoration/vallejo-ca
+Ann Arbor,MI,122925,63.9,100.88,150,3030,505,4040,37.6,70,https://waterdamagerepair.now/plumbing/ann-arbor-mi,https://waterdamagerepair.now/water-damage-restoration/ann-arbor-mi
+Broken Arrow,OK,122756,19.5,89.214,135,2680,445,3570,28.58,247,https://waterdamagerepair.now/plumbing/broken-arrow-ok,https://waterdamagerepair.now/water-damage-restoration/broken-arrow-ok
+Fairfield,CA,122646,0.3,108.479,165,3250,540,4340,34.41,110,https://waterdamagerepair.now/plumbing/fairfield-ca,https://waterdamagerepair.now/water-damage-restoration/fairfield-ca
+Lafayette,LA,122280,0.3,87.209,130,2620,435,3490,27.85,112,https://waterdamagerepair.now/plumbing/lafayette-la,https://waterdamagerepair.now/water-damage-restoration/lafayette-la
+Hartford,CT,122129,43.6,102.746,155,3080,515,4110,37.11,323,https://waterdamagerepair.now/plumbing/hartford-ct,https://waterdamagerepair.now/water-damage-restoration/hartford-ct
+Arvada,CO,121873,61.5,105.782,160,3170,530,4230,30.72,316,https://waterdamagerepair.now/plumbing/arvada-co,https://waterdamagerepair.now/water-damage-restoration/arvada-co
+Berkeley,CA,121749,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/berkeley-ca,https://waterdamagerepair.now/water-damage-restoration/berkeley-ca
+Independence,MO,121629,36.2,92.543,140,2780,465,3700,36.61,193,https://waterdamagerepair.now/plumbing/independence-mo,https://waterdamagerepair.now/water-damage-restoration/independence-mo
+Billings,MT,121483,59.2,93.526,140,2810,470,3740,39.27,89,https://waterdamagerepair.now/plumbing/billings-mt,https://waterdamagerepair.now/water-damage-restoration/billings-mt
+Cambridge,MA,121186,28.8,108.266,160,3250,540,4330,46.52,770,https://waterdamagerepair.now/plumbing/cambridge-ma,https://waterdamagerepair.now/water-damage-restoration/cambridge-ma
+Lowell,MA,120418,45.4,108.266,160,3250,540,4330,46.52,770,https://waterdamagerepair.now/plumbing/lowell-ma,https://waterdamagerepair.now/water-damage-restoration/lowell-ma
+Odessa,TX,119748,4.2,93.896,140,2820,470,3760,29.74,44,https://waterdamagerepair.now/plumbing/odessa-tx,https://waterdamagerepair.now/water-damage-restoration/odessa-tx
+High Point,NC,118601,10.2,92.865,140,2790,465,3710,27.65,191,https://waterdamagerepair.now/plumbing/high-point-nc,https://waterdamagerepair.now/water-damage-restoration/high-point-nc
+League City,TX,118456,0,98.629,150,2960,495,3950,29.47,82,https://waterdamagerepair.now/plumbing/league-city-tx,https://waterdamagerepair.now/water-damage-restoration/league-city-tx
+Antioch,CA,118453,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/antioch-ca,https://waterdamagerepair.now/water-damage-restoration/antioch-ca
+Richardson,TX,118221,1.6,103.09,155,3090,515,4120,29.45,727,https://waterdamagerepair.now/plumbing/richardson-tx,https://waterdamagerepair.now/water-damage-restoration/richardson-tx
+Goodyear,AZ,118186,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/goodyear-az,https://waterdamagerepair.now/water-damage-restoration/goodyear-az
+Pompano Beach,FL,118104,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/pompano-beach-fl,https://waterdamagerepair.now/water-damage-restoration/pompano-beach-fl
+Nampa,ID,117350,23,98.391,150,2950,490,3940,27.38,143,https://waterdamagerepair.now/plumbing/nampa-id,https://waterdamagerepair.now/water-damage-restoration/nampa-id
+Menifee,CA,117041,0.1,106.442,160,3190,530,4260,30.73,879,https://waterdamagerepair.now/plumbing/menifee-ca,https://waterdamagerepair.now/water-damage-restoration/menifee-ca
+Las Cruces,NM,116998,3.4,90.212,135,2710,450,3610,26.23,58,https://waterdamagerepair.now/plumbing/las-cruces-nm,https://waterdamagerepair.now/water-damage-restoration/las-cruces-nm
+Clearwater,FL,116811,0,100.89,150,3030,505,4040,25,486,https://waterdamagerepair.now/plumbing/clearwater-fl,https://waterdamagerepair.now/water-damage-restoration/clearwater-fl
+West Jordan,UT,116688,32.1,100.868,150,3030,505,4030,31.15,481,https://waterdamagerepair.now/plumbing/west-jordan-ut,https://waterdamagerepair.now/water-damage-restoration/west-jordan-ut
+New Braunfels,TX,116477,0.7,94.716,140,2840,475,3790,27.97,83,https://waterdamagerepair.now/plumbing/new-braunfels-tx,https://waterdamagerepair.now/water-damage-restoration/new-braunfels-tx
+Manchester,NH,116386,52.1,105.657,160,3170,530,4230,32.54,206,https://waterdamagerepair.now/plumbing/manchester-nh,https://waterdamagerepair.now/water-damage-restoration/manchester-nh
+Miami Gardens,FL,116173,0,114.155,170,3420,570,4570,27.77,1046,https://waterdamagerepair.now/plumbing/miami-gardens-fl,https://waterdamagerepair.now/water-damage-restoration/miami-gardens-fl
+Waterbury,CT,115908,46.6,99.778,150,2990,500,3990,36.96,180,https://waterdamagerepair.now/plumbing/waterbury-ct,https://waterdamagerepair.now/water-damage-restoration/waterbury-ct
+Provo,UT,115479,30.2,98.232,145,2950,490,3930,27.47,247,https://waterdamagerepair.now/plumbing/provo-ut,https://waterdamagerepair.now/water-damage-restoration/provo-ut
+Evansville,IN,115395,23.9,91.528,135,2750,460,3660,35.19,60,https://waterdamagerepair.now/plumbing/evansville-in,https://waterdamagerepair.now/water-damage-restoration/evansville-in
+Richmond,CA,115353,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/richmond-ca,https://waterdamagerepair.now/water-damage-restoration/richmond-ca
+Westminster,CO,115302,61.5,105.782,160,3170,530,4230,30.72,268,https://waterdamagerepair.now/plumbing/westminster-co,https://waterdamagerepair.now/water-damage-restoration/westminster-co
+Elgin,IL,114701,59.8,103.595,155,3110,520,4140,49.7,222,https://waterdamagerepair.now/plumbing/elgin-il,https://waterdamagerepair.now/water-damage-restoration/elgin-il
+Conroe,TX,114581,0.7,98.629,150,2960,495,3950,29.47,254,https://waterdamagerepair.now/plumbing/conroe-tx,https://waterdamagerepair.now/water-damage-restoration/conroe-tx
+Greeley,CO,114363,61.7,100.176,150,3010,500,4010,28.53,149,https://waterdamagerepair.now/plumbing/greeley-co,https://waterdamagerepair.now/water-damage-restoration/greeley-co
+Lansing,MI,114336,59.3,94.991,140,2850,475,3800,37.59,52,https://waterdamagerepair.now/plumbing/lansing-mi,https://waterdamagerepair.now/water-damage-restoration/lansing-mi
+Buckeye,AZ,114334,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/buckeye-az,https://waterdamagerepair.now/water-damage-restoration/buckeye-az
+Tuscaloosa,AL,114288,3.5,87.722,130,2630,440,3510,28.62,59,https://waterdamagerepair.now/plumbing/tuscaloosa-al,https://waterdamagerepair.now/water-damage-restoration/tuscaloosa-al
+Allen,TX,113746,5.4,103.09,155,3090,515,4120,29.45,264,https://waterdamagerepair.now/plumbing/allen-tx,https://waterdamagerepair.now/water-damage-restoration/allen-tx
+Carlsbad,CA,113575,0,111.887,170,3360,560,4480,34.86,1072,https://waterdamagerepair.now/plumbing/carlsbad-ca,https://waterdamagerepair.now/water-damage-restoration/carlsbad-ca
+Everett,WA,113011,1.6,111.133,165,3330,555,4450,45.78,325,https://waterdamagerepair.now/plumbing/everett-wa,https://waterdamagerepair.now/water-damage-restoration/everett-wa
+Springfield,IL,112949,40.8,92.745,140,2780,465,3710,45.37,62,https://waterdamagerepair.now/plumbing/springfield-il,https://waterdamagerepair.now/water-damage-restoration/springfield-il
+Beaumont,TX,112893,0.1,90.046,135,2700,450,3600,29.92,67,https://waterdamagerepair.now/plumbing/beaumont-tx,https://waterdamagerepair.now/water-damage-restoration/beaumont-tx
+Murrieta,CA,112539,0.1,106.442,160,3190,530,4260,30.73,879,https://waterdamagerepair.now/plumbing/murrieta-ca,https://waterdamagerepair.now/water-damage-restoration/murrieta-ca
+Rio Rancho,NM,112524,12.7,95.546,145,2870,480,3820,30.72,41,https://waterdamagerepair.now/plumbing/rio-rancho-nm,https://waterdamagerepair.now/water-damage-restoration/rio-rancho-nm
+Temecula,CA,112431,0.1,106.442,160,3190,530,4260,30.73,879,https://waterdamagerepair.now/plumbing/temecula-ca,https://waterdamagerepair.now/water-damage-restoration/temecula-ca
+Concord,NC,112395,7.2,97.348,145,2920,485,3890,28.22,112,https://waterdamagerepair.now/plumbing/concord-nc,https://waterdamagerepair.now/water-damage-restoration/concord-nc
+Tyler,TX,112219,1.8,92.156,140,2760,460,3690,23.59,95,https://waterdamagerepair.now/plumbing/tyler-tx,https://waterdamagerepair.now/water-damage-restoration/tyler-tx
+Davie,FL,112052,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/davie-fl,https://waterdamagerepair.now/water-damage-restoration/davie-fl
+South Fulton,GA,112003,3.8,100.058,150,3000,500,4000,28.07,124,https://waterdamagerepair.now/plumbing/south-fulton-ga,https://waterdamagerepair.now/water-damage-restoration/south-fulton-ga
+Peoria,IL,111696,47.6,91.231,135,2740,455,3650,40.91,64,https://waterdamagerepair.now/plumbing/peoria-il,https://waterdamagerepair.now/water-damage-restoration/peoria-il
+Sparks,NV,111520,25.1,101.014,150,3030,505,4040,37.03,170,https://waterdamagerepair.now/plumbing/sparks-nv,https://waterdamagerepair.now/water-damage-restoration/sparks-nv
+Gresham,OR,111507,1.1,105.421,160,3160,525,4220,48.56,171,https://waterdamagerepair.now/plumbing/gresham-or,https://waterdamagerepair.now/water-damage-restoration/gresham-or
+Santa Maria,CA,111346,0,108.798,165,3260,545,4350,29.33,185,https://waterdamagerepair.now/plumbing/santa-maria-ca,https://waterdamagerepair.now/water-damage-restoration/santa-maria-ca
+Pueblo,CO,111166,84.1,91.762,140,2750,460,3670,31.11,54,https://waterdamagerepair.now/plumbing/pueblo-co,https://waterdamagerepair.now/water-damage-restoration/pueblo-co
+Hillsboro,OR,110337,2.9,105.421,160,3160,525,4220,48.56,147,https://waterdamagerepair.now/plumbing/hillsboro-or,https://waterdamagerepair.now/water-damage-restoration/hillsboro-or
+Sugar Land,TX,109851,0.2,98.629,150,2960,495,3950,29.47,193,https://waterdamagerepair.now/plumbing/sugar-land-tx,https://waterdamagerepair.now/water-damage-restoration/sugar-land-tx
+Ventura,CA,109831,0,110.534,165,3320,555,4420,29.95,335,https://waterdamagerepair.now/plumbing/ventura-ca,https://waterdamagerepair.now/water-damage-restoration/ventura-ca
+Downey,CA,109368,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/downey-ca,https://waterdamagerepair.now/water-damage-restoration/downey-ca
+Costa Mesa,CA,109131,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/costa-mesa-ca,https://waterdamagerepair.now/water-damage-restoration/costa-mesa-ca
+Centennial,CO,108853,60.2,105.782,160,3170,530,4230,30.72,251,https://waterdamagerepair.now/plumbing/centennial-co,https://waterdamagerepair.now/water-damage-restoration/centennial-co
+Edinburg,TX,108733,0,85.895,130,2580,430,3440,22.17,138,https://waterdamagerepair.now/plumbing/edinburg-tx,https://waterdamagerepair.now/water-damage-restoration/edinburg-tx
+Spokane Valley,WA,108267,22.6,100.346,150,3010,500,4010,35,179,https://waterdamagerepair.now/plumbing/spokane-valley-wa,https://waterdamagerepair.now/water-damage-restoration/spokane-valley-wa
+Jurupa Valley,CA,108154,0,106.442,160,3190,530,4260,30.73,879,https://waterdamagerepair.now/plumbing/jurupa-valley-ca,https://waterdamagerepair.now/water-damage-restoration/jurupa-valley-ca
+Bend,OR,106926,50.1,103.607,155,3110,520,4140,44.39,117,https://waterdamagerepair.now/plumbing/bend-or,https://waterdamagerepair.now/water-damage-restoration/bend-or
+West Covina,CA,106920,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/west-covina-ca,https://waterdamagerepair.now/water-damage-restoration/west-covina-ca
+Boulder,CO,106803,47.7,105.202,160,3160,525,4210,31.2,95,https://waterdamagerepair.now/plumbing/boulder-co,https://waterdamagerepair.now/water-damage-restoration/boulder-co
+Palm Coast,FL,106729,0,99.367,150,2980,495,3970,24.28,43,https://waterdamagerepair.now/plumbing/palm-coast-fl,https://waterdamagerepair.now/water-damage-restoration/palm-coast-fl
+Lee's Summit,MO,106419,36.2,92.543,140,2780,465,3700,36.61,193,https://waterdamagerepair.now/plumbing/lees-summit-mo,https://waterdamagerepair.now/water-damage-restoration/lees-summit-mo
+Dearborn,MI,106377,44.8,100.298,150,3010,500,4010,41.53,301,https://waterdamagerepair.now/plumbing/dearborn-mi,https://waterdamagerepair.now/water-damage-restoration/dearborn-mi
+Green Bay,WI,106311,76.1,93.086,140,2790,465,3720,43.54,86,https://waterdamagerepair.now/plumbing/green-bay-wi,https://waterdamagerepair.now/water-damage-restoration/green-bay-wi
+St. George,UT,106288,3,97.321,145,2920,485,3890,27.27,144,https://waterdamagerepair.now/plumbing/saint-george-ut,https://waterdamagerepair.now/water-damage-restoration/saint-george-ut
+Brockton,MA,105788,43.6,108.266,160,3250,540,4330,46.52,318,https://waterdamagerepair.now/plumbing/brockton-ma,https://waterdamagerepair.now/water-damage-restoration/brockton-ma
+Renton,WA,105543,1.6,111.133,165,3330,555,4450,45.78,468,https://waterdamagerepair.now/plumbing/renton-wa,https://waterdamagerepair.now/water-damage-restoration/renton-wa
+Sandy Springs,GA,105505,4.4,100.058,150,3000,500,4000,28.07,124,https://waterdamagerepair.now/plumbing/sandy-springs-ga,https://waterdamagerepair.now/water-damage-restoration/sandy-springs-ga
+Rialto,CA,104918,0,106.442,160,3190,530,4260,30.73,563,https://waterdamagerepair.now/plumbing/rialto-ca,https://waterdamagerepair.now/water-damage-restoration/rialto-ca
+El Monte,CA,104639,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/el-monte-ca,https://waterdamagerepair.now/water-damage-restoration/el-monte-ca
+Vacaville,CA,103994,0.3,108.479,165,3250,540,4340,34.41,110,https://waterdamagerepair.now/plumbing/vacaville-ca,https://waterdamagerepair.now/water-damage-restoration/vacaville-ca
+Fishers,IN,103986,36.8,95.696,145,2870,480,3830,37.01,78,https://waterdamagerepair.now/plumbing/fishers-in,https://waterdamagerepair.now/water-damage-restoration/fishers-in
+South Bend,IN,103713,50,92.858,140,2790,465,3710,35.67,75,https://waterdamagerepair.now/plumbing/south-bend-in,https://waterdamagerepair.now/water-damage-restoration/south-bend-in
+Carmel,IN,103606,36.8,95.696,145,2870,480,3830,37.01,78,https://waterdamagerepair.now/plumbing/carmel-in,https://waterdamagerepair.now/water-damage-restoration/carmel-in
+Yuma,AZ,103559,0,92.706,140,2780,465,3710,28.36,66,https://waterdamagerepair.now/plumbing/yuma-az,https://waterdamagerepair.now/water-damage-restoration/yuma-az
+Burbank,CA,103533,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/burbank-ca,https://waterdamagerepair.now/water-damage-restoration/burbank-ca
+Lynn,MA,103489,46.9,108.266,160,3250,540,4330,46.52,331,https://waterdamagerepair.now/plumbing/lynn-ma,https://waterdamagerepair.now/water-damage-restoration/lynn-ma
+Quincy,MA,103434,43.6,108.266,160,3250,540,4330,46.52,358,https://waterdamagerepair.now/plumbing/quincy-ma,https://waterdamagerepair.now/water-damage-restoration/quincy-ma
+El Cajon,CA,103291,0,111.887,170,3360,560,4480,34.86,1072,https://waterdamagerepair.now/plumbing/el-cajon-ca,https://waterdamagerepair.now/water-damage-restoration/el-cajon-ca
+Fayetteville,AR,103134,25,91.353,135,2740,455,3650,25.05,111,https://waterdamagerepair.now/plumbing/fayetteville-ar,https://waterdamagerepair.now/water-damage-restoration/fayetteville-ar
+Suffolk,VA,103105,5.9,97.941,145,2940,490,3920,29.75,26,https://waterdamagerepair.now/plumbing/suffolk-va,https://waterdamagerepair.now/water-damage-restoration/suffolk-va
+San Mateo,CA,103006,0,115.613,175,3470,580,4620,37.44,233,https://waterdamagerepair.now/plumbing/san-mateo-ca,https://waterdamagerepair.now/water-damage-restoration/san-mateo-ca
+Chico,CA,102911,0,101.197,150,3040,505,4050,29.2,63,https://waterdamagerepair.now/plumbing/chico-ca,https://waterdamagerepair.now/water-damage-restoration/chico-ca
+Inglewood,CA,102774,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/inglewood-ca,https://waterdamagerepair.now/water-damage-restoration/inglewood-ca
+Wichita Falls,TX,102372,8.3,89.513,135,2690,450,3580,23.66,41,https://waterdamagerepair.now/plumbing/wichita-falls-tx,https://waterdamagerepair.now/water-damage-restoration/wichita-falls-tx
+Boca Raton,FL,102238,0,114.155,170,3420,570,4570,27.77,711,https://waterdamagerepair.now/plumbing/boca-raton-fl,https://waterdamagerepair.now/water-damage-restoration/boca-raton-fl
+Hesperia,CA,101836,0.3,106.442,160,3190,530,4260,30.73,563,https://waterdamagerepair.now/plumbing/hesperia-ca,https://waterdamagerepair.now/water-damage-restoration/hesperia-ca
+Daly City,CA,101418,0,115.613,175,3470,580,4620,37.44,233,https://waterdamagerepair.now/plumbing/daly-city-ca,https://waterdamagerepair.now/water-damage-restoration/daly-city-ca
+Georgetown,TX,101344,0.3,98.066,145,2940,490,3920,30.2,267,https://waterdamagerepair.now/plumbing/georgetown-tx,https://waterdamagerepair.now/water-damage-restoration/georgetown-tx
+New Bedford,MA,101318,38.4,101.773,155,3050,510,4070,38.37,278,https://waterdamagerepair.now/plumbing/new-bedford-ma,https://waterdamagerepair.now/water-damage-restoration/new-bedford-ma
+Albany,NY,101317,59.8,99.566,150,2990,500,3980,37.24,98,https://waterdamagerepair.now/plumbing/albany-ny,https://waterdamagerepair.now/water-damage-restoration/albany-ny
+Davenport,IA,100938,61.9,89.079,135,2670,445,3560,36.69,47,https://waterdamagerepair.now/plumbing/davenport-ia,https://waterdamagerepair.now/water-damage-restoration/davenport-ia
+Plantation,FL,100694,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/plantation-fl,https://waterdamagerepair.now/water-damage-restoration/plantation-fl
+Deltona,FL,100513,0,99.367,150,2980,495,3970,24.28,256,https://waterdamagerepair.now/plumbing/deltona-fl,https://waterdamagerepair.now/water-damage-restoration/deltona-fl
+Federal Way,WA,100252,1,111.133,165,3330,555,4450,45.78,468,https://waterdamagerepair.now/plumbing/federal-way-wa,https://waterdamagerepair.now/water-damage-restoration/federal-way-wa
+San Angelo,TX,100159,4.4,92.453,140,2770,460,3700,23.1,44,https://waterdamagerepair.now/plumbing/san-angelo-tx,https://waterdamagerepair.now/water-damage-restoration/san-angelo-tx
+Tracy,CA,100136,0.1,105.089,160,3150,525,4200,30.24,202,https://waterdamagerepair.now/plumbing/tracy-ca,https://waterdamagerepair.now/water-damage-restoration/tracy-ca
+Sunrise,FL,100128,0,114.155,170,3420,570,4570,27.77,881,https://waterdamagerepair.now/plumbing/sunrise-fl,https://waterdamagerepair.now/water-damage-restoration/sunrise-fl
+Beaverton,OR,98302,2.9,105.421,160,3160,525,4220,48.56,147,https://waterdamagerepair.now/plumbing/beaverton-or,https://waterdamagerepair.now/water-damage-restoration/beaverton-or
+Norwalk,CA,98230,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/norwalk-ca,https://waterdamagerepair.now/water-damage-restoration/norwalk-ca
+Avondale,AZ,96609,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/avondale-az,https://waterdamagerepair.now/water-damage-restoration/avondale-az
+Reading,PA,96000,32.2,97.06,145,2910,485,3880,29.99,157,https://waterdamagerepair.now/plumbing/reading-pa,https://waterdamagerepair.now/water-damage-restoration/reading-pa
+Manteca,CA,94292,0.1,105.089,160,3150,525,4200,30.24,202,https://waterdamagerepair.now/plumbing/manteca-ca,https://waterdamagerepair.now/water-damage-restoration/manteca-ca
+Mission Viejo,CA,91601,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/mission-viejo-ca,https://waterdamagerepair.now/water-damage-restoration/mission-viejo-ca
+Carson,CA,91358,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/carson-ca,https://waterdamagerepair.now/water-damage-restoration/carson-ca
+Compton,CA,91129,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/compton-ca,https://waterdamagerepair.now/water-damage-restoration/compton-ca
+South Gate,CA,90805,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/south-gate-ca,https://waterdamagerepair.now/water-damage-restoration/south-gate-ca
+Santa Monica,CA,90729,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/santa-monica-ca,https://waterdamagerepair.now/water-damage-restoration/santa-monica-ca
+Westminster,CA,89537,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/westminster-ca,https://waterdamagerepair.now/water-damage-restoration/westminster-ca
+Ogden,UT,88656,37.8,100.349,150,3010,500,4010,31.18,122,https://waterdamagerepair.now/plumbing/ogden-ut,https://waterdamagerepair.now/water-damage-restoration/ogden-ut
+Bloomington,MN,88344,81.8,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/bloomington-mn,https://waterdamagerepair.now/water-damage-restoration/bloomington-mn
+San Ramon,CA,85924,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/san-ramon-ca,https://waterdamagerepair.now/water-damage-restoration/san-ramon-ca
+Whittier,CA,85589,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/whittier-ca,https://waterdamagerepair.now/water-damage-restoration/whittier-ca
+Gastonia,NC,85535,7.1,97.348,145,2920,485,3890,28.22,90,https://waterdamagerepair.now/plumbing/gastonia-nc,https://waterdamagerepair.now/water-damage-restoration/gastonia-nc
+Livermore,CA,84867,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/livermore-ca,https://waterdamagerepair.now/water-damage-restoration/livermore-ca
+Layton,UT,84348,37.8,100.349,150,3010,500,4010,31.18,157,https://waterdamagerepair.now/plumbing/layton-ut,https://waterdamagerepair.now/water-damage-restoration/layton-ut
+Queen Creek,AZ,83781,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/queen-creek-az,https://waterdamagerepair.now/water-damage-restoration/queen-creek-az
+Hawthorne,CA,83633,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/hawthorne-ca,https://waterdamagerepair.now/water-damage-restoration/hawthorne-ca
+Newport Beach,CA,82970,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/newport-beach-ca,https://waterdamagerepair.now/water-damage-restoration/newport-beach-ca
+Brooklyn Park,MN,82893,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/brooklyn-park-mn,https://waterdamagerepair.now/water-damage-restoration/brooklyn-park-mn
+Buena Park,CA,82611,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/buena-park-ca,https://waterdamagerepair.now/water-damage-restoration/buena-park-ca
+Alhambra,CA,80279,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/alhambra-ca,https://waterdamagerepair.now/water-damage-restoration/alhambra-ca
+Flower Mound,TX,79990,2.5,103.09,155,3090,515,4120,29.45,234,https://waterdamagerepair.now/plumbing/flower-mound-tx,https://waterdamagerepair.now/water-damage-restoration/flower-mound-tx
+Tustin,CA,78863,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/tustin-ca,https://waterdamagerepair.now/water-damage-restoration/tustin-ca
+Plymouth,MN,78551,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/plymouth-mn,https://waterdamagerepair.now/water-damage-restoration/plymouth-mn
+Lakewood,CA,78494,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/lakewood-ca,https://waterdamagerepair.now/water-damage-restoration/lakewood-ca
+Mableton,GA,78314,4.3,100.058,150,3000,500,4000,28.07,210,https://waterdamagerepair.now/plumbing/mableton-ga,https://waterdamagerepair.now/water-damage-restoration/mableton-ga
+Chino Hills,CA,77418,0,106.442,160,3190,530,4260,30.73,563,https://waterdamagerepair.now/plumbing/chino-hills-ca,https://waterdamagerepair.now/water-damage-restoration/chino-hills-ca
+Maricopa,AZ,76654,0.9,103.316,155,3100,515,4130,30.65,133,https://waterdamagerepair.now/plumbing/maricopa-az,https://waterdamagerepair.now/water-damage-restoration/maricopa-az
+Rock Hill,SC,75798,8.6,97.348,145,2920,485,3890,28.22,98,https://waterdamagerepair.now/plumbing/rock-hill-sc,https://waterdamagerepair.now/water-damage-restoration/rock-hill-sc
+Bellflower,CA,75716,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/bellflower-ca,https://waterdamagerepair.now/water-damage-restoration/bellflower-ca
+Pleasanton,CA,75664,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/pleasanton-ca,https://waterdamagerepair.now/water-damage-restoration/pleasanton-ca
+Blaine,MN,75172,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/blaine-mn,https://waterdamagerepair.now/water-damage-restoration/blaine-mn
+San Marcos,TX,74316,0.7,98.066,145,2940,490,3920,30.2,111,https://waterdamagerepair.now/plumbing/san-marcos-tx,https://waterdamagerepair.now/water-damage-restoration/san-marcos-tx
+Maple Grove,MN,72739,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/maple-grove-mn,https://waterdamagerepair.now/water-damage-restoration/maple-grove-mn
+North Richland Hills,TX,71436,3.1,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/north-richland-hills-tx,https://waterdamagerepair.now/water-damage-restoration/north-richland-hills-tx
+Walnut Creek,CA,70817,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/walnut-creek-ca,https://waterdamagerepair.now/water-damage-restoration/walnut-creek-ca
+Dublin,CA,70544,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/dublin-ca,https://waterdamagerepair.now/water-damage-restoration/dublin-ca
+Baldwin Park,CA,69247,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/baldwin-park-ca,https://waterdamagerepair.now/water-damage-restoration/baldwin-park-ca
+Redondo Beach,CA,68075,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/redondo-beach-ca,https://waterdamagerepair.now/water-damage-restoration/redondo-beach-ca
+Huntersville,NC,67087,7.2,97.348,145,2920,485,3890,28.22,300,https://waterdamagerepair.now/plumbing/huntersville-nc,https://waterdamagerepair.now/water-damage-restoration/huntersville-nc
+Yorba Linda,CA,66489,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/yorba-linda-ca,https://waterdamagerepair.now/water-damage-restoration/yorba-linda-ca
+Brentwood,CA,66286,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/brentwood-ca,https://waterdamagerepair.now/water-damage-restoration/brentwood-ca
+Kyle,TX,65833,1.7,98.066,145,2940,490,3920,30.2,111,https://waterdamagerepair.now/plumbing/kyle-tx,https://waterdamagerepair.now/water-damage-restoration/kyle-tx
+Laguna Niguel,CA,64185,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/laguna-niguel-ca,https://waterdamagerepair.now/water-damage-restoration/laguna-niguel-ca
+Coon Rapids,MN,63807,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/coon-rapids-mn,https://waterdamagerepair.now/water-damage-restoration/coon-rapids-mn
+Lynwood,CA,63596,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/lynwood-ca,https://waterdamagerepair.now/water-damage-restoration/lynwood-ca
+Eden Prairie,MN,62905,81.4,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/eden-prairie-mn,https://waterdamagerepair.now/water-damage-restoration/eden-prairie-mn
+San Clemente,CA,62627,0.1,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/san-clemente-ca,https://waterdamagerepair.now/water-damage-restoration/san-clemente-ca
+Marana,AZ,62380,3.5,96.896,145,2910,485,3880,28.4,346,https://waterdamagerepair.now/plumbing/marana-az,https://waterdamagerepair.now/water-damage-restoration/marana-az
+La Habra,CA,61391,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/la-habra-ca,https://waterdamagerepair.now/water-damage-restoration/la-habra-ca
+Montebello,CA,60617,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/montebello-ca,https://waterdamagerepair.now/water-damage-restoration/montebello-ca
+Kannapolis,NC,60521,11.2,97.348,145,2920,485,3890,28.22,112,https://waterdamagerepair.now/plumbing/kannapolis-nc,https://waterdamagerepair.now/water-damage-restoration/kannapolis-nc
+Euless,TX,60010,2.5,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/euless-tx,https://waterdamagerepair.now/water-damage-restoration/euless-tx
+San Rafael,CA,59961,0,115.613,175,3470,580,4620,37.44,100,https://waterdamagerepair.now/plumbing/san-rafael-ca,https://waterdamagerepair.now/water-damage-restoration/san-rafael-ca
+Pico Rivera,CA,59363,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/pico-rivera-ca,https://waterdamagerepair.now/water-damage-restoration/pico-rivera-ca
+Gardena,CA,58921,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/gardena-ca,https://waterdamagerepair.now/water-damage-restoration/gardena-ca
+Monterey Park,CA,57996,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/monterey-park-ca,https://waterdamagerepair.now/water-damage-restoration/monterey-park-ca
+Tigard,OR,57301,2.9,105.421,160,3160,525,4220,48.56,147,https://waterdamagerepair.now/plumbing/tigard-or,https://waterdamagerepair.now/water-damage-restoration/tigard-or
+Smyrna,GA,57177,4.3,100.058,150,3000,500,4000,28.07,210,https://waterdamagerepair.now/plumbing/smyrna-ga,https://waterdamagerepair.now/water-damage-restoration/smyrna-ga
+Fountain Valley,CA,56036,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/fountain-valley-ca,https://waterdamagerepair.now/water-damage-restoration/fountain-valley-ca
+Arcadia,CA,54472,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/arcadia-ca,https://waterdamagerepair.now/water-damage-restoration/arcadia-ca
+Pensacola,FL,53898,0.4,97.717,145,2930,490,3910,23.88,104,https://waterdamagerepair.now/plumbing/pensacola-fl,https://waterdamagerepair.now/water-damage-restoration/pensacola-fl
+Edina,MN,53564,81.8,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/edina-mn,https://waterdamagerepair.now/water-damage-restoration/edina-mn
+Placentia,CA,53395,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/placentia-ca,https://waterdamagerepair.now/water-damage-restoration/placentia-ca
+Mooresville,NC,52884,20.1,97.348,145,2920,485,3890,28.22,72,https://waterdamagerepair.now/plumbing/mooresville-nc,https://waterdamagerepair.now/water-damage-restoration/mooresville-nc
+Minnetonka,MN,52651,81.4,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/minnetonka-mn,https://waterdamagerepair.now/water-damage-restoration/minnetonka-mn
+Diamond Bar,CA,52292,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/diamond-bar-ca,https://waterdamagerepair.now/water-damage-restoration/diamond-bar-ca
+Huntington Park,CA,52166,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/huntington-park-ca,https://waterdamagerepair.now/water-damage-restoration/huntington-park-ca
+Grapevine,TX,51320,2.5,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/grapevine-tx,https://waterdamagerepair.now/water-damage-restoration/grapevine-tx
+Paramount,CA,51169,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/paramount-ca,https://waterdamagerepair.now/water-damage-restoration/paramount-ca
+Aliso Viejo,CA,50457,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/aliso-viejo-ca,https://waterdamagerepair.now/water-damage-restoration/aliso-viejo-ca
+Glendora,CA,50101,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/glendora-ca,https://waterdamagerepair.now/water-damage-restoration/glendora-ca
+St. Louis Park,MN,49899,81.8,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/saint-louis-park-mn,https://waterdamagerepair.now/water-damage-restoration/saint-louis-park-mn
+Rosemead,CA,49582,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/rosemead-ca,https://waterdamagerepair.now/water-damage-restoration/rosemead-ca
+Cypress,CA,49286,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/cypress-ca,https://waterdamagerepair.now/water-damage-restoration/cypress-ca
+Covina,CA,49245,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/covina-ca,https://waterdamagerepair.now/water-damage-restoration/covina-ca
+Oro Valley,AZ,48855,0.2,96.896,145,2910,485,3880,28.4,346,https://waterdamagerepair.now/plumbing/oro-valley-az,https://waterdamagerepair.now/water-damage-restoration/oro-valley-az
+Bedford,TX,48728,2.5,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/bedford-tx,https://waterdamagerepair.now/water-damage-restoration/bedford-tx
+Shakopee,MN,48401,81.4,104.822,155,3140,525,4190,48.86,50,https://waterdamagerepair.now/plumbing/shakopee-mn,https://waterdamagerepair.now/water-damage-restoration/shakopee-mn
+Azusa,CA,48383,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/azusa-ca,https://waterdamagerepair.now/water-damage-restoration/azusa-ca
+Biloxi,MS,48144,0.4,90.006,135,2700,450,3600,30.31,49,https://waterdamagerepair.now/plumbing/biloxi-ms,https://waterdamagerepair.now/water-damage-restoration/biloxi-ms
+Brea,CA,47844,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/brea-ca,https://waterdamagerepair.now/water-damage-restoration/brea-ca
+Gainesville,GA,47712,3.9,96.766,145,2900,485,3870,24.6,98,https://waterdamagerepair.now/plumbing/gainesville-ga,https://waterdamagerepair.now/water-damage-restoration/gainesville-ga
+Cerritos,CA,46851,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/cerritos-ca,https://waterdamagerepair.now/water-damage-restoration/cerritos-ca
+Keller,TX,46643,5.2,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/keller-tx,https://waterdamagerepair.now/water-damage-restoration/keller-tx
+La Mirada,CA,46367,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/la-mirada-ca,https://waterdamagerepair.now/water-damage-restoration/la-mirada-ca
+Rancho Santa Margarita,CA,46353,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/rancho-santa-margarita-ca,https://waterdamagerepair.now/water-damage-restoration/rancho-santa-margarita-ca
+Haltom City,TX,45786,3.1,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/haltom-city-tx,https://waterdamagerepair.now/water-damage-restoration/haltom-city-tx
+Bountiful,UT,45024,32.1,100.349,150,3010,500,4010,31.18,157,https://waterdamagerepair.now/plumbing/bountiful-ut,https://waterdamagerepair.now/water-damage-restoration/bountiful-ut
+Apache Junction,AZ,44309,0.1,103.316,155,3100,515,4130,30.65,133,https://waterdamagerepair.now/plumbing/apache-junction-az,https://waterdamagerepair.now/water-damage-restoration/apache-junction-az
+Indian Trail,NC,43867,6.8,97.348,145,2920,485,3890,28.22,140,https://waterdamagerepair.now/plumbing/indian-trail-nc,https://waterdamagerepair.now/water-damage-restoration/indian-trail-nc
+Danville,CA,43410,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/danville-ca,https://waterdamagerepair.now/water-damage-restoration/danville-ca
+Coppell,TX,41785,2.5,103.09,155,3090,515,4120,29.45,727,https://waterdamagerepair.now/plumbing/coppell-tx,https://waterdamagerepair.now/water-damage-restoration/coppell-tx
+Stanton,CA,41188,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/stanton-ca,https://waterdamagerepair.now/water-damage-restoration/stanton-ca
+Lathrop,CA,40860,0.1,105.089,160,3150,525,4200,30.24,202,https://waterdamagerepair.now/plumbing/lathrop-ca,https://waterdamagerepair.now/water-damage-restoration/lathrop-ca
+Douglasville,GA,40540,4.3,100.058,150,3000,500,4000,28.07,51,https://waterdamagerepair.now/plumbing/douglasville-ga,https://waterdamagerepair.now/water-damage-restoration/douglasville-ga
+Maplewood,MN,40142,80.5,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/maplewood-mn,https://waterdamagerepair.now/water-damage-restoration/maplewood-mn
+Rancho Palos Verdes,CA,40064,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/rancho-palos-verdes-ca,https://waterdamagerepair.now/water-damage-restoration/rancho-palos-verdes-ca
+Monroe,NC,40054,6.8,97.348,145,2920,485,3890,28.22,140,https://waterdamagerepair.now/plumbing/monroe-nc,https://waterdamagerepair.now/water-damage-restoration/monroe-nc
+Lake Oswego,OR,40029,1.4,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/lake-oswego-or,https://waterdamagerepair.now/water-damage-restoration/lake-oswego-or
+Culver City,CA,39883,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/culver-city-ca,https://waterdamagerepair.now/water-damage-restoration/culver-city-ca
+Hurst,TX,39500,3.1,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/hurst-tx,https://waterdamagerepair.now/water-damage-restoration/hurst-tx
+Keizer,OR,39152,2.4,103.649,155,3110,520,4150,38.76,92,https://waterdamagerepair.now/plumbing/keizer-or,https://waterdamagerepair.now/water-damage-restoration/keizer-or
+Syracuse,UT,38999,37.8,100.349,150,3010,500,4010,31.18,157,https://waterdamagerepair.now/plumbing/syracuse-ut,https://waterdamagerepair.now/water-damage-restoration/syracuse-ut
+Roy,UT,38719,37.8,100.349,150,3010,500,4010,31.18,122,https://waterdamagerepair.now/plumbing/roy-ut,https://waterdamagerepair.now/water-damage-restoration/roy-ut
+Oregon City,OR,38327,1.4,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/oregon-city-or,https://waterdamagerepair.now/water-damage-restoration/oregon-city-or
+Longview,WA,38294,6.3,97.545,145,2930,490,3900,38.8,37,https://waterdamagerepair.now/plumbing/longview-wa,https://waterdamagerepair.now/water-damage-restoration/longview-wa
+San Gabriel,CA,37926,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/san-gabriel-ca,https://waterdamagerepair.now/water-damage-restoration/san-gabriel-ca
+Monrovia,CA,37787,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/monrovia-ca,https://waterdamagerepair.now/water-damage-restoration/monrovia-ca
+Kennesaw,GA,37740,8.1,100.058,150,3000,500,4000,28.07,210,https://waterdamagerepair.now/plumbing/kennesaw-ga,https://waterdamagerepair.now/water-damage-restoration/kennesaw-ga
+Bell Gardens,CA,37565,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/bell-gardens-ca,https://waterdamagerepair.now/water-damage-restoration/bell-gardens-ca
+Martinez,CA,37006,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/martinez-ca,https://waterdamagerepair.now/water-damage-restoration/martinez-ca
+La Puente,CA,36670,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/la-puente-ca,https://waterdamagerepair.now/water-damage-restoration/la-puente-ca
+Richfield,MN,36491,81.8,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/richfield-mn,https://waterdamagerepair.now/water-damage-restoration/richfield-mn
+El Mirage,AZ,36468,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/el-mirage-az,https://waterdamagerepair.now/water-damage-restoration/el-mirage-az
+Fort Mill,SC,36244,8.6,97.348,145,2920,485,3890,28.22,98,https://waterdamagerepair.now/plumbing/fort-mill-sc,https://waterdamagerepair.now/water-damage-restoration/fort-mill-sc
+Roseville,MN,35637,80.5,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/roseville-mn,https://waterdamagerepair.now/water-damage-restoration/roseville-mn
+San Juan Capistrano,CA,35469,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/san-juan-capistrano-ca,https://waterdamagerepair.now/water-damage-restoration/san-juan-capistrano-ca
+McMinnville,OR,35255,1.4,105.421,160,3160,525,4220,48.56,33,https://waterdamagerepair.now/plumbing/mcminnville-or,https://waterdamagerepair.now/water-damage-restoration/mcminnville-or
+Temple City,CA,34989,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/temple-city-ca,https://waterdamagerepair.now/water-damage-restoration/temple-city-ca
+Clearfield,UT,34778,37.8,100.349,150,3010,500,4010,31.18,157,https://waterdamagerepair.now/plumbing/clearfield-ut,https://waterdamagerepair.now/water-damage-restoration/clearfield-ut
+West Hollywood,CA,34371,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/west-hollywood-ca,https://waterdamagerepair.now/water-damage-restoration/west-hollywood-ca
+Cornelius,NC,34366,7.2,97.348,145,2920,485,3890,28.22,300,https://waterdamagerepair.now/plumbing/cornelius-nc,https://waterdamagerepair.now/water-damage-restoration/cornelius-nc
+Pleasant Hill,CA,34169,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/pleasant-hill-ca,https://waterdamagerepair.now/water-damage-restoration/pleasant-hill-ca
+Manhattan Beach,CA,33453,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/manhattan-beach-ca,https://waterdamagerepair.now/water-damage-restoration/manhattan-beach-ca
+Andover,MN,33426,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/andover-mn,https://waterdamagerepair.now/water-damage-restoration/andover-mn
+Kaysville,UT,33252,37.8,100.349,150,3010,500,4010,31.18,157,https://waterdamagerepair.now/plumbing/kaysville-ut,https://waterdamagerepair.now/water-damage-restoration/kaysville-ut
+San Dimas,CA,33226,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/san-dimas-ca,https://waterdamagerepair.now/water-damage-restoration/san-dimas-ca
+Dana Point,CA,32585,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/dana-point-ca,https://waterdamagerepair.now/water-damage-restoration/dana-point-ca
+Matthews,NC,32048,6.8,97.348,145,2920,485,3890,28.22,300,https://waterdamagerepair.now/plumbing/matthews-nc,https://waterdamagerepair.now/water-damage-restoration/matthews-nc
+Bell,CA,31930,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/bell-ca,https://waterdamagerepair.now/water-damage-restoration/bell-ca
+Brooklyn Center,MN,31755,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/brooklyn-center-mn,https://waterdamagerepair.now/water-damage-restoration/brooklyn-center-mn
+San Pablo,CA,31562,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/san-pablo-ca,https://waterdamagerepair.now/water-damage-restoration/san-pablo-ca
+Southlake,TX,31500,2.5,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/southlake-tx,https://waterdamagerepair.now/water-damage-restoration/southlake-tx
+Beverly Hills,CA,31027,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/beverly-hills-ca,https://waterdamagerepair.now/water-damage-restoration/beverly-hills-ca
+Fridley,MN,30679,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/fridley-mn,https://waterdamagerepair.now/water-damage-restoration/fridley-mn
+Woodburn,OR,30449,1.4,103.649,155,3110,520,4150,38.76,92,https://waterdamagerepair.now/plumbing/woodburn-or,https://waterdamagerepair.now/water-damage-restoration/woodburn-or
+Chaska,MN,30167,81.4,104.822,155,3140,525,4190,48.86,44,https://waterdamagerepair.now/plumbing/chaska-mn,https://waterdamagerepair.now/water-damage-restoration/chaska-mn
+Lawndale,CA,30160,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/lawndale-ca,https://waterdamagerepair.now/water-damage-restoration/lawndale-ca
+Fredericksburg,VA,29992,12.3,108.884,165,3270,545,4360,34.55,7,https://waterdamagerepair.now/plumbing/fredericksburg-va,https://waterdamagerepair.now/water-damage-restoration/fredericksburg-va
+Ramsey,MN,28999,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/ramsey-mn,https://waterdamagerepair.now/water-damage-restoration/ramsey-mn
+Happy Valley,OR,28969,1.1,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/happy-valley-or,https://waterdamagerepair.now/water-damage-restoration/happy-valley-or
+Mint Hill,NC,28825,6.8,97.348,145,2920,485,3890,28.22,300,https://waterdamagerepair.now/plumbing/mint-hill-nc,https://waterdamagerepair.now/water-damage-restoration/mint-hill-nc
+Tualatin,OR,28036,1.4,105.421,160,3160,525,4220,48.56,147,https://waterdamagerepair.now/plumbing/tualatin-or,https://waterdamagerepair.now/water-damage-restoration/tualatin-or
+Wilsonville,OR,27895,1.4,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/wilsonville-or,https://waterdamagerepair.now/water-damage-restoration/wilsonville-or
+Elk River,MN,27606,87,104.822,155,3140,525,4190,48.86,69,https://waterdamagerepair.now/plumbing/elk-river-mn,https://waterdamagerepair.now/water-damage-restoration/elk-river-mn
+Camas,WA,27313,1.1,105.421,160,3160,525,4220,48.56,199,https://waterdamagerepair.now/plumbing/camas-wa,https://waterdamagerepair.now/water-damage-restoration/camas-wa
+Walnut,CA,27250,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/walnut-ca,https://waterdamagerepair.now/water-damage-restoration/walnut-ca
+Newberg,OR,27136,1.4,105.421,160,3160,525,4220,48.56,33,https://waterdamagerepair.now/plumbing/newberg-or,https://waterdamagerepair.now/water-damage-restoration/newberg-or
+Forest Grove,OR,27076,2.9,105.421,160,3160,525,4220,48.56,147,https://waterdamagerepair.now/plumbing/forest-grove-or,https://waterdamagerepair.now/water-damage-restoration/forest-grove-or
+Shoreview,MN,26939,87,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/shoreview-mn,https://waterdamagerepair.now/water-damage-restoration/shoreview-mn
+West Linn,OR,26597,1.4,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/west-linn-or,https://waterdamagerepair.now/water-damage-restoration/west-linn-or
+Hercules,CA,26499,0.5,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/hercules-ca,https://waterdamagerepair.now/water-damage-restoration/hercules-ca
+Benicia,CA,26477,0,108.479,165,3250,540,4340,34.41,110,https://waterdamagerepair.now/plumbing/benicia-ca,https://waterdamagerepair.now/water-damage-restoration/benicia-ca
+El Cerrito,CA,26409,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/el-cerrito-ca,https://waterdamagerepair.now/water-damage-restoration/el-cerrito-ca
+Saginaw,TX,26116,3.2,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/saginaw-tx,https://waterdamagerepair.now/water-damage-restoration/saginaw-tx
+Colleyville,TX,26012,2.5,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/colleyville-tx,https://waterdamagerepair.now/water-damage-restoration/colleyville-tx
+Chanhassen,MN,25746,81.4,104.822,155,3140,525,4190,48.86,44,https://waterdamagerepair.now/plumbing/chanhassen-mn,https://waterdamagerepair.now/water-damage-restoration/chanhassen-mn
+South Pasadena,CA,25656,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/south-pasadena-ca,https://waterdamagerepair.now/water-damage-restoration/south-pasadena-ca
+Lafayette,CA,25371,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/lafayette-ca,https://waterdamagerepair.now/water-damage-restoration/lafayette-ca
+Kerrville,TX,25141,3.7,97.057,145,2910,485,3880,28.77,36,https://waterdamagerepair.now/plumbing/kerrville-tx,https://waterdamagerepair.now/water-damage-restoration/kerrville-tx
+Seal Beach,CA,24421,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/seal-beach-ca,https://waterdamagerepair.now/water-damage-restoration/seal-beach-ca
+Otsego,MN,23875,87,104.822,155,3140,525,4190,48.86,81,https://waterdamagerepair.now/plumbing/otsego-mn,https://waterdamagerepair.now/water-damage-restoration/otsego-mn
+Maywood,CA,23838,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/maywood-ca,https://waterdamagerepair.now/water-damage-restoration/maywood-ca
+Fountain Hills,AZ,23696,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/fountain-hills-az,https://waterdamagerepair.now/water-damage-restoration/fountain-hills-az
+Pottstown,PA,23553,33.3,102.554,155,3080,515,4100,35.99,326,https://waterdamagerepair.now/plumbing/pottstown-pa,https://waterdamagerepair.now/water-damage-restoration/pottstown-pa
+Duarte,CA,23493,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/duarte-ca,https://waterdamagerepair.now/water-damage-restoration/duarte-ca
+White Bear Lake,MN,23479,80.5,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/white-bear-lake-mn,https://waterdamagerepair.now/water-damage-restoration/white-bear-lake-mn
+Waxhaw,NC,23178,6.8,97.348,145,2920,485,3890,28.22,140,https://waterdamagerepair.now/plumbing/waxhaw-nc,https://waterdamagerepair.now/water-damage-restoration/waxhaw-nc
+Watauga,TX,23120,3.1,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/watauga-tx,https://waterdamagerepair.now/water-damage-restoration/watauga-tx
+Champlin,MN,23045,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/champlin-mn,https://waterdamagerepair.now/water-damage-restoration/champlin-mn
+Battle Ground,WA,22959,2.4,105.421,160,3160,525,4220,48.56,199,https://waterdamagerepair.now/plumbing/battle-ground-wa,https://waterdamagerepair.now/water-damage-restoration/battle-ground-wa
+Lino Lakes,MN,22774,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/lino-lakes-mn,https://waterdamagerepair.now/water-damage-restoration/lino-lakes-mn
+Boerne,TX,22712,0.4,94.716,140,2840,475,3790,27.97,27,https://waterdamagerepair.now/plumbing/boerne-tx,https://waterdamagerepair.now/water-damage-restoration/boerne-tx
+Laguna Beach,CA,22564,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/laguna-beach-ca,https://waterdamagerepair.now/water-damage-restoration/laguna-beach-ca
+New Brighton,MN,22374,87,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/new-brighton-mn,https://waterdamagerepair.now/water-damage-restoration/new-brighton-mn
+Columbia Heights,MN,22358,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/columbia-heights-mn,https://waterdamagerepair.now/water-damage-restoration/columbia-heights-mn
+Crystal,MN,22082,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/crystal-mn,https://waterdamagerepair.now/water-damage-restoration/crystal-mn
+West St. Paul,MN,21920,80.5,104.822,155,3140,525,4190,48.86,107,https://waterdamagerepair.now/plumbing/west-saint-paul-mn,https://waterdamagerepair.now/water-damage-restoration/west-saint-paul-mn
+Cudahy,CA,21694,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/cudahy-ca,https://waterdamagerepair.now/water-damage-restoration/cudahy-ca
+St. Michael,MN,21681,87,104.822,155,3140,525,4190,48.86,81,https://waterdamagerepair.now/plumbing/saint-michael-mn,https://waterdamagerepair.now/water-damage-restoration/saint-michael-mn
+Milwaukie,OR,21620,1.3,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/milwaukie-or,https://waterdamagerepair.now/water-damage-restoration/milwaukie-or
+Golden Valley,MN,21263,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/golden-valley-mn,https://waterdamagerepair.now/water-damage-restoration/golden-valley-mn
+New Hope,MN,20745,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/new-hope-mn,https://waterdamagerepair.now/water-damage-restoration/new-hope-mn
+Forest Lake,MN,20700,80.5,104.822,155,3140,525,4190,48.86,72,https://waterdamagerepair.now/plumbing/forest-lake-mn,https://waterdamagerepair.now/water-damage-restoration/forest-lake-mn
+Sherwood,OR,20441,1.4,105.421,160,3160,525,4220,48.56,147,https://waterdamagerepair.now/plumbing/sherwood-or,https://waterdamagerepair.now/water-damage-restoration/sherwood-or
+Harrisburg,NC,20335,7.2,97.348,145,2920,485,3890,28.22,112,https://waterdamagerepair.now/plumbing/harrisburg-nc,https://waterdamagerepair.now/water-damage-restoration/harrisburg-nc
+Villa Rica,GA,20095,4.3,100.058,150,3000,500,4000,28.07,46,https://waterdamagerepair.now/plumbing/villa-rica-ga,https://waterdamagerepair.now/water-damage-restoration/villa-rica-ga
+Lomita,CA,19841,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/lomita-ca,https://waterdamagerepair.now/water-damage-restoration/lomita-ca
+Powder Springs,GA,19632,4.3,100.058,150,3000,500,4000,28.07,210,https://waterdamagerepair.now/plumbing/powder-springs-ga,https://waterdamagerepair.now/water-damage-restoration/powder-springs-ga
+La Cañada Flintridge,CA,19621,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/la-canada-flintridge-ca,https://waterdamagerepair.now/water-damage-restoration/la-canada-flintridge-ca
+Orinda,CA,19573,0,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/orinda-ca,https://waterdamagerepair.now/water-damage-restoration/orinda-ca
+Hopkins,MN,19462,81.4,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/hopkins-mn,https://waterdamagerepair.now/water-damage-restoration/hopkins-mn
+Albany,CA,19439,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/albany-ca,https://waterdamagerepair.now/water-damage-restoration/albany-ca
+South El Monte,CA,19121,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/south-el-monte-ca,https://waterdamagerepair.now/water-damage-restoration/south-el-monte-ca
+Mount Holly,NC,18723,7.2,97.348,145,2920,485,3890,28.22,90,https://waterdamagerepair.now/plumbing/mount-holly-nc,https://waterdamagerepair.now/water-damage-restoration/mount-holly-nc
+Hermosa Beach,CA,18687,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/hermosa-beach-ca,https://waterdamagerepair.now/water-damage-restoration/hermosa-beach-ca
+Santa Fe Springs,CA,18683,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/santa-fe-springs-ca,https://waterdamagerepair.now/water-damage-restoration/santa-fe-springs-ca
+Pinole,CA,18663,0.5,115.613,175,3470,580,4620,37.44,324,https://waterdamagerepair.now/plumbing/pinole-ca,https://waterdamagerepair.now/water-damage-restoration/pinole-ca
+Anoka,MN,18068,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/anoka-mn,https://waterdamagerepair.now/water-damage-restoration/anoka-mn
+Canby,OR,18027,1.4,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/canby-or,https://waterdamagerepair.now/water-damage-restoration/canby-or
+Washougal,WA,17944,1.1,105.421,160,3160,525,4220,48.56,199,https://waterdamagerepair.now/plumbing/washougal-wa,https://waterdamagerepair.now/water-damage-restoration/washougal-wa
+Dallas,OR,17911,2.4,103.649,155,3110,520,4150,38.76,30,https://waterdamagerepair.now/plumbing/dallas-or,https://waterdamagerepair.now/water-damage-restoration/dallas-or
+Stallings,NC,17617,6.8,97.348,145,2920,485,3890,28.22,140,https://waterdamagerepair.now/plumbing/stallings-nc,https://waterdamagerepair.now/water-damage-restoration/stallings-nc
+Fairburn,GA,17267,3.8,100.058,150,3000,500,4000,28.07,124,https://waterdamagerepair.now/plumbing/fairburn-ga,https://waterdamagerepair.now/water-damage-restoration/fairburn-ga
+Lockhart,TX,17166,1.7,98.066,145,2940,490,3920,30.2,21,https://waterdamagerepair.now/plumbing/lockhart-tx,https://waterdamagerepair.now/water-damage-restoration/lockhart-tx
+Laguna Woods,CA,17058,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/laguna-woods-ca,https://waterdamagerepair.now/water-damage-restoration/laguna-woods-ca
+Ham Lake,MN,16905,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/ham-lake-mn,https://waterdamagerepair.now/water-damage-restoration/ham-lake-mn
+Hugo,MN,16765,80.5,104.822,155,3140,525,4190,48.86,72,https://waterdamagerepair.now/plumbing/hugo-mn,https://waterdamagerepair.now/water-damage-restoration/hugo-mn
+Buffalo,MN,16736,98,104.822,155,3140,525,4190,48.86,81,https://waterdamagerepair.now/plumbing/buffalo-mn,https://waterdamagerepair.now/water-damage-restoration/buffalo-mn
+El Segundo,CA,16544,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/el-segundo-ca,https://waterdamagerepair.now/water-damage-restoration/el-segundo-ca
+Davidson,NC,16276,7.2,97.348,145,2920,485,3890,28.22,300,https://waterdamagerepair.now/plumbing/davidson-nc,https://waterdamagerepair.now/water-damage-restoration/davidson-nc
+Buda,TX,16090,1.7,98.066,145,2940,490,3920,30.2,111,https://waterdamagerepair.now/plumbing/buda-tx,https://waterdamagerepair.now/water-damage-restoration/buda-tx
+Belmont,NC,16044,7.2,97.348,145,2920,485,3890,28.22,90,https://waterdamagerepair.now/plumbing/belmont-nc,https://waterdamagerepair.now/water-damage-restoration/belmont-nc
+Troutdale,OR,15749,1.1,105.421,160,3160,525,4220,48.56,171,https://waterdamagerepair.now/plumbing/troutdale-or,https://waterdamagerepair.now/water-damage-restoration/troutdale-or
+Artesia,CA,15662,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/artesia-ca,https://waterdamagerepair.now/water-damage-restoration/artesia-ca
+Monticello,MN,15482,102.5,104.822,155,3140,525,4190,48.86,81,https://waterdamagerepair.now/plumbing/monticello-mn,https://waterdamagerepair.now/water-damage-restoration/monticello-mn
+Cornelius,OR,15369,2.9,105.421,160,3160,525,4220,48.56,147,https://waterdamagerepair.now/plumbing/cornelius-or,https://waterdamagerepair.now/water-damage-restoration/cornelius-or
+Ridgefield,WA,15359,3.5,105.421,160,3160,525,4220,48.56,199,https://waterdamagerepair.now/plumbing/ridgefield-wa,https://waterdamagerepair.now/water-damage-restoration/ridgefield-wa
+La Palma,CA,15092,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/la-palma-ca,https://waterdamagerepair.now/water-damage-restoration/la-palma-ca
+Dallas,GA,15062,8.1,100.058,150,3000,500,4000,28.07,76,https://waterdamagerepair.now/plumbing/dallas-ga,https://waterdamagerepair.now/water-damage-restoration/dallas-ga
+Rogers,MN,14493,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/rogers-mn,https://waterdamagerepair.now/water-damage-restoration/rogers-mn
+St. Helens,OR,14460,3.5,105.421,160,3160,525,4220,48.56,14,https://waterdamagerepair.now/plumbing/saint-helens-or,https://waterdamagerepair.now/water-damage-restoration/saint-helens-or
+Weddington,NC,14391,6.8,97.348,145,2920,485,3890,28.22,140,https://waterdamagerepair.now/plumbing/weddington-nc,https://waterdamagerepair.now/water-damage-restoration/weddington-nc
+Forest Hill,TX,14314,2.6,103.09,155,3090,515,4120,29.45,631,https://waterdamagerepair.now/plumbing/forest-hill-tx,https://waterdamagerepair.now/water-damage-restoration/forest-hill-tx
+Tega Cay,SC,14294,8.6,97.348,145,2920,485,3890,28.22,98,https://waterdamagerepair.now/plumbing/tega-cay-sc,https://waterdamagerepair.now/water-damage-restoration/tega-cay-sc
+Robbinsdale,MN,13993,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/robbinsdale-mn,https://waterdamagerepair.now/water-damage-restoration/robbinsdale-mn
+Emeryville,CA,13912,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/emeryville-ca,https://waterdamagerepair.now/water-damage-restoration/emeryville-ca
+Mill Valley,CA,13904,0,115.613,175,3470,580,4620,37.44,100,https://waterdamagerepair.now/plumbing/mill-valley-ca,https://waterdamagerepair.now/water-damage-restoration/mill-valley-ca
+Waconia,MN,13831,81.4,104.822,155,3140,525,4190,48.86,44,https://waterdamagerepair.now/plumbing/waconia-mn,https://waterdamagerepair.now/water-damage-restoration/waconia-mn
+Trophy Club,TX,13704,5.2,103.09,155,3090,515,4120,29.45,234,https://waterdamagerepair.now/plumbing/trophy-club-tx,https://waterdamagerepair.now/water-damage-restoration/trophy-club-tx
+Hawaiian Gardens,CA,13457,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/hawaiian-gardens-ca,https://waterdamagerepair.now/water-damage-restoration/hawaiian-gardens-ca
+Pottsville,PA,13404,56.7,97.06,145,2910,485,3880,32.73,41,https://waterdamagerepair.now/plumbing/pottsville-pa,https://waterdamagerepair.now/water-damage-restoration/pottsville-pa
+Vadnais Heights,MN,13108,80.5,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/vadnais-heights-mn,https://waterdamagerepair.now/water-damage-restoration/vadnais-heights-mn
+Sandy,OR,12990,1.1,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/sandy-or,https://waterdamagerepair.now/water-damage-restoration/sandy-or
+Big Lake,MN,12855,102.5,104.822,155,3140,525,4190,48.86,69,https://waterdamagerepair.now/plumbing/big-lake-mn,https://waterdamagerepair.now/water-damage-restoration/big-lake-mn
+Mounds View,MN,12841,87,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/mounds-view-mn,https://waterdamagerepair.now/water-damage-restoration/mounds-view-mn
+Larkspur,CA,12807,0,115.613,175,3470,580,4620,37.44,100,https://waterdamagerepair.now/plumbing/larkspur-ca,https://waterdamagerepair.now/water-damage-restoration/larkspur-ca
+Palos Verdes Estates,CA,12668,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/palos-verdes-estates-ca,https://waterdamagerepair.now/water-damage-restoration/palos-verdes-estates-ca
+San Anselmo,CA,12645,0,115.613,175,3470,580,4620,37.44,100,https://waterdamagerepair.now/plumbing/san-anselmo-ca,https://waterdamagerepair.now/water-damage-restoration/san-anselmo-ca
+North St. Paul,MN,12644,80.5,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/north-saint-paul-mn,https://waterdamagerepair.now/water-damage-restoration/north-saint-paul-mn
+Paradise Valley,AZ,12523,0,103.316,155,3100,515,4130,30.65,1604,https://waterdamagerepair.now/plumbing/paradise-valley-az,https://waterdamagerepair.now/water-damage-restoration/paradise-valley-az
+East Bethel,MN,12288,87,104.822,155,3140,525,4190,48.86,142,https://waterdamagerepair.now/plumbing/east-bethel-mn,https://waterdamagerepair.now/water-damage-restoration/east-bethel-mn
+San Marino,CA,12105,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/san-marino-ca,https://waterdamagerepair.now/water-damage-restoration/san-marino-ca
+Victoria,MN,11937,81.4,104.822,155,3140,525,4190,48.86,44,https://waterdamagerepair.now/plumbing/victoria-mn,https://waterdamagerepair.now/water-damage-restoration/victoria-mn
+Gladstone,OR,11898,1.4,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/gladstone-or,https://waterdamagerepair.now/water-damage-restoration/gladstone-or
+Commerce,CA,11882,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/commerce-ca,https://waterdamagerepair.now/water-damage-restoration/commerce-ca
+Los Alamitos,CA,11846,0,113.566,170,3410,570,4540,34.19,1028,https://waterdamagerepair.now/plumbing/los-alamitos-ca,https://waterdamagerepair.now/water-damage-restoration/los-alamitos-ca
+Fredericksburg,TX,11766,3.6,97.057,145,2910,485,3880,28.77,20,https://waterdamagerepair.now/plumbing/fredericksburg-tx,https://waterdamagerepair.now/water-damage-restoration/fredericksburg-tx
+McComb,MS,11762,1.6,86.953,130,2610,435,3480,26.67,7,https://waterdamagerepair.now/plumbing/mccomb-ms,https://waterdamagerepair.now/water-damage-restoration/mccomb-ms
+Fair Oaks Ranch,TX,11744,0.4,94.716,140,2840,475,3790,27.97,523,https://waterdamagerepair.now/plumbing/fair-oaks-ranch-tx,https://waterdamagerepair.now/water-damage-restoration/fair-oaks-ranch-tx
+Brookhaven,MS,11654,3.1,86.953,130,2610,435,3480,26.67,11,https://waterdamagerepair.now/plumbing/brookhaven-ms,https://waterdamagerepair.now/water-damage-restoration/brookhaven-ms
+Pineville,NC,11567,7.2,97.348,145,2920,485,3890,28.22,300,https://waterdamagerepair.now/plumbing/pineville-nc,https://waterdamagerepair.now/water-damage-restoration/pineville-nc
+Mendota Heights,MN,11542,81.8,104.822,155,3140,525,4190,48.86,107,https://waterdamagerepair.now/plumbing/mendota-heights-mn,https://waterdamagerepair.now/water-damage-restoration/mendota-heights-mn
+Signal Hill,CA,11279,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/signal-hill-ca,https://waterdamagerepair.now/water-damage-restoration/signal-hill-ca
+Milton,FL,11182,1,97.717,145,2930,490,3910,23.88,72,https://waterdamagerepair.now/plumbing/milton-fl,https://waterdamagerepair.now/water-damage-restoration/milton-fl
+Roanoke,TX,10895,5.2,103.09,155,3090,515,4120,29.45,234,https://waterdamagerepair.now/plumbing/roanoke-tx,https://waterdamagerepair.now/water-damage-restoration/roanoke-tx
+Piedmont,CA,10816,0,115.613,175,3470,580,4620,37.44,373,https://waterdamagerepair.now/plumbing/piedmont-ca,https://waterdamagerepair.now/water-damage-restoration/piedmont-ca
+Fairview,OR,10796,1.1,105.421,160,3160,525,4220,48.56,171,https://waterdamagerepair.now/plumbing/fairview-or,https://waterdamagerepair.now/water-damage-restoration/fairview-or
+Sierra Madre,CA,10775,0,113.566,170,3410,570,4540,34.19,2765,https://waterdamagerepair.now/plumbing/sierra-madre-ca,https://waterdamagerepair.now/water-damage-restoration/sierra-madre-ca
+Northlake,TX,10746,5.2,103.09,155,3090,515,4120,29.45,234,https://waterdamagerepair.now/plumbing/northlake-tx,https://waterdamagerepair.now/water-damage-restoration/northlake-tx
+Dayton,MN,10744,87,104.822,155,3140,525,4190,48.86,242,https://waterdamagerepair.now/plumbing/dayton-mn,https://waterdamagerepair.now/water-damage-restoration/dayton-mn
+Little Canada,MN,10590,80.5,104.822,155,3140,525,4190,48.86,91,https://waterdamagerepair.now/plumbing/little-canada-mn,https://waterdamagerepair.now/water-damage-restoration/little-canada-mn
+Helotes,TX,10223,0.4,94.716,140,2840,475,3790,27.97,523,https://waterdamagerepair.now/plumbing/helotes-tx,https://waterdamagerepair.now/water-damage-restoration/helotes-tx
+Dripping Springs,TX,10165,0.3,98.066,145,2940,490,3920,30.2,111,https://waterdamagerepair.now/plumbing/dripping-springs-tx,https://waterdamagerepair.now/water-damage-restoration/dripping-springs-tx
+Molalla,OR,10134,1.4,105.421,160,3160,525,4220,48.56,216,https://waterdamagerepair.now/plumbing/molalla-or,https://waterdamagerepair.now/water-damage-restoration/molalla-or
+Corte Madera,CA,10006,0,115.613,175,3470,580,4620,37.44,100,https://waterdamagerepair.now/plumbing/corte-madera-ca,https://waterdamagerepair.now/water-damage-restoration/corte-madera-ca
