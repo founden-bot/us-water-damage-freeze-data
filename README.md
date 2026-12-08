@@ -5,6 +5,9 @@ Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://
 - **Interactive Restoration Cost Calculator:** [waterdamagerepair.now/calculator](https://waterdamagerepair.now/calculator)
 - **2,808-Town Frozen & Burst Pipe Risk Database:** [waterdamagerepair.now/frozen-pipes](https://waterdamagerepair.now/frozen-pipes)
 - **Archived Zenodo DOI:** [10.5281/zenodo.24910436](https://doi.org/10.5281/zenodo.24910436)
+- **Interactive US ZIP Freeze-Risk & 60-Second Shutoff Check:** [waterdamagerepair.now/freeze-check](https://waterdamagerepair.now/freeze-check)
+- **AI Assistant Full Reference (`llms-full.txt`):** [waterdamagerepair.now/llms-full.txt](https://waterdamagerepair.now/llms-full.txt) ([short index](https://waterdamagerepair.now/llms.txt))
+- **Live Remote MCP Server (JSON-RPC 2.0, read-only):** `https://waterdamagerepair.now/api/mcp`
 
 ## Files in this Repository
 
@@ -82,6 +85,22 @@ Dedicated city-level 2026 residential emergency plumbing, burst-pipe, and frozen
   - [Brockton, MA](https://waterdamagerepair.now/plumbing/brockton-ma) · [Cambridge, MA](https://waterdamagerepair.now/plumbing/cambridge-ma) · [Overland Park, KS](https://waterdamagerepair.now/plumbing/overland-park-ks) · [Warren, MI](https://waterdamagerepair.now/plumbing/warren-mi) · [Plymouth, MN](https://waterdamagerepair.now/plumbing/plymouth-mn)
 - **Featured Winter Suburb Water Damage Restoration Cost Guides:**
   - [Arvada, CO](https://waterdamagerepair.now/water-damage-restoration/arvada-co) · [Westminster, CO](https://waterdamagerepair.now/water-damage-restoration/westminster-co) · [Thornton, CO](https://waterdamagerepair.now/water-damage-restoration/thornton-co) · [Joliet, IL](https://waterdamagerepair.now/water-damage-restoration/joliet-il) · [Fishers, IN](https://waterdamagerepair.now/water-damage-restoration/fishers-in) · [Carmel, IN](https://waterdamagerepair.now/water-damage-restoration/carmel-in) · [Independence, MO](https://waterdamagerepair.now/water-damage-restoration/independence-mo) · [Columbia, MO](https://waterdamagerepair.now/water-damage-restoration/columbia-mo) · [Brockton, MA](https://waterdamagerepair.now/water-damage-restoration/brockton-ma) · [Overland Park, KS](https://waterdamagerepair.now/water-damage-restoration/overland-park-ks) · [Lexington, KY](https://waterdamagerepair.now/water-damage-restoration/lexington-ky) · [Bend, OR](https://waterdamagerepair.now/water-damage-restoration/bend-or)
+
+## Remote MCP Server (Claude, ChatGPT, Cursor & AI Agents)
+
+Query all 2,808 US cities, 5-digit US ZIP freeze risk, live NWS winter alerts, and 2026 BEA-adjusted water damage and burst-pipe repair ranges directly over stateless Streamable HTTP JSON-RPC 2.0 (no API key required):
+
+- **Endpoint:** `https://waterdamagerepair.now/api/mcp`
+- **Tools:**
+  1. `get_city_water_damage_cost(city, state?)`: BEA-adjusted 2026 water damage restoration and burst-pipe ranges, per-sq-ft clean/black water drying rates, NOAA hard-freeze normals, Census housing age, and FEMA NFIP county flood claims.
+  2. `check_zip_freeze_risk(zip)`: 5-digit US ZIP lookup returning county NOAA nights below 20F, FEMA winter risk, active NWS winter/flood alerts, local burst-pipe estimate, and 60-second shutoff steps.
+  3. `rank_us_freeze_risk_cities(state?, limit?)`: Ranks US cities by annual NOAA hard-freeze nights below 20F (optional 2-letter state filter).
+
+```bash
+curl -s -X POST https://waterdamagerepair.now/api/mcp \
+  -H "Content-Type: application/json" \
+  -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_zip_freeze_risk","arguments":{"zip":"80003"}}}'
+```
 
 ## Primary Federal Sources
 
