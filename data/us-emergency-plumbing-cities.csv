@@ -1,0 +1,76 @@
+city,state,slug,population,bea_rpp,noaa_nights_below_20f,bls_plumber_hourly_usd,census_plumbing_firms,burst_pipe_low_usd,burst_pipe_high_usd,slab_leak_low_usd,slab_leak_high_usd,guide_url
+Los Angeles,CA,los-angeles-ca,3878704,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/los-angeles-ca
+Phoenix,AZ,phoenix-az,1673164,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/phoenix-az
+Fort Worth,TX,fort-worth-tx,1008106,103.09,3.1,29.45,631,155,3090,515,4120,https://waterdamagerepair.now/plumbing/fort-worth-tx
+Austin,TX,austin-tx,993588,98.066,0.3,30.2,369,145,2940,490,3920,https://waterdamagerepair.now/plumbing/austin-tx
+Charlotte,NC,charlotte-nc,943476,97.348,7.2,28.22,300,145,2920,485,3890,https://waterdamagerepair.now/plumbing/charlotte-nc
+Portland,OR,portland-or,635749,105.421,1.3,48.56,171,160,3160,525,4220,https://waterdamagerepair.now/plumbing/portland-or
+Tucson,AZ,tucson-az,554013,96.896,0.2,28.4,346,145,2910,485,3880,https://waterdamagerepair.now/plumbing/tucson-az
+Mesa,AZ,mesa-az,517151,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/mesa-az
+Long Beach,CA,long-beach-ca,450901,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/long-beach-ca
+Oakland,CA,oakland-ca,443554,115.613,0,37.44,373,175,3470,580,4620,https://waterdamagerepair.now/plumbing/oakland-ca
+Minneapolis,MN,minneapolis-mn,428579,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/minneapolis-mn
+Arlington,TX,arlington-tx,403672,103.09,2.6,29.45,631,155,3090,515,4120,https://waterdamagerepair.now/plumbing/arlington-tx
+Anaheim,CA,anaheim-ca,344561,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/anaheim-ca
+Stockton,CA,stockton-ca,324975,105.089,0.1,30.24,202,160,3150,525,4200,https://waterdamagerepair.now/plumbing/stockton-ca
+Irvine,CA,irvine-ca,318683,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/irvine-ca
+Santa Ana,CA,santa-ana-ca,316184,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/santa-ana-ca
+St. Paul,MN,saint-paul-mn,307465,104.822,80.5,48.86,91,155,3140,525,4190,https://waterdamagerepair.now/plumbing/saint-paul-mn
+Gilbert,AZ,gilbert-az,288790,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/gilbert-az
+Chandler,AZ,chandler-az,281231,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/chandler-az
+Glendale,AZ,glendale-az,258143,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/glendale-az
+Scottsdale,AZ,scottsdale-az,246170,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/scottsdale-az
+Richmond,VA,richmond-va,233655,97.858,11.6,29.56,49,145,2940,490,3910,https://waterdamagerepair.now/plumbing/richmond-va
+Santa Clarita,CA,santa-clarita-ca,229159,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/santa-clarita-ca
+Fremont,CA,fremont-ca,228192,115.613,0,37.44,373,175,3470,580,4620,https://waterdamagerepair.now/plumbing/fremont-ca
+Peoria,AZ,peoria-az,199924,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/peoria-az
+Vancouver,WA,vancouver-wa,198992,105.421,1.3,48.56,199,160,3160,525,4220,https://waterdamagerepair.now/plumbing/vancouver-wa
+Huntington Beach,CA,huntington-beach-ca,193151,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/huntington-beach-ca
+Tempe,AZ,tempe-az,190114,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/tempe-az
+Glendale,CA,glendale-ca,187823,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/glendale-ca
+Salem,OR,salem-or,180406,103.649,2.4,38.76,92,155,3110,520,4150,https://waterdamagerepair.now/plumbing/salem-or
+Garden Grove,CA,garden-grove-ca,172361,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/garden-grove-ca
+Surprise,AZ,surprise-az,167564,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/surprise-az
+Lancaster,CA,lancaster-ca,167426,113.566,9.4,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/lancaster-ca
+Palmdale,CA,palmdale-ca,162536,113.566,2.5,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/palmdale-ca
+Hayward,CA,hayward-ca,158440,115.613,0,37.44,373,175,3470,580,4620,https://waterdamagerepair.now/plumbing/hayward-ca
+Pomona,CA,pomona-ca,147966,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/pomona-ca
+Fullerton,CA,fullerton-ca,140054,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/fullerton-ca
+Torrance,CA,torrance-ca,139576,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/torrance-ca
+Orange,CA,orange-ca,137941,113.566,0,34.19,1028,170,3410,570,4540,https://waterdamagerepair.now/plumbing/orange-ca
+Pasadena,CA,pasadena-ca,137195,113.566,0,34.19,2765,170,3410,570,4540,https://waterdamagerepair.now/plumbing/pasadena-ca
+Allentown,PA,allentown-pa,127138,99.968,39.6,31.22,89,150,3000,500,4000,https://waterdamagerepair.now/plumbing/allentown-pa
+Concord,CA,concord-ca,124016,115.613,0,37.44,324,175,3470,580,4620,https://waterdamagerepair.now/plumbing/concord-ca
+Berkeley,CA,berkeley-ca,121749,115.613,0,37.44,373,175,3470,580,4620,https://waterdamagerepair.now/plumbing/berkeley-ca
+Antioch,CA,antioch-ca,118453,115.613,0,37.44,324,175,3470,580,4620,https://waterdamagerepair.now/plumbing/antioch-ca
+Goodyear,AZ,goodyear-az,118186,103.316,0,30.65,1604,155,3100,515,4130,https://waterdamagerepair.now/plumbing/goodyear-az
+Concord,NC,concord-nc,112395,97.348,7.2,28.22,112,145,2920,485,3890,https://waterdamagerepair.now/plumbing/concord-nc
+Reading,PA,reading-pa,96000,97.06,32.2,29.99,157,145,2910,485,3880,https://waterdamagerepair.now/plumbing/reading-pa
+Ogden,UT,ogden-ut,88656,100.349,37.8,31.18,122,150,3010,500,4010,https://waterdamagerepair.now/plumbing/ogden-ut
+Bloomington,MN,bloomington-mn,88344,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/bloomington-mn
+Gastonia,NC,gastonia-nc,85535,97.348,7.1,28.22,90,145,2920,485,3890,https://waterdamagerepair.now/plumbing/gastonia-nc
+Layton,UT,layton-ut,84348,100.349,37.8,31.18,157,150,3010,500,4010,https://waterdamagerepair.now/plumbing/layton-ut
+Brooklyn Park,MN,brooklyn-park-mn,82893,104.822,87,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/brooklyn-park-mn
+Plymouth,MN,plymouth-mn,78551,104.822,87,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/plymouth-mn
+Rock Hill,SC,rock-hill-sc,75798,97.348,8.6,28.22,98,145,2920,485,3890,https://waterdamagerepair.now/plumbing/rock-hill-sc
+Blaine,MN,blaine-mn,75172,104.822,87,48.86,142,155,3140,525,4190,https://waterdamagerepair.now/plumbing/blaine-mn
+Maple Grove,MN,maple-grove-mn,72739,104.822,87,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/maple-grove-mn
+Huntersville,NC,huntersville-nc,67087,97.348,7.2,28.22,300,145,2920,485,3890,https://waterdamagerepair.now/plumbing/huntersville-nc
+Coon Rapids,MN,coon-rapids-mn,63807,104.822,87,48.86,142,155,3140,525,4190,https://waterdamagerepair.now/plumbing/coon-rapids-mn
+Eden Prairie,MN,eden-prairie-mn,62905,104.822,81.4,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/eden-prairie-mn
+Kannapolis,NC,kannapolis-nc,60521,97.348,11.2,28.22,112,145,2920,485,3890,https://waterdamagerepair.now/plumbing/kannapolis-nc
+Edina,MN,edina-mn,53564,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/edina-mn
+Minnetonka,MN,minnetonka-mn,52651,104.822,81.4,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/minnetonka-mn
+St. Louis Park,MN,saint-louis-park-mn,49899,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/saint-louis-park-mn
+Keller,TX,keller-tx,46643,103.09,5.2,29.45,631,155,3090,515,4120,https://waterdamagerepair.now/plumbing/keller-tx
+Bountiful,UT,bountiful-ut,45024,100.349,32.1,31.18,157,150,3010,500,4010,https://waterdamagerepair.now/plumbing/bountiful-ut
+Indian Trail,NC,indian-trail-nc,43867,97.348,6.8,28.22,140,145,2920,485,3890,https://waterdamagerepair.now/plumbing/indian-trail-nc
+Maplewood,MN,maplewood-mn,40142,104.822,80.5,48.86,91,155,3140,525,4190,https://waterdamagerepair.now/plumbing/maplewood-mn
+Monroe,NC,monroe-nc,40054,97.348,6.8,28.22,140,145,2920,485,3890,https://waterdamagerepair.now/plumbing/monroe-nc
+Syracuse,UT,syracuse-ut,38999,100.349,37.8,31.18,157,150,3010,500,4010,https://waterdamagerepair.now/plumbing/syracuse-ut
+Roy,UT,roy-ut,38719,100.349,37.8,31.18,122,150,3010,500,4010,https://waterdamagerepair.now/plumbing/roy-ut
+Longview,WA,longview-wa,38294,97.545,6.3,38.8,37,145,2930,490,3900,https://waterdamagerepair.now/plumbing/longview-wa
+Kennesaw,GA,kennesaw-ga,37740,100.058,8.1,28.07,210,150,3000,500,4000,https://waterdamagerepair.now/plumbing/kennesaw-ga
+Richfield,MN,richfield-mn,36491,104.822,81.8,48.86,242,155,3140,525,4190,https://waterdamagerepair.now/plumbing/richfield-mn
+Fort Mill,SC,fort-mill-sc,36244,97.348,8.6,28.22,98,145,2920,485,3890,https://waterdamagerepair.now/plumbing/fort-mill-sc
+Roseville,MN,roseville-mn,35637,104.822,80.5,48.86,91,155,3140,525,4190,https://waterdamagerepair.now/plumbing/roseville-mn
