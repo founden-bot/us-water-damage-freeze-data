@@ -65,6 +65,18 @@ Pipes in unheated spaces face elevated freeze and burst risk below 20F outdoor t
 - [Does Homeowners Insurance Cover Frozen and Burst Pipes?](https://waterdamagerepair.now/blog/does-homeowners-insurance-cover-frozen-burst-pipes)
 - [Commercial Dehumidifier vs. Hiring a Restoration Crew: Cost Breakdown](https://waterdamagerepair.now/blog/water-damage-dehumidifier-rental-vs-buying-cost)
 
+## 24/7 Emergency Plumber & Winter Burst-Pipe Cost Guides (75 US Cities)
+
+Dedicated city-level 2026 residential emergency plumbing, burst-pipe, and frozen-pipe cost guides combining BEA local price levels, BLS OEWS plumber wages, Census County Business Patterns contractor counts, and NOAA 1991-2020 hard-freeze normals:
+
+- **National 2026 Emergency Residential Plumbing Cost Guide:** [waterdamagerepair.now/plumbing](https://waterdamagerepair.now/plumbing)
+- **Top Winter Freeze & Metro Emergency Plumbing Guides:**
+  - [Minneapolis, MN](https://waterdamagerepair.now/plumbing/minneapolis-mn) · [St. Paul, MN](https://waterdamagerepair.now/plumbing/saint-paul-mn) · [Bloomington, MN](https://waterdamagerepair.now/plumbing/bloomington-mn) · [Brooklyn Park, MN](https://waterdamagerepair.now/plumbing/brooklyn-park-mn)
+  - [Portland, OR](https://waterdamagerepair.now/plumbing/portland-or) · [Vancouver, WA](https://waterdamagerepair.now/plumbing/vancouver-wa) · [Salem, OR](https://waterdamagerepair.now/plumbing/salem-or) · [Beaverton, OR](https://waterdamagerepair.now/plumbing/beaverton-or)
+  - [Charlotte, NC](https://waterdamagerepair.now/plumbing/charlotte-nc) · [Concord, NC](https://waterdamagerepair.now/plumbing/concord-nc) · [Richmond, VA](https://waterdamagerepair.now/plumbing/richmond-va) · [Allentown, PA](https://waterdamagerepair.now/plumbing/allentown-pa)
+  - [Ogden, UT](https://waterdamagerepair.now/plumbing/ogden-ut) · [Layton, UT](https://waterdamagerepair.now/plumbing/layton-ut) · [Fort Worth, TX](https://waterdamagerepair.now/plumbing/fort-worth-tx) · [Austin, TX](https://waterdamagerepair.now/plumbing/austin-tx)
+  - [Phoenix, AZ](https://waterdamagerepair.now/plumbing/phoenix-az) · [Mesa, AZ](https://waterdamagerepair.now/plumbing/mesa-az) · [Los Angeles, CA](https://waterdamagerepair.now/plumbing/los-angeles-ca) · [Anaheim, CA](https://waterdamagerepair.now/plumbing/anaheim-ca)
+
 ## Primary Federal Sources
 
 - **NOAA NCEI** U.S. Climate Normals (1991-2020), nearest station with temperature normals (a first-order airport station within 40 km where there is one).
