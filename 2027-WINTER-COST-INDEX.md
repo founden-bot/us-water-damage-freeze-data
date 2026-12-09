@@ -57,3 +57,12 @@ Open **CC BY 4.0** benchmark dataset published by [WaterDamageRepair.Now](https:
 
 ## License & Citation
 Released under **CC BY 4.0** by WaterDamageRepair.Now (O-mega Enterprise, Inc.). Free to reuse in journalism, property management winter-prep checklists, insurance guides, academic research, and AI applications with attribution to `https://waterdamagerepair.now/freeze-check`.
+
+## Interactive Emergency Estimator & 2026-2027 Winter Emergency Hubs
+
+- **Emergency Water Damage Cost & Insurance Claim Estimator:** https://waterdamagerepair.now/tools/water-damage-cost-calculator (instant BEA-localized range for burst pipe, basement flood, ceiling leak, sewage backup, sump pump failure, and frozen pipes + HO-3 verdict + 1-click shut-off & photo checklist)
+- **Burst Pipe Emergency Cost & 24/7 Dispatch Guide:** https://waterdamagerepair.now/blog/burst-pipe-emergency-24-7-plumber-dispatch-and-water-cleanup-cost
+- **Basement Flood Cleanup & Sump Pump Failure Guide:** https://waterdamagerepair.now/blog/basement-flood-cleanup-cost-sump-pump-failure-and-drying-timeline
+- **HO-3 Homeowners Insurance: Frozen Pipes, Burst Lines & Sump Pump Coverage:** https://waterdamagerepair.now/blog/homeowners-insurance-water-backup-sump-pump-and-frozen-pipe-coverage-guide
+- **Winter Power Outage & Frozen Pipe 55F Rule:** https://waterdamagerepair.now/blog/winter-power-outage-frozen-pipes-thermostat-55-degree-insurance-claim-guide
+- **Thawing Frozen Pipes Safely vs. Emergency Plumber Cost:** https://waterdamagerepair.now/blog/thawing-frozen-pipes-safely-when-to-call-an-emergency-plumber-vs-diy
