@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "now.waterdamagerepair/freeze-cost-mcp",
+  "description": "Free read-only US water damage restoration cost, 2027 winter pipe-freeze risk (NOAA 1991-2020 normals), FEMA NFIP flood claims, and Census ACS housing-age MCP server covering 2,808 US cities and all US ZIP codes.",
+  "version": "1.0.0",
+  "websiteUrl": "https://waterdamagerepair.now/freeze-check",
+  "repository": {
+    "url": "https://github.com/founden-bot/us-water-damage-freeze-data",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://waterdamagerepair.now/api/mcp"
+    }
+  ]
+}
