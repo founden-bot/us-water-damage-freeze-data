@@ -113,3 +113,26 @@ curl -s -X POST https://waterdamagerepair.now/api/mcp \
 ## License & Citation
 
 Released under **CC BY 4.0**. If you use this dataset in journalism, research, or software, please cite `WaterDamageRepair.Now` (DOI: `10.5281/zenodo.24910436`) and link to `https://waterdamagerepair.now/frozen-pipes`.
+
+## 20 Peak-Freeze US Metro Emergency Hubs
+
+- [Chicago, IL Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/chicago-il)
+- [Minneapolis, MN Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/minneapolis-mn)
+- [Detroit, MI Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/detroit-mi)
+- [Boston, MA Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/boston-ma)
+- [Buffalo, NY Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/buffalo-ny)
+- [Denver, CO Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/denver-co)
+- [Dallas, TX Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/dallas-tx)
+- [Houston, TX Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/houston-tx)
+- [Atlanta, GA Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/atlanta-ga)
+- [Nashville, TN Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/nashville-tn)
+- [Cleveland, OH Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/cleveland-oh)
+- [Pittsburgh, PA Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/pittsburgh-pa)
+- [Milwaukee, WI Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/milwaukee-wi)
+- [Omaha, NE Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/omaha-ne)
+- [Columbus, OH Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/columbus-oh)
+- [Indianapolis, IN Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/indianapolis-in)
+- [Kansas City, MO Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/kansas-city-mo)
+- [St. Louis, MO Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/saint-louis-mo)
+- [Cincinnati, OH Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/cincinnati-oh)
+- [Philadelphia, PA Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/philadelphia-pa)
