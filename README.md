@@ -137,3 +137,11 @@ Released under **CC BY 4.0**. If you use this dataset in journalism, research, o
 - [St. Louis, MO Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/saint-louis-mo)
 - [Cincinnati, OH Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/cincinnati-oh)
 - [Philadelphia, PA Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/philadelphia-pa)
+
+
+## Interactive Tools & Emergency Call Hubs (2026)
+
+- [Emergency Water Damage Cost & Claim Estimator](https://waterdamagerepair.now/tools/water-damage-cost-calculator): instant BEA-localized restoration cost range by damage type, square footage, and 5-digit US ZIP.
+- [HO-3 Insurance Coverage & Deductible Estimator](https://waterdamagerepair.now/tools/insurance-claim-estimator): compare 2026 restoration estimates against your homeowners policy deductible, Water Backup endorsement sub-limit, or flood policy.
+- [15 High-Urgency Indoor Emergency & Claim Call Hubs](https://waterdamagerepair.now/emergency): 60-second shutoff instructions, sourced 2026 cost tables, and HO-3 claim rules for burst pipes, sump pump failures, water heater ruptures, sewage backups, ceiling leaks, crawlspace water, hardwood extraction, mold, HOA/condo leaks, and vacation-home freezes.
+- [29 Peak-Freeze US Metro Emergency Hubs](https://waterdamagerepair.now/frozen-pipes): NOAA 1991-2020 hard-freeze normals, pre-1970 housing share, and local shutoff guides.
