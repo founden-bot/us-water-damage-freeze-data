@@ -66,3 +66,15 @@ Released under **CC BY 4.0** by WaterDamageRepair.Now (O-mega Enterprise, Inc.).
 - **HO-3 Homeowners Insurance: Frozen Pipes, Burst Lines & Sump Pump Coverage:** https://waterdamagerepair.now/blog/homeowners-insurance-water-backup-sump-pump-and-frozen-pipe-coverage-guide
 - **Winter Power Outage & Frozen Pipe 55F Rule:** https://waterdamagerepair.now/blog/winter-power-outage-frozen-pipes-thermostat-55-degree-insurance-claim-guide
 - **Thawing Frozen Pipes Safely vs. Emergency Plumber Cost:** https://waterdamagerepair.now/blog/thawing-frozen-pipes-safely-when-to-call-an-emergency-plumber-vs-diy
+
+## Additional High-Freeze US Metro Emergency Call Hubs (29 Total)
+
+- **Anchorage, AK (108 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/anchorage-ak
+- **Portland, ME (63 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/portland-me
+- **Des Moines, IA (59 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/des-moines-ia
+- **Hartford, CT (44 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/hartford-ct
+- **Providence, RI (34 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/providence-ri
+- **Salt Lake City, UT (32 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/salt-lake-city-ut
+- **Reno, NV (25 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/reno-nv
+- **Boise, ID (23 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/boise-id
+- **Spokane, WA (23 NOAA nights <20F):** https://waterdamagerepair.now/frozen-pipes/spokane-wa
