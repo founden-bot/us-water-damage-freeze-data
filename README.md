@@ -4,6 +4,7 @@ Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://
 
 - **Emergency Water Damage Cost & Insurance Claim Estimator:** [waterdamagerepair.now/tools/water-damage-cost-calculator](https://waterdamagerepair.now/tools/water-damage-cost-calculator) (instant BEA cost estimate, HO-3 insurance verdict, 24/7 dispatch, and 1-click shut-off & photo checklist)
 - **Interactive Restoration Cost Calculator:** [waterdamagerepair.now/calculator](https://waterdamagerepair.now/calculator)
+- **Hugging Face Open Dataset (CC BY 4.0, 2,808 US Cities):** [waterdamagerepair/us-water-damage-freeze-risk-2026](https://huggingface.co/datasets/waterdamagerepair/us-water-damage-freeze-risk-2026)
 - **2,808-Town Frozen & Burst Pipe Risk Database:** [waterdamagerepair.now/frozen-pipes](https://waterdamagerepair.now/frozen-pipes)
 - **2027 Winter Pipe-Freeze & Water-Damage Cost Index (Zenodo DOI):** [10.5281/zenodo.24989384](https://doi.org/10.5281/zenodo.24989384) ([2027 Summary & 12 Cost Hubs](./2027-WINTER-COST-INDEX.md))
 - **Archived 2026 Zenodo DOI:** [10.5281/zenodo.24910436](https://doi.org/10.5281/zenodo.24910436)
