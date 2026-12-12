@@ -60,7 +60,7 @@ Released under **CC BY 4.0** by WaterDamageRepair.Now (O-mega Enterprise, Inc.).
 
 ## Interactive Emergency Estimator & 2026-2027 Winter Emergency Hubs
 
-- **Emergency Water Damage Cost & Insurance Claim Estimator:** https://waterdamagerepair.now/tools/water-damage-cost-calculator (instant BEA-localized range for burst pipe, basement flood, ceiling leak, sewage backup, sump pump failure, and frozen pipes + HO-3 verdict + 1-click shut-off & photo checklist)
+- **Emergency Water Damage Cost & Insurance Claim Estimator:** https://waterdamagerepair.now/calculator (instant BEA-localized range for burst pipe, basement flood, ceiling leak, sewage backup, sump pump failure, and frozen pipes + HO-3 verdict + 1-click shut-off & photo checklist)
 - **Burst Pipe Emergency Cost & 24/7 Dispatch Guide:** https://waterdamagerepair.now/blog/burst-pipe-emergency-24-7-plumber-dispatch-and-water-cleanup-cost
 - **Basement Flood Cleanup & Sump Pump Failure Guide:** https://waterdamagerepair.now/blog/basement-flood-cleanup-cost-sump-pump-failure-and-drying-timeline
 - **HO-3 Homeowners Insurance: Frozen Pipes, Burst Lines & Sump Pump Coverage:** https://waterdamagerepair.now/blog/homeowners-insurance-water-backup-sump-pump-and-frozen-pipe-coverage-guide
