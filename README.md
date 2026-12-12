@@ -2,7 +2,8 @@
 
 Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://waterdamagerepair.now/), combining federal climate normals, housing age, regional price levels, and flood insurance payout records across the United States.
 
-- **Emergency Water Damage Cost & Insurance Claim Estimator:** [waterdamagerepair.now/tools/water-damage-cost-calculator](https://waterdamagerepair.now/tools/water-damage-cost-calculator) (instant BEA cost estimate, HO-3 insurance verdict, 24/7 dispatch, and 1-click shut-off & photo checklist)
+- **2026 US Water Damage Cost Benchmark (12 Situations, All 51 States & 40 Cities):** [waterdamagerepair.now/cost](https://waterdamagerepair.now/cost) ([Burst Pipe](https://waterdamagerepair.now/cost/burst-pipe) · [Flooded Basement](https://waterdamagerepair.now/cost/flooded-basement) · [Slab Leak](https://waterdamagerepair.now/cost/slab-leak) · [Sewage Backup](https://waterdamagerepair.now/cost/sewage-backup))
+- **Homeowners Insurance Coverage Rules & 51-State FEMA NFIP Flood Claims:** [waterdamagerepair.now/insurance](https://waterdamagerepair.now/insurance)
 - **Interactive Restoration Cost Calculator:** [waterdamagerepair.now/calculator](https://waterdamagerepair.now/calculator)
 - **Hugging Face Open Dataset (CC BY 4.0, 2,808 US Cities):** [waterdamagerepair/us-water-damage-freeze-risk-2026](https://huggingface.co/datasets/waterdamagerepair/us-water-damage-freeze-risk-2026)
 - **2,808-Town Frozen & Burst Pipe Risk Database:** [waterdamagerepair.now/frozen-pipes](https://waterdamagerepair.now/frozen-pipes)
