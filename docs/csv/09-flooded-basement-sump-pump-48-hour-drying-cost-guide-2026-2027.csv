@@ -1,0 +1,11 @@
+job_label,low_usd,high_usd,avg_usd,source
+Removing one inch of clean water,500,1500,,homeadvisor-water
+Two feet of water from a sewage backup,2800,,,homeadvisor-water
+Repairing a basement drain,700,6000,,homeadvisor-water
+Installing a sump pump,640,2000,1200,homeadvisor-water
+Mold removal in a basement,500,3000,,homeadvisor-mold
+Basement waterproofing,6000,18000,,homeguide-water
+Class 4 restoration (HomeAdvisor),20000,100000,,homeadvisor-water
+Class 4 restoration (HomeGuide),15000,100000,,homeguide-water
+"Class 3: water through ceilings, walls and floors of rooms",5000,15000,,homeguide-water
+Removing black water (Category 3),7,7.5,,homeadvisor-water

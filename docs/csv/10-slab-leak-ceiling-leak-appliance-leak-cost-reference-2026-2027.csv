@@ -1,0 +1,29 @@
+category,job_label,low_usd,high_usd,avg_usd,source
+Slab Leak,"Slab leak repair, the usual job",1000,4000,,fixr-slab
+Slab Leak,"Pipe lining, no digging",500,3500,,homeguide-slab
+Slab Leak,"Pipe lining, no digging",500,2000,,fixr-slab
+Slab Leak,Digging in and replacing the damaged pipe,700,5000,,homeguide-slab
+Slab Leak,Breaking the slab to reach the pipe,500,3000,,fixr-slab
+Slab Leak,Tunneling under the slab instead of breaking it,900,2000,,fixr-slab
+Slab Leak,Rerouting the plumbing,3900,7500,,homeguide-slab
+Slab Leak,Rerouting the plumbing,4000,15000,,fixr-slab
+Slab Leak,Repairing a water main,400,5000,,homeguide-slab
+Slab Leak,Foundation inspection to find the leak,300,750,,homeguide-slab
+Slab Leak,Leak detection test,100,400,,fixr-slab
+Slab Leak,Replacing the slab,5400,10800,,homeguide-slab
+Slab Leak,"Emergency plumbing (nights, weekends)",100,350,,homeguide-slab
+Ceiling Leak,Ceiling water damage repair,450,1600,,homeadvisor-water
+Ceiling Leak,"Ceiling repair, typical job",439,1718,,homeadvisor-ceiling
+Ceiling Leak,Drywall ceiling repair,45,55,,homeadvisor-ceiling
+Ceiling Leak,Plaster and lath ceiling repair,65,80,,homeadvisor-ceiling
+Ceiling Leak,Popcorn ceiling repair,75,90,,homeadvisor-ceiling
+Ceiling Leak,Leaking roof repair,360,1550,,homeadvisor-roof
+Ceiling Leak,Burst pipe repair,200,3000,500,homeadvisor-burst-pipe
+Appliance Leak,"Drying clean water: water heater, supply line, fridge line (Category 1)",3,4,,homeadvisor-water
+Appliance Leak,Drying gray water: washer or dishwasher drain (Category 2),4,6.5,,homeadvisor-water
+Appliance Leak,Repairing water-damaged floors,200,550,,homeadvisor-water
+Appliance Leak,Repairing water-damaged drywall,300,850,,homeadvisor-water
+Appliance Leak,Repairing and cleaning carpet,1,11,,homeadvisor-water
+Appliance Leak,Repairing hardwood after gray water,10,15,,homeadvisor-water
+Appliance Leak,Repairing the washing machine (appliance repair),100,400,200,homeguide-washer-repair
+Appliance Leak,Repairing the dishwasher (appliance repair),100,300,200,homeguide-dishwasher-repair

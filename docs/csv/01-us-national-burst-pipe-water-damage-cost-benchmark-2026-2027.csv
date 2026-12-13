@@ -1,0 +1,13 @@
+situation_slug,situation_name,low_usd,high_usd,avg_usd,insurance_verdict,source_key,page_url
+burst-pipe,Burst pipe,1409,6400,3904,usually covered,homeadvisor-water,https://waterdamagerepair.now/cost/burst-pipe
+frozen-pipes,Frozen pipes,1409,6400,3904,usually covered,homeadvisor-water,https://waterdamagerepair.now/cost/frozen-pipes
+flooded-basement,Flooded basement,500,80000,,depends on the cause,homeadvisor-water,https://waterdamagerepair.now/cost/flooded-basement
+ceiling-leak,Ceiling leak,450,1600,,depends on the cause,homeadvisor-water,https://waterdamagerepair.now/cost/ceiling-leak
+appliance-leak,Appliance or water heater leak,1409,6400,3904,usually covered,homeadvisor-water,https://waterdamagerepair.now/cost/appliance-leak
+sewage-backup,Sewage backup,2000,7000,,usually not covered,homeguide-sewage,https://waterdamagerepair.now/cost/sewage-backup
+roof-leak,Roof leak,360,1550,,depends on the cause,homeadvisor-roof,https://waterdamagerepair.now/cost/roof-leak
+slab-leak,Slab leak,700,5000,,depends on the cause,homeguide-slab,https://waterdamagerepair.now/cost/slab-leak
+flood-damage,Flood damage,15000,100000,,usually not covered,homeguide-water,https://waterdamagerepair.now/cost/flood-damage
+mold-remediation,Mold after water damage,1223,3758,2369,depends on the cause,homeadvisor-mold,https://waterdamagerepair.now/cost/mold-remediation
+fire-smoke-damage,Fire and smoke damage,3083,52031,27477,usually covered,homeadvisor-fire,https://waterdamagerepair.now/cost/fire-smoke-damage
+biohazard-cleanup,Biohazard and trauma cleanup,1500,5000,,usually covered,homeguide-biohazard,https://waterdamagerepair.now/cost/biohazard-cleanup

@@ -1,0 +1,18 @@
+category,job_label,low_usd,high_usd,avg_usd,source
+Sewage Backup,"Small spill, single room",2000,3000,,homeguide-sewage
+Sewage Backup,"Medium backup, multiple rooms",3000,7000,,homeguide-sewage
+Sewage Backup,Large contamination,7000,15000,,homeguide-sewage
+Sewage Backup,Extensive damage with repairs and restoration,15000,50000,,homeguide-sewage
+Sewage Backup,Sewage cleanup per square foot,7,15,,homeguide-sewage
+Sewage Backup,Sewer camera inspection,125,500,,homeguide-sewage
+Sewage Backup,Replacing damaged sewer line,50,250,,homeguide-sewage
+Sewage Backup,Deodorization,100,100,,homeguide-sewage
+Mold Remediation,"Mold remediation, typical job",1223,3758,2369,homeadvisor-mold
+Mold Remediation,Bathroom,500,1000,,homeadvisor-mold
+Mold Remediation,Basement,500,3000,,homeadvisor-mold
+Mold Remediation,Crawl space,500,2000,,homeadvisor-mold
+Mold Remediation,Attic,1000,4000,,homeadvisor-mold
+Mold Remediation,Inside walls,1000,20000,,homeadvisor-mold
+Mold Remediation,HVAC or air conditioning system,3000,10000,,homeadvisor-mold
+Mold Remediation,Whole house,10000,30000,,homeadvisor-mold
+Mold Remediation,Mold inspection,300,650,,homeguide-water

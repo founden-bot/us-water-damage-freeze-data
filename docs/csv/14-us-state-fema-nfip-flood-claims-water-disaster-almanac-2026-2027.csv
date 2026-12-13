@@ -1,0 +1,52 @@
+state_code,state_name,nfip_claims_total,nfip_paid_usd,nfip_claims_2016_2025,nfip_median_paid_usd,water_disasters_since_2000,winter_disasters_since_2000,state_url
+LA,Louisiana,485780,20740734453,71296,57237,50,6,https://waterdamagerepair.now/water-damage-restoration/louisiana
+FL,Florida,450534,19359844768,199303,59866,67,1,https://waterdamagerepair.now/water-damage-restoration/florida
+TX,Texas,394261,17372487327,137997,70000,39,4,https://waterdamagerepair.now/water-damage-restoration/texas
+NJ,New Jersey,203382,6272761276,14320,17399,23,5,https://waterdamagerepair.now/water-damage-restoration/new-jersey
+NY,New York,175646,5698100333,11895,15768,43,14,https://waterdamagerepair.now/water-damage-restoration/new-york
+MS,Mississippi,64610,3080180231,5270,15543,52,3,https://waterdamagerepair.now/water-damage-restoration/mississippi
+NC,North Carolina,109642,2271553711,32335,17587,34,4,https://waterdamagerepair.now/water-damage-restoration/north-carolina
+PA,Pennsylvania,77117,1430763957,8433,14984,23,3,https://waterdamagerepair.now/water-damage-restoration/pennsylvania
+AL,Alabama,44897,1184064538,5571,14266,47,0,https://waterdamagerepair.now/water-damage-restoration/alabama
+SC,South Carolina,49637,1032235925,15591,16392,24,7,https://waterdamagerepair.now/water-damage-restoration/south-carolina
+MO,Missouri,51304,966063569,5678,22632,48,6,https://waterdamagerepair.now/water-damage-restoration/missouri
+CA,California,53656,761204472,7389,22493,32,2,https://waterdamagerepair.now/water-damage-restoration/california
+VA,Virginia,50668,749990445,5878,14884,29,5,https://waterdamagerepair.now/water-damage-restoration/virginia
+IL,Illinois,52917,581731169,4421,10402,19,6,https://waterdamagerepair.now/water-damage-restoration/illinois
+CT,Connecticut,29721,550634484,2015,14559,20,5,https://waterdamagerepair.now/water-damage-restoration/connecticut
+KY,Kentucky,27954,525227792,5325,22045,45,7,https://waterdamagerepair.now/water-damage-restoration/kentucky
+GA,Georgia,24589,518365840,7250,16537,28,4,https://waterdamagerepair.now/water-damage-restoration/georgia
+TN,Tennessee,17729,478641517,3888,19765,41,7,https://waterdamagerepair.now/water-damage-restoration/tennessee
+MA,Massachusetts,35397,440182722,3470,13200,21,9,https://waterdamagerepair.now/water-damage-restoration/massachusetts
+WV,West Virginia,28015,388650287,2749,18811,44,4,https://waterdamagerepair.now/water-damage-restoration/west-virginia
+OH,Ohio,28496,375551562,2701,12249,22,2,https://waterdamagerepair.now/water-damage-restoration/ohio
+WA,Washington,16078,363181872,2587,27719,26,0,https://waterdamagerepair.now/water-damage-restoration/washington
+IA,Iowa,14817,347454587,2078,13775,38,3,https://waterdamagerepair.now/water-damage-restoration/iowa
+MD,Maryland,25401,325660080,2967,10635,15,4,https://waterdamagerepair.now/water-damage-restoration/maryland
+IN,Indiana,19830,324105700,1840,20283,22,4,https://waterdamagerepair.now/water-damage-restoration/indiana
+OK,Oklahoma,13003,260098855,1355,34292,47,13,https://waterdamagerepair.now/water-damage-restoration/oklahoma
+ND,North Dakota,13307,259199865,233,3452,36,4,https://waterdamagerepair.now/water-damage-restoration/north-dakota
+AR,Arkansas,10260,218011102,2342,29900,34,8,https://waterdamagerepair.now/water-damage-restoration/arkansas
+HI,Hawaii,6451,174257418,1155,32950,22,0,https://waterdamagerepair.now/water-damage-restoration/hawaii
+MN,Minnesota,12479,156462494,836,10933,29,0,https://waterdamagerepair.now/water-damage-restoration/minnesota
+MI,Michigan,14962,149916525,3242,12302,13,2,https://waterdamagerepair.now/water-damage-restoration/michigan
+WI,Wisconsin,9528,141641139,1970,16088,19,3,https://waterdamagerepair.now/water-damage-restoration/wisconsin
+RI,Rhode Island,7038,138965779,534,13440,13,3,https://waterdamagerepair.now/water-damage-restoration/rhode-island
+VT,Vermont,3726,117526694,1065,24961,39,3,https://waterdamagerepair.now/water-damage-restoration/vermont
+KS,Kansas,7907,116083104,963,14391,47,6,https://waterdamagerepair.now/water-damage-restoration/kansas
+OR,Oregon,6096,106576131,525,15638,21,0,https://waterdamagerepair.now/water-damage-restoration/oregon
+NE,Nebraska,6219,100465361,1434,19984,41,3,https://waterdamagerepair.now/water-damage-restoration/nebraska
+CO,Colorado,5898,91293286,529,7790,6,3,https://waterdamagerepair.now/water-damage-restoration/colorado
+DE,Delaware,6397,89912252,594,5826,10,4,https://waterdamagerepair.now/water-damage-restoration/delaware
+ME,Maine,5672,86841951,1304,22632,28,12,https://waterdamagerepair.now/water-damage-restoration/maine
+NH,New Hampshire,4424,65903227,694,18001,34,9,https://waterdamagerepair.now/water-damage-restoration/new-hampshire
+AZ,Arizona,5604,65040048,761,19000,18,1,https://waterdamagerepair.now/water-damage-restoration/arizona
+SD,South Dakota,4017,62014263,631,17956,38,5,https://waterdamagerepair.now/water-damage-restoration/south-dakota
+NV,Nevada,1969,47557512,315,10989,7,2,https://waterdamagerepair.now/water-damage-restoration/nevada
+NM,New Mexico,2033,42357863,670,27762,22,0,https://waterdamagerepair.now/water-damage-restoration/new-mexico
+MT,Montana,2221,19130956,308,10707,22,1,https://waterdamagerepair.now/water-damage-restoration/montana
+AK,Alaska,809,16396102,162,26259,42,1,https://waterdamagerepair.now/water-damage-restoration/alaska
+ID,Idaho,1116,10439313,353,10518,16,0,https://waterdamagerepair.now/water-damage-restoration/idaho
+UT,Utah,1225,8908407,211,7190,10,0,https://waterdamagerepair.now/water-damage-restoration/utah
+DC,District of Columbia,502,5568093,221,3680,11,2,https://waterdamagerepair.now/water-damage-restoration/district-of-columbia
+WY,Wyoming,562,3769076,74,8229,7,0,https://waterdamagerepair.now/water-damage-restoration/wyoming
