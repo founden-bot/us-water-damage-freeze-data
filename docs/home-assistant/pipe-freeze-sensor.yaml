@@ -1,0 +1,30 @@
+# WaterDamageRepair.Now Free US Pipe-Freeze Risk & Emergency Shutoff Sensor for Home Assistant
+# Open Data API (CC BY 4.0, Auth: None, CORS: Yes): https://waterdamagerepair.now/tools/freeze-risk-widget
+# Replace 55401 with your 5-digit US ZIP code.
+
+rest:
+  - resource: "https://waterdamagerepair.now/api/v1/freeze-risk?zip=55401"
+    scan_interval: 21600
+    sensor:
+      - name: "Local Pipe-Freeze Risk Tier"
+        value_template: "{{ value_json.data.riskLabel }}"
+        json_attributes_path: "$.data"
+        json_attributes:
+          - city
+          - state
+          - climate
+          - housing
+          - costsUsd2026
+          - emergencyShutoffSteps
+          - links
+      - name: "Local Hard-Freeze Nights Below 20F"
+        unit_of_measurement: "nights/yr"
+        value_template: "{{ value_json.data.climate.nightsBelow20 }}"
+
+# Lovelace Dashboard Card (zero-JS, zero-cookie embed):
+# type: iframe
+# url: https://waterdamagerepair.now/embed/winter-checklist?zip=55401&audience=homeowner
+# aspect_ratio: 115%
+#
+# Full interactive builder & printable 1-page shutoff sheet:
+# https://waterdamagerepair.now/tools/freeze-risk-widget?utm_source=github&utm_medium=home_assistant_yaml&utm_campaign=winter_freeze_2026
