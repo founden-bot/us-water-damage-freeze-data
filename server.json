@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "now.waterdamagerepair/freeze-cost-mcp",
-  "description": "US frozen-pipe emergency matcher, 2027 landlord freeze plan, quote checker & NOAA freeze risk.",
-  "version": "1.15.0",
-  "websiteUrl": "https://waterdamagerepair.now/tools/landlord-freeze-plan",
+  "description": "US frozen-pipe matcher, 2027 landlord/HOA plan, US Spanish emergency tool & NOAA freeze risk.",
+  "version": "1.16.0",
+  "websiteUrl": "https://waterdamagerepair.now/es/emergencia-tuberia-congelada",
   "repository": {
     "url": "https://github.com/founden-bot/us-water-damage-freeze-data",
     "source": "github"
