@@ -2,6 +2,8 @@
 
 Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://waterdamagerepair.now/), combining federal climate normals, housing age, regional price levels, and flood insurance payout records across the United States.
 
+- **First-60-Minutes Frozen-Pipe Emergency Cost & 24/7 Local Help Matcher (Interactive):** [waterdamagerepair.now/tools/frozen-pipe-emergency](https://waterdamagerepair.now/tools/frozen-pipe-emergency) (BEA local repair & drying costs, after-hours plumber multipliers, live NWS alerts, IICRC S500 equipment sizing, state claim deadlines, printable 60-minute checklist)
+- **Water-Damage Mitigation Quote & Insurance Scope Reality Checker:** [waterdamagerepair.now/tools/mitigation-quote-checker](https://waterdamagerepair.now/tools/mitigation-quote-checker) (check a $3,000 to $15,000 drying quote or adjuster scope against IICRC S500 worksheets, 29 public US bills, and 44 US rental schedules)
 - **Free Partner Embeds & Winterization/Insurance Checklists (HOA, Landlord, Insurance & Home Assistant):** [Live Partner Embed Showcase (GitHub Pages)](https://founden-bot.github.io/us-water-damage-freeze-data/partner-embeds/) · [Configure Zero-JS Checklist & SVG Badge](https://waterdamagerepair.now/tools/freeze-risk-widget?utm_source=github&utm_medium=readme&utm_campaign=winter_freeze_2026) · [Home Assistant Pipe-Freeze Sensor YAML](docs/home-assistant/pipe-freeze-sensor.yaml)
 - **2026-2027 Emergency Winter Burst-Pipe Quick Reference & 30-Metro Cost Table (GitHub Pages):** [founden-bot.github.io/us-water-damage-freeze-data/2027-guides/emergency-winter-burst-pipe-quick-reference.html](https://founden-bot.github.io/us-water-damage-freeze-data/2027-guides/emergency-winter-burst-pipe-quick-reference.html) · [Live NWS Freeze & Flood Alerts JSON](https://waterdamagerepair.now/api/v1/freeze-risk?alerts=active) · [Printable 1-Page ZIP Shutoff Sheet](https://waterdamagerepair.now/freeze-check)
 - **2026 US Water Damage Cost Benchmark (12 Situations, All 51 States & 40 Cities):** [waterdamagerepair.now/cost](https://waterdamagerepair.now/cost) ([Burst Pipe](https://waterdamagerepair.now/cost/burst-pipe) · [Flooded Basement](https://waterdamagerepair.now/cost/flooded-basement) · [Slab Leak](https://waterdamagerepair.now/cost/slab-leak) · [Sewage Backup](https://waterdamagerepair.now/cost/sewage-backup))
@@ -13,7 +15,7 @@ Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://
 - **Archived 2026 Zenodo DOI:** [10.5281/zenodo.24910436](https://doi.org/10.5281/zenodo.24910436)
 - **Interactive US ZIP Freeze-Risk & 60-Second Shutoff Check:** [waterdamagerepair.now/freeze-check](https://waterdamagerepair.now/freeze-check)
 - **AI Assistant Full Reference (`llms-full.txt`):** [waterdamagerepair.now/llms-full.txt](https://waterdamagerepair.now/llms-full.txt) ([short index](https://waterdamagerepair.now/llms.txt))
-- **Live Remote MCP Server (JSON-RPC 2.0, read-only):** `https://waterdamagerepair.now/api/mcp`
+- **Live Remote MCP Server v1.14.0 (JSON-RPC 2.0, 17 read-only tools):** `https://waterdamagerepair.now/api/mcp` ([server card](https://waterdamagerepair.now/.well-known/mcp/server-card.json))
 
 ## Files in this Repository
 
@@ -98,9 +100,11 @@ Query all 2,808 US cities, 5-digit US ZIP freeze risk, live NWS winter alerts, a
 
 - **Endpoint:** `https://waterdamagerepair.now/api/mcp`
 - **Tools:**
-  1. `get_city_water_damage_cost(city, state?)`: BEA-adjusted 2026 water damage restoration and burst-pipe ranges, per-sq-ft clean/black water drying rates, NOAA hard-freeze normals, Census housing age, and FEMA NFIP county flood claims.
-  2. `check_zip_freeze_risk(zip)`: 5-digit US ZIP lookup returning county NOAA nights below 20F, FEMA winter risk, active NWS winter/flood alerts, local burst-pipe estimate, and 60-second shutoff steps.
-  3. `rank_us_freeze_risk_cities(state?, limit?)`: Ranks US cities by annual NOAA hard-freeze nights below 20F (optional 2-letter state filter).
+  1. `match_frozen_pipe_emergency(trigger?, scope?, location?, timing?, role?, zip?)`: First-60-minutes frozen-pipe, active burst-pipe, ice-dam leak, and vacant/rental emergency cost and local 24/7 help matcher with BEA scaling, IICRC S500 equipment targets, state claim deadlines, and a shareable pre-filled checklist URL.
+  2. `check_mitigation_quote_scope(quoted_total_usd, wet_sqft, ...)`: Reality-checks a $3,000 to $15,000 drying bill or adjuster scope against IICRC S500 worksheets, 29 verified public bills, and 44 US equipment rental schedules.
+  3. `get_city_water_damage_cost(city, state?)`: BEA-adjusted 2026 water damage restoration and burst-pipe ranges, per-sq-ft clean/black water drying rates, NOAA hard-freeze normals, Census housing age, and FEMA NFIP county flood claims.
+  4. `check_zip_freeze_risk(zip)`: 5-digit US ZIP lookup returning county NOAA nights below 20F, FEMA winter risk, active NWS winter/flood alerts, local burst-pipe estimate, and 60-second shutoff steps.
+  5. `rank_us_freeze_risk_cities(state?, limit?)`: Ranks US cities by annual NOAA hard-freeze nights below 20F (optional 2-letter state filter), plus 12 more insurance, drying, mold, and live NWS alert tools (17 tools total).
 
 ```bash
 curl -s -X POST https://waterdamagerepair.now/api/mcp \
@@ -143,12 +147,13 @@ Released under **CC BY 4.0**. If you use this dataset in journalism, research, o
 - [Philadelphia, PA Frozen & Burst Pipe Emergency Guide](https://waterdamagerepair.now/frozen-pipes/philadelphia-pa)
 
 
-## Interactive Tools & Emergency Call Hubs (2026)
+## Interactive Tools & Emergency Hubs (2026-2027)
 
-- [Emergency Water Damage Cost & Claim Estimator](https://waterdamagerepair.now/tools/water-damage-cost-calculator): instant BEA-localized restoration cost range by damage type, square footage, and 5-digit US ZIP.
-- [HO-3 Insurance Coverage & Deductible Estimator](https://waterdamagerepair.now/tools/insurance-claim-estimator): compare 2026 restoration estimates against your homeowners policy deductible, Water Backup endorsement sub-limit, or flood policy.
-- [15 High-Urgency Indoor Emergency & Claim Call Hubs](https://waterdamagerepair.now/emergency): 60-second shutoff instructions, sourced 2026 cost tables, and HO-3 claim rules for burst pipes, sump pump failures, water heater ruptures, sewage backups, ceiling leaks, crawlspace water, hardwood extraction, mold, HOA/condo leaks, and vacation-home freezes.
-- [29 Peak-Freeze US Metro Emergency Hubs](https://waterdamagerepair.now/frozen-pipes): NOAA 1991-2020 hard-freeze normals, pre-1970 housing share, and local shutoff guides.
+- [First-60-Minutes Frozen-Pipe Emergency Cost & 24/7 Local Help Matcher](https://waterdamagerepair.now/tools/frozen-pipe-emergency): match active burst pipes, frozen intact lines, ice-dam leaks, and vacant rentals to BEA local costs, IICRC S500 drying gear, state claim deadlines, and 24/7 local calls-only help.
+- [Water-Damage Mitigation Quote & Insurance Scope Reality Checker](https://waterdamagerepair.now/tools/mitigation-quote-checker): check a $3,000 to $15,000 drying bill or insurance adjuster scope against IICRC S500 worksheets, 29 verified public bills, and 44 US equipment rental rates.
+- [Emergency Water Damage Cost Calculator](https://waterdamagerepair.now/calculator): instant BEA-localized restoration cost range by damage type, square footage, and city.
+- [HO-3 Homeowners Insurance Coverage & State Claim Deadlines](https://waterdamagerepair.now/insurance): 12-cause coverage matrix, 50-state insurer response/payment deadlines, and matching laws.
+- [2,808-City Frozen Pipes & Hard-Freeze Risk Database](https://waterdamagerepair.now/frozen-pipes): NOAA 1991-2020 hard-freeze normals, pre-1970 housing share, and local shutoff guides.
 
 
 ## 2026-2027 House-Styled PDF Reports & GitHub Pages Library
