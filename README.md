@@ -2,6 +2,7 @@
 
 Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://waterdamagerepair.now/), combining federal climate normals, housing age, regional price levels, and flood insurance payout records across the United States.
 
+- **2027 Landlord & Property Manager Winter Freeze & Leak-Response Plan Builder (Interactive):** [waterdamagerepair.now/tools/landlord-freeze-plan](https://waterdamagerepair.now/tools/landlord-freeze-plan) (50-state statutory landlord repair windows, NOAA freeze normals, live NWS winter alerts, verified 16-carrier automatic shutoff-valve insurer credits, copyable tenant freeze notice, printable 1-page binder — also available as MCP tool `build_landlord_freeze_plan` and [GitHub Pages reference](https://founden-bot.github.io/us-water-damage-freeze-data/2027-guides/landlord-winter-freeze-response-plan.html))
 - **First-60-Minutes Frozen-Pipe Emergency Cost & 24/7 Local Help Matcher (Interactive):** [waterdamagerepair.now/tools/frozen-pipe-emergency](https://waterdamagerepair.now/tools/frozen-pipe-emergency) (BEA local repair & drying costs, after-hours plumber multipliers, live NWS alerts, IICRC S500 equipment sizing, state claim deadlines, printable 60-minute checklist)
 - **Water-Damage Mitigation Quote & Insurance Scope Reality Checker:** [waterdamagerepair.now/tools/mitigation-quote-checker](https://waterdamagerepair.now/tools/mitigation-quote-checker) (check a $3,000 to $15,000 drying quote or adjuster scope against IICRC S500 worksheets, 29 public US bills, and 44 US rental schedules)
 - **Free Partner Embeds & Winterization/Insurance Checklists (HOA, Landlord, Insurance & Home Assistant):** [Live Partner Embed Showcase (GitHub Pages)](https://founden-bot.github.io/us-water-damage-freeze-data/partner-embeds/) · [Configure Zero-JS Checklist & SVG Badge](https://waterdamagerepair.now/tools/freeze-risk-widget?utm_source=github&utm_medium=readme&utm_campaign=winter_freeze_2026) · [Home Assistant Pipe-Freeze Sensor YAML](docs/home-assistant/pipe-freeze-sensor.yaml)
@@ -15,7 +16,7 @@ Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://
 - **Archived 2026 Zenodo DOI:** [10.5281/zenodo.24910436](https://doi.org/10.5281/zenodo.24910436)
 - **Interactive US ZIP Freeze-Risk & 60-Second Shutoff Check:** [waterdamagerepair.now/freeze-check](https://waterdamagerepair.now/freeze-check)
 - **AI Assistant Full Reference (`llms-full.txt`):** [waterdamagerepair.now/llms-full.txt](https://waterdamagerepair.now/llms-full.txt) ([short index](https://waterdamagerepair.now/llms.txt))
-- **Live Remote MCP Server v1.14.0 (JSON-RPC 2.0, 17 read-only tools):** `https://waterdamagerepair.now/api/mcp` ([server card](https://waterdamagerepair.now/.well-known/mcp/server-card.json))
+- **Live Remote MCP Server v1.15.0 (JSON-RPC 2.0, 17 read-only tools):** `https://waterdamagerepair.now/api/mcp` ([server card](https://waterdamagerepair.now/.well-known/mcp/server-card.json))
 
 ## Files in this Repository
 
@@ -104,7 +105,7 @@ Query all 2,808 US cities, 5-digit US ZIP freeze risk, live NWS winter alerts, a
   2. `check_mitigation_quote_scope(quoted_total_usd, wet_sqft, ...)`: Reality-checks a $3,000 to $15,000 drying bill or adjuster scope against IICRC S500 worksheets, 29 verified public bills, and 44 US equipment rental schedules.
   3. `get_city_water_damage_cost(city, state?)`: BEA-adjusted 2026 water damage restoration and burst-pipe ranges, per-sq-ft clean/black water drying rates, NOAA hard-freeze normals, Census housing age, and FEMA NFIP county flood claims.
   4. `check_zip_freeze_risk(zip)`: 5-digit US ZIP lookup returning county NOAA nights below 20F, FEMA winter risk, active NWS winter/flood alerts, local burst-pipe estimate, and 60-second shutoff steps.
-  5. `rank_us_freeze_risk_cities(state?, limit?)`: Ranks US cities by annual NOAA hard-freeze nights below 20F (optional 2-letter state filter), plus 12 more insurance, drying, mold, and live NWS alert tools (17 tools total).
+  5. `rank_us_freeze_risk_cities(state?, limit?)`: Ranks US cities by annual NOAA hard-freeze nights below 20F (optional 2-letter state filter), plus 12 more insurance, drying, mold, and live NWS alert tools (18 tools total).
 
 ```bash
 curl -s -X POST https://waterdamagerepair.now/api/mcp \
