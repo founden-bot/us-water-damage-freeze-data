@@ -209,3 +209,19 @@ Direct city-level NOAA freeze normals, OpenFEMA flood records, and BEA regional 
 - **GitHub Pages US Spanish Guide:** https://founden-bot.github.io/us-water-damage-freeze-data/2027-guides/guia-tuberias-congeladas-eeuu-es.html
 - **Open CSV (`2027-ciudades-riesgo-congelacion-es.csv`) & Printable PDF Binder (`2027-guia-invierno-tuberias-congeladas-es.pdf`):** CC BY 4.0, NOAA 1991-2020 normals + BEA 2024 RPP + state insurer deadlines.
 - **Remote MCP Server `v1.16.0` (19 tools, including `match_spanish_frozen_pipe_emergency` and HOA mode on `build_landlord_freeze_plan`):** https://waterdamagerepair.now/api/mcp
+
+
+## Real-Bill Pricing, Home Warranty & Restoration Software Mirrors (CC BY 4.0)
+
+Primary-source paid US invoices, written plumber hourly rate sheets, 9 home warranty sample contracts, and restoration software monthly prices — mirrored as lightweight CC BY 4.0 Markdown & JSON briefs alongside an OpenAPI 3.1 specification and permanent Zenodo archive (**DOI: [10.5281/zenodo.25657633](https://doi.org/10.5281/zenodo.25657633)**):
+
+- **OpenAPI 3.1 Specification:** [api/v1/openapi.json](https://waterdamagerepair.now/api/v1/openapi.json)
+- **88 Real Paid Burst-Pipe & Drying Bills:** [HTML](https://waterdamagerepair.now/burst-pipe-bills) | [Markdown](https://waterdamagerepair.now/burst-pipe-bills/brief.md) | [JSON](https://waterdamagerepair.now/burst-pipe-bills/brief.json) | [CSV](https://waterdamagerepair.now/burst-pipe-bills/bills.csv)
+- **SERVPRO Real Bills, 484 City Payments & Rate Sheet:** [HTML](https://waterdamagerepair.now/restoration-price-list/servpro) | [Markdown](https://waterdamagerepair.now/restoration-price-list/servpro/brief.md) | [JSON](https://waterdamagerepair.now/restoration-price-list/servpro/brief.json)
+- **112 Real Roto-Rooter Paid Bills:** [HTML](https://waterdamagerepair.now/roto-rooter-prices) | [Markdown](https://waterdamagerepair.now/roto-rooter-prices/brief.md) | [JSON](https://waterdamagerepair.now/roto-rooter-prices/brief.json)
+- **Written US Plumber Hourly Rates by State & Overtime:** [HTML](https://waterdamagerepair.now/plumber-cost) | [Markdown](https://waterdamagerepair.now/plumber-cost/brief.md) | [JSON](https://waterdamagerepair.now/plumber-cost/brief.json)
+- **US Drain Cleaning Price Lists vs Real Bills:** [HTML](https://waterdamagerepair.now/drain-cleaning-cost) | [Markdown](https://waterdamagerepair.now/drain-cleaning-cost/brief.md) | [JSON](https://waterdamagerepair.now/drain-cleaning-cost/brief.json)
+- **9 US Home Warranty Sample Contracts Compared:** [HTML](https://waterdamagerepair.now/home-warranty) | [Markdown](https://waterdamagerepair.now/home-warranty/brief.md) | [JSON](https://waterdamagerepair.now/home-warranty/brief.json) | [CSV](https://waterdamagerepair.now/home-warranty/contracts.csv)
+- **Water Heater Replacement Cost (Size, Fuel & State):** [HTML](https://waterdamagerepair.now/cost/water-heater-replacement) | [Markdown](https://waterdamagerepair.now/cost/water-heater-replacement/brief.md) | [JSON](https://waterdamagerepair.now/cost/water-heater-replacement/brief.json)
+- **Water Damage Restoration Software Monthly Pricing:** [HTML](https://waterdamagerepair.now/restoration-software) | [Markdown](https://waterdamagerepair.now/restoration-software/brief.md) | [JSON](https://waterdamagerepair.now/restoration-software/brief.json)
+- **Zenodo Permanent Open Dataset (889 primary-source rows across 7 CSVs):** https://zenodo.org/records/25657633 (DOI `10.5281/zenodo.25657633`)
