@@ -1,0 +1,129 @@
+blueprint:
+  name: US Pipe-Freeze Alert & Optional Smart Water Shutoff (WaterDamageRepair.Now)
+  description: >
+    Alerts homeowners, landlords, and vacation-home caretakers when the National Weather
+    Service overnight low drops to or below your pipe-freeze threshold (default 20 F per
+    State Farm guidance, or your county's climate-adjusted threshold from the free
+    WaterDamageRepair.Now /api/v1/freeze-nights/<ZIP> REST sensor). Optionally closes a
+    smart water shutoff valve (Moen Flo, Phyn, YoLink, Zooz Titan, or any Home Assistant
+    valve/switch entity) when the property is vacant or away.
+    Interactive setup & emergency burst-pipe triage:
+    https://waterdamagerepair.now/tools/frozen-pipe-emergency?utm_source=home-assistant&utm_medium=referral&utm_campaign=winter-2027
+  domain: automation
+  source_url: https://github.com/founden-bot/us-water-damage-freeze-data/blob/main/blueprints/automation/pipe_freeze_alert.yaml
+  input:
+    overnight_low_sensor:
+      name: Tonight's forecast low sensor (F)
+      description: >
+        Numeric sensor providing tonight's forecast low temperature in Fahrenheit
+        (for example sensor.pipe_freeze_tonight_low_f from packages/pipe_freeze_monitor.yaml).
+      selector:
+        entity:
+          domain: sensor
+    freeze_threshold_f:
+      name: Hard-freeze alert threshold (F)
+      description: >
+        State Farm places uninsulated pipes at highest burst risk at or below 20 F.
+        Raise to 28 F for Southern or coastal homes with pipes in attics or exterior walls.
+      default: 20
+      selector:
+        number:
+          min: -20
+          max: 35
+          unit_of_measurement: "F"
+          mode: box
+    notify_service:
+      name: Mobile notification service
+      description: >
+        Your Home Assistant notify service name (for example notify.mobile_app_your_phone
+        or notify.notify).
+      default: notify.notify
+      selector:
+        text:
+    property_label:
+      name: Property name
+      description: Label shown in notifications (for example Main Home, Cabin, or 120 Oak St).
+      default: Home
+      selector:
+        text:
+    vacant_mode_entity:
+      name: Optional vacant / away mode helper
+      description: >
+        Optional input_boolean or binary_sensor that is ON when nobody is in the house.
+        If set along with a smart shutoff valve below, the blueprint only closes the main
+        water valve when this entity is ON.
+      default: {}
+      selector:
+        entity:
+          domain:
+            - input_boolean
+            - binary_sensor
+    smart_shutoff_valve:
+      name: Optional smart main water shutoff valve
+      description: >
+        Optional Home Assistant valve entity (Moen Flo, Phyn, YoLink Bulldog, Zooz Titan)
+        to close automatically during a hard freeze while the property is vacant.
+      default: {}
+      selector:
+        entity:
+          domain: valve
+    alert_hour:
+      name: Daily evening pre-freeze check time
+      description: Time of day to run a scheduled pre-freeze check in addition to live drops.
+      default: "17:30:00"
+      selector:
+        time:
+
+mode: single
+
+variables:
+  low_sensor: !input overnight_low_sensor
+  threshold_f: !input freeze_threshold_f
+  prop_label: !input property_label
+  vacant_entity: !input vacant_mode_entity
+  valve_entity: !input smart_shutoff_valve
+
+trigger:
+  - platform: numeric_state
+    entity_id: !input overnight_low_sensor
+    below: !input freeze_threshold_f
+  - platform: time
+    at: !input alert_hour
+
+condition:
+  - condition: template
+    value_template: >
+      {{ states(low_sensor) | is_number and (states(low_sensor) | float) <= (threshold_f | float) }}
+
+action:
+  - service: !input notify_service
+    data:
+      title: "Pipe-Freeze Alert: {{ prop_label }} ({{ states(low_sensor) }} F tonight)"
+      message: >
+        Tonight's NWS forecast low for {{ prop_label }} is {{ states(low_sensor) }} F
+        (threshold {{ threshold_f }} F). Open under-sink cabinet doors on exterior walls,
+        keep heat >= 55 F, disconnect outdoor hoses, and drip vulnerable faucets.
+        60-minute triage & local costs:
+        https://waterdamagerepair.now/tools/frozen-pipe-emergency?utm_source=home-assistant&utm_medium=referral&utm_campaign=winter-2027
+      data:
+        url: "https://waterdamagerepair.now/tools/frozen-pipe-emergency?utm_source=home-assistant&utm_medium=referral&utm_campaign=winter-2027"
+        clickAction: "https://waterdamagerepair.now/tools/frozen-pipe-emergency?utm_source=home-assistant&utm_medium=referral&utm_campaign=winter-2027"
+  - choose:
+      - conditions:
+          - condition: template
+            value_template: >
+              {{ valve_entity is string and valve_entity | length > 0 and
+                 vacant_entity is string and vacant_entity | length > 0 and
+                 is_state(vacant_entity, 'on') }}
+        sequence:
+          - service: valve.close_valve
+            target:
+              entity_id: !input smart_shutoff_valve
+          - service: !input notify_service
+            data:
+              title: "Water Valve Closed: {{ prop_label }}"
+              message: >
+                {{ prop_label }} is marked vacant/away and tonight's low is
+                {{ states(low_sensor) }} F. Closed {{ valve_entity }} to protect against
+                unattended burst pipes. Vacant-home checklist:
+                https://waterdamagerepair.now/empty-house?utm_source=home-assistant&utm_medium=referral&utm_campaign=winter-2027

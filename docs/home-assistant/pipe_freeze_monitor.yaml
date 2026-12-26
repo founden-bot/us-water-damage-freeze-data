@@ -1,0 +1,40 @@
+# WaterDamageRepair.Now Live 7-Night NWS Pipe-Freeze Monitor for Home Assistant
+# Free, stateless, no API key required: https://waterdamagerepair.now/api/v1/freeze-nights/<ZIP>
+# Replace 55401 with your 5-digit US ZIP code and place in config/packages/pipe_freeze_monitor.yaml.
+
+rest:
+  - resource: "https://waterdamagerepair.now/api/v1/freeze-nights/55401"
+    scan_interval: 10800
+    sensor:
+      - name: "Pipe Freeze Tonight Low F"
+        unique_id: wdr_pipe_freeze_tonight_low_f
+        unit_of_measurement: "F"
+        device_class: temperature
+        value_template: >
+          {% if value_json.nights is defined and value_json.nights | length > 0 %}
+            {{ value_json.nights[0].lowF }}
+          {% else %}
+            unknown
+          {% endif %}
+        json_attributes:
+          - zip
+          - county
+          - state
+          - line
+          - normals
+          - station
+          - nights
+          - alerts
+          - reason
+          - updated
+      - name: "Pipe Freeze County Threshold F"
+        unique_id: wdr_pipe_freeze_threshold_f
+        unit_of_measurement: "F"
+        value_template: "{{ value_json.line | default(20) }}"
+      - name: "Pipe Freeze Active NWS Alerts"
+        unique_id: wdr_pipe_freeze_active_alerts
+        value_template: "{{ value_json.alerts | default([]) | length }}"
+        json_attributes:
+          - alerts
+          - county
+          - state

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Home Assistant US Pipe-Freeze Alert Blueprint &amp; Smart Water Shutoff Configurator</title>
+  <meta name="description" content="Free Home Assistant blueprint and live 7-night NWS REST sensor for US homeowners, vacation homes, and property managers. Auto-alerts below 20 F and optionally closes smart water shutoff valves when vacant. No API key required." />
+  <link rel="canonical" href="https://waterdamagerepair.now/empty-house" />
+  <style>
+    :root { --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --border:#e2e8f0; --accent:#0b74b8; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.55; }
+    main { max-width:860px; margin:0 auto; padding:24px 16px 56px; }
+    h1 { font-size:1.75rem; line-height:1.25; margin:0 0 8px; }
+    h2 { font-size:1.15rem; margin:28px 0 8px; }
+    p { margin:0 0 12px; color:var(--muted); }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:10px; padding:18px; margin-top:16px; }
+    .row { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; }
+    label { display:block; font-size:0.85rem; font-weight:600; color:var(--ink); margin-bottom:4px; }
+    input, select { width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:8px; font-size:0.95rem; background:#fff; color:var(--ink); }
+    .btn { display:inline-flex; align-items:center; gap:8px; padding:10px 16px; border-radius:8px; background:var(--accent); color:#fff; font-weight:600; font-size:0.92rem; text-decoration:none; border:0; cursor:pointer; }
+    .btn-sec { background:#fff; color:var(--ink); border:1px solid var(--border); }
+    pre { background:#0f172a; color:#f8fafc; padding:14px; border-radius:8px; overflow-x:auto; font-size:0.82rem; line-height:1.5; margin:12px 0 0; }
+    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+    .links { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; margin-top:12px; }
+    .link-card { display:block; padding:12px; border:1px solid var(--border); border-radius:8px; text-decoration:none; color:var(--ink); background:#fff; }
+    .link-card strong { display:block; font-size:0.92rem; }
+    .link-card span { display:block; font-size:0.82rem; color:var(--muted); margin-top:3px; }
+    .meta { font-size:0.82rem; color:var(--muted); margin-top:28px; border-top:1px solid var(--border); padding-top:14px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p style="font-size:0.82rem;font-weight:600;text-transform:uppercase;letter-spacing:0.04em;color:var(--accent);">Open-Source Smart Home Freeze Protection · CC BY 4.0</p>
+    <h1>Home Assistant US Pipe-Freeze Alert &amp; Smart Water Shutoff Blueprint</h1>
+    <p>Monitor live 7-night National Weather Service overnight lows for any US ZIP code inside Home Assistant without an API key, alert your phone before pipes freeze, and optionally close a smart main water shutoff valve (Moen Flo, Phyn, YoLink, Zooz Titan) when the house or rental is vacant.</p>
+
+    <div class="card">
+      <h2 style="margin-top:0;">Step 1: One-Click Blueprint Import</h2>
+      <p>Click below to import the automation blueprint directly into your Home Assistant instance via My Home Assistant.</p>
+      <div class="actions">
+        <a class="btn" href="https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Ffounden-bot%2Fus-water-damage-freeze-data%2Fmain%2Fblueprints%2Fautomation%2Fpipe_freeze_alert.yaml">Import Blueprint into Home Assistant</a>
+        <a class="btn btn-sec" href="https://github.com/founden-bot/us-water-damage-freeze-data/blob/main/blueprints/automation/pipe_freeze_alert.yaml">View Blueprint YAML on GitHub</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2 style="margin-top:0;">Step 2: Generate Your ZIP Code REST Sensor Package</h2>
+      <p>Type your 5-digit US ZIP code (primary home, vacation cabin, or rental property) and copy the ready-to-paste Home Assistant package YAML. It polls <code>https://waterdamagerepair.now/api/v1/freeze-nights/&lt;ZIP&gt;</code> every 3 hours.</p>
+      <div class="row">
+        <div>
+          <label for="zip">5-Digit US ZIP Code</label>
+          <input id="zip" value="55401" maxlength="5" inputmode="numeric" />
+        </div>
+        <div>
+          <label for="prop">Property Label</label>
+          <input id="prop" value="Main Home" maxlength="40" />
+        </div>
+        <div>
+          <label for="scan">Refresh Interval</label>
+          <select id="scan">
+            <option value="10800" selected>Every 3 hours (recommended)</option>
+            <option value="21600">Every 6 hours</option>
+          </select>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" id="copyBtn" type="button">Copy YAML</button>
+        <button class="btn btn-sec" id="testBtn" type="button">Test Live NWS Forecast for This ZIP</button>
+      </div>
+      <p id="liveOut" style="margin-top:10px;font-size:0.88rem;color:var(--ink);"></p>
+      <pre id="yamlOut"></pre>
+    </div>
+
+    <h2>Homeowner &amp; Property Manager Winter Tools (WaterDamageRepair.Now)</h2>
+    <div class="links">
+      <a class="link-card" href="https://waterdamagerepair.now/smart-water-shutoff-valves?utm_source=home-assistant&amp;utm_medium=referral&amp;utm_campaign=winter-2027">
+        <strong>Smart Water Shutoff Valves Compared</strong>
+        <span>Moen Flo, Phyn Plus, YoLink Bulldog &amp; Zooz Titan specs and local installation costs.</span>
+      </a>
+      <a class="link-card" href="https://waterdamagerepair.now/insurance/water-shutoff-valve-discounts?utm_source=home-assistant&amp;utm_medium=referral&amp;utm_campaign=winter-2027">
+        <strong>16-Insurer Shutoff Valve Discounts</strong>
+        <span>Which US homeowners insurers discount automatic shutoff valves and what proof they require.</span>
+      </a>
+      <a class="link-card" href="https://waterdamagerepair.now/empty-house?utm_source=home-assistant&amp;utm_medium=referral&amp;utm_campaign=winter-2027">
+        <strong>Empty House &amp; Cabin Freeze Calendar</strong>
+        <span>Subscribe to cold nights in your calendar and generate a keyholder winter check sheet.</span>
+      </a>
+      <a class="link-card" href="https://waterdamagerepair.now/tools/frozen-pipe-emergency?utm_source=home-assistant&amp;utm_medium=referral&amp;utm_campaign=winter-2027">
+        <strong>60-Minute Frozen &amp; Burst Pipe Triage</strong>
+        <span>Local BEA repair costs, shutoff steps, drying equipment benchmarks, and state claim deadlines.</span>
+      </a>
+      <a class="link-card" href="https://waterdamagerepair.now/tools/water-heater-codes?utm_source=home-assistant&amp;utm_medium=referral&amp;utm_campaign=winter-2027">
+        <strong>Water Heater Blink &amp; Error Code Decoder</strong>
+        <span>Verify blink counts and tankless fault codes across 6 major US makers from official manuals.</span>
+      </a>
+      <a class="link-card" href="https://waterdamagerepair.now/home-warranty?utm_source=home-assistant&amp;utm_medium=referral&amp;utm_campaign=winter-2027">
+        <strong>9 US Home Warranty Contracts Compared</strong>
+        <span>Exact sample-contract dollar limits for water heaters, burst pipes, drains, and heating.</span>
+      </a>
+    </div>
+
+    <p class="meta">Published by <a href="https://waterdamagerepair.now/?utm_source=home-assistant&amp;utm_medium=referral&amp;utm_campaign=winter-2027">WaterDamageRepair.Now</a> (O-mega Enterprise, Inc.). Open-source YAML and climate dataset released under CC BY 4.0 using National Weather Service (api.weather.gov) and NOAA 1991-2020 climate normals.</p>
+  </main>
+  <script>
+    const zipEl = document.getElementById("zip");
+    const propEl = document.getElementById("prop");
+    const scanEl = document.getElementById("scan");
+    const yamlOut = document.getElementById("yamlOut");
+    const liveOut = document.getElementById("liveOut");
+
+    function slugify(s) {
+      return (s || "home").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "") || "home";
+    }
+    function renderYaml() {
+      const z = /^\d{5}$/.test(zipEl.value.trim()) ? zipEl.value.trim() : "55401";
+      const label = (propEl.value.trim() || "Main Home").replace(/"/g, "");
+      const id = slugify(label);
+      const scan = scanEl.value;
+      yamlOut.textContent = `# config/packages/pipe_freeze_${id}.yaml
+# Live 7-night NWS pipe-freeze monitor for ${label} (ZIP ${z})
+# Data API (CC BY 4.0, no key): https://waterdamagerepair.now/api/v1/freeze-nights/${z}
+
+rest:
+  - resource: "https://waterdamagerepair.now/api/v1/freeze-nights/${z}"
+    scan_interval: ${scan}
+    sensor:
+      - name: "${label} Pipe Freeze Tonight Low F"
+        unique_id: wdr_pipe_freeze_${id}_low_f
+        unit_of_measurement: "F"
+        device_class: temperature
+        value_template: >
+          {% if value_json.nights is defined and value_json.nights | length > 0 %}
+            {{ value_json.nights[0].lowF }}
+          {% else %}
+            unknown
+          {% endif %}
+        json_attributes:
+          - zip
+          - county
+          - state
+          - line
+          - normals
+          - station
+          - nights
+          - alerts
+          - reason
+          - updated
+      - name: "${label} Pipe Freeze Threshold F"
+        unique_id: wdr_pipe_freeze_${id}_threshold_f
+        unit_of_measurement: "F"
+        value_template: "{{ value_json.line | default(20) }}"
+      - name: "${label} Active NWS Freeze Alerts"
+        unique_id: wdr_pipe_freeze_${id}_alerts
+        value_template: "{{ value_json.alerts | default([]) | length }}"
+        json_attributes:
+          - alerts
+          - county
+          - state`;
+    }
+    zipEl.addEventListener("input", renderYaml);
+    propEl.addEventListener("input", renderYaml);
+    scanEl.addEventListener("change", renderYaml);
+    renderYaml();
+
+    document.getElementById("copyBtn").addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(yamlOut.textContent);
+        document.getElementById("copyBtn").textContent = "Copied YAML";
+        setTimeout(() => (document.getElementById("copyBtn").textContent = "Copy YAML"), 2500);
+      } catch {}
+    });
+
+    document.getElementById("testBtn").addEventListener("click", async () => {
+      const z = zipEl.value.trim();
+      if (!/^\d{5}$/.test(z)) { liveOut.textContent = "Enter a valid 5-digit US ZIP code first."; return; }
+      liveOut.textContent = "Fetching live NWS forecast for ZIP " + z + "...";
+      try {
+        const res = await fetch("https://waterdamagerepair.now/api/v1/freeze-nights/" + z);
+        const d = await res.json();
+        const tonight = d.nights && d.nights[0] ? d.nights[0].lowF + " F (" + d.nights[0].date + ")" : "n/a";
+        liveOut.textContent = (d.county || "ZIP " + z) + ", " + (d.state || "") + " — Tonight's forecast low: " + tonight + " | County threshold: " + d.line + " F | Active alerts: " + ((d.alerts || []).length) + ".";
+      } catch (e) {
+        liveOut.textContent = "Could not load live forecast right now.";
+      }
+    });
+  </script>
+</body>
+</html>

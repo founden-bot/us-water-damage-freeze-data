@@ -28,6 +28,19 @@ Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://
 - **AI Assistant Full Reference (`llms-full.txt`):** [waterdamagerepair.now/llms-full.txt](https://waterdamagerepair.now/llms-full.txt) ([short index](https://waterdamagerepair.now/llms.txt))
 - **Live Remote MCP Server v1.22.0 (JSON-RPC 2.0, 24 read-only tools):** `https://waterdamagerepair.now/api/mcp` ([server card](https://waterdamagerepair.now/.well-known/mcp/server-card.json))
 
+
+## Home Assistant One-Click Pipe-Freeze Blueprint & Smart Water Shutoff Automation
+
+Monitor live 7-night National Weather Service overnight lows for any US ZIP code inside **Home Assistant** without an API key, alert homeowners or caretakers before pipes freeze, and optionally close a smart main water shutoff valve (Moen Flo, Phyn, YoLink, Zooz Titan) when a home, cabin, or rental is vacant.
+
+[![Open your Home Assistant instance and show the blueprint import dialog with a specific blueprint pre-filled.](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fraw.githubusercontent.com%2Ffounden-bot%2Fus-water-damage-freeze-data%2Fmain%2Fblueprints%2Fautomation%2Fpipe_freeze_alert.yaml)
+
+- **Interactive ZIP YAML Configurator & Live NWS Test:** https://founden-bot.github.io/us-water-damage-freeze-data/home-assistant-pipe-freeze-alert.html
+- **Blueprint YAML:** [`blueprints/automation/pipe_freeze_alert.yaml`](blueprints/automation/pipe_freeze_alert.yaml)
+- **Live 7-Night REST Sensor Package:** [`docs/home-assistant/pipe_freeze_monitor.yaml`](docs/home-assistant/pipe_freeze_monitor.yaml)
+- **Smart Water Shutoff Valves & 16-Insurer Discounts:** https://waterdamagerepair.now/smart-water-shutoff-valves?utm_source=home-assistant&utm_medium=referral&utm_campaign=winter-2027
+- **Empty House & Cabin Freeze Calendar:** https://waterdamagerepair.now/empty-house?utm_source=home-assistant&utm_medium=referral&utm_campaign=winter-2027
+
 ## Files in this Repository
 
 1. `data/us-cities-hard-freeze-pipe-risk.csv` (2,808 rows): Every US city and town of 25,000+ residents, the largest town of 10,000+ in each other county, and every town of 10,000+ in US metros of 1,000,000+ (Census Vintage 2024) with NOAA NCEI 1991-2020 U.S. Climate Normals (average nights/year below 32F, 20F, 10F, and 0F; median first and last 20F hard-freeze dates), Census ACS 2020-2024 housing age and home value, and BEA 2024 Regional Price Parities (RPP) cost multipliers.
