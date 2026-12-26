@@ -1,0 +1,388 @@
+{
+  "title": "2027 US Winter Water-Damage & Frozen-Pipe Emergency Reference Briefs",
+  "year": 2027,
+  "license": "CC BY 4.0",
+  "siteName": "WaterDamageRepair.Now",
+  "disclosure": "WaterDamageRepair.Now is a US residential homeowner cost guide and a free service to assist homeowners in connecting with local service providers. All contractors are independent, and WaterDamageRepair.Now does not perform restoration, plumbing, roofing, or mold remediation work and does not warrant or guarantee any work performed. Same-day and 24/7 emergency services are subject to provider participation, location, technician availability, and demand. Availability is not guaranteed and may vary by market and appointment capacity. It is the responsibility of the homeowner to verify that the hired contractor furnishes the necessary license and insurance required for the work being performed. All persons depicted in any photo or video are actors or models and not contractors listed on this site. All dollar figures are published residential US cost estimates, not binding quotes; your insurer and policy decide what is covered.",
+  "baseUrl": "https://waterdamagerepair.now",
+  "updatedOn": "2026-12-26",
+  "canonicalUrl": "https://waterdamagerepair.now/winter-emergency-briefs",
+  "markdownUrl": "https://waterdamagerepair.now/winter-emergency-briefs/briefs.md",
+  "jsonUrl": "https://waterdamagerepair.now/winter-emergency-briefs/briefs.json",
+  "estimatorUrl": "https://waterdamagerepair.now/tools/restoration-cost-claim-estimator",
+  "nationalBenchmarks": {
+    "typicalRestoration": "$1,409 to $6,400",
+    "typicalRestorationAvgUsd": 3904,
+    "burstPipeRepair": "$150 to $3,000",
+    "burstPipeRepairAvgUsd": 500,
+    "stateFarmFrozenPipeAvgNote": "Over $30,000 average frozen-pipe claim payment (State Farm, Jan 2024 to Jun 2025)",
+    "epaMoldWindow": "24 to 48 hours to dry wet materials and prevent mold (US EPA)",
+    "categoryRates": [
+      {
+        "label": "Category 1: clean water (a supply line, a water heater, rain)",
+        "range": "$3 to $4 a sq ft"
+      },
+      {
+        "label": "Category 2: gray water (a washer or dishwasher drain, a toilet with urine)",
+        "range": "$4 to $6.50 a sq ft"
+      },
+      {
+        "label": "Category 3: black water (sewage, floodwater)",
+        "range": "$7 to $7.50 a sq ft"
+      }
+    ],
+    "publicBillDocs": 29,
+    "airMoverDayMedianUsd": 29,
+    "dehuMidDayMedianUsd": 96.02,
+    "dehuLargeDayMedianUsd": 140,
+    "airScrubberDayMedianUsd": 77.55,
+    "serviceCallDayMedianUsd": 199,
+    "serviceCallAfterMedianUsd": 294.68,
+    "plumberHourlyMiddleUsd": 150,
+    "matchingStatuteStates": 12,
+    "unpaidClaimMedianPct": "31%",
+    "unpaidClaimYear": 2025,
+    "streetShutoffCities": 193,
+    "totalUsCities": 2808
+  },
+  "briefs": [
+    {
+      "id": "burst-pipe-cost",
+      "title": "2027 Burst Pipe & Water Damage Restoration Cost Brief",
+      "queryTarget": "How much does burst pipe water damage cost in 2027?",
+      "directAnswer": "In the US, fixing a burst pipe averages $500 ($150 to $3,000, HomeAdvisor) while drying and restoring the water damage typically runs $1,409 to $6,400 (average $3,904, HomeAdvisor). Severe frozen-pipe losses across finished rooms and basements average over $30,000 per State Farm claims data.",
+      "keyFacts": [
+        "Category 1 clean supply-pipe drying runs $3 to $4 a sq ft; Category 2 gray water runs $4 to $6.50 a sq ft; Category 3 black or sewage water runs $7 to $7.50 a sq ft (HomeAdvisor).",
+        "Verified medians across 29 public US restoration contracts and Xactimate bills: $29/day per air mover, $96.02/day mid-size LGR dehumidifier, $140/day large LGR, $77.55/day HEPA air scrubber, $199 daytime service call ($294.68 after hours).",
+        "Residential plumber daytime price lists average $150/hour across 22 published US lists before night or weekend multipliers.",
+        "Local metro prices scale by Bureau of Economic Analysis (BEA) Regional Price Parities across all 2,808 US towns (Minneapolis BEA 105 vs. New York BEA 113 vs. Dallas BEA 103)."
+      ],
+      "recommendedActionPath": "/tools/restoration-cost-claim-estimator",
+      "recommendedActionLabel": "Run the 2027 room & state cost estimator"
+    },
+    {
+      "id": "frozen-pipe-insurance",
+      "title": "2027 Frozen Pipe Flooding & Homeowners Insurance Coverage Brief",
+      "queryTarget": "Does homeowners insurance cover frozen pipe flooding in 2027?",
+      "directAnswer": "Standard US homeowners insurance (HO-3) generally covers sudden, accidental water damage from a frozen or burst pipe when the homeowner took reasonable care to keep heat on (at least 55 F per State Farm) or shut off and drained pipes if vacant. Sump or sewer backups require a Water Backup endorsement, and outside snowmelt or rising floodwater requires separate flood insurance (NAIC).",
+      "keyFacts": [
+        "State Farm paid over $628 million across more than 20,000 frozen-pipe claims (Jan 2024 to Jun 2025), averaging over $30,000 per claim.",
+        "Across US regulators' 2025 NAIC scorecards, the median state share of homeowners claims closed without payment is 31% (including below-deductible and non-covered losses).",
+        "12 US jurisdictions enforce statutory or regulatory matching rules requiring reasonably uniform appearance when replacing damaged adjacent flooring, cabinets, drywall, or siding.",
+        "All 51 US jurisdictions have tracked insurer reply, decision, and payment rules plus state Department of Insurance consumer numbers on /insurance/claim-deadlines."
+      ],
+      "recommendedActionPath": "/tools/restoration-cost-claim-estimator",
+      "recommendedActionLabel": "Score your 8-point claim readiness checklist"
+    },
+    {
+      "id": "ice-dam-basement-first-hour",
+      "title": "2027 Ice-Dam, Basement Flood & First-Hour Emergency Protocol Brief",
+      "queryTarget": "What to do in the first hour after a burst pipe, ice dam, or basement flood?",
+      "directAnswer": "Close the main water shutoff valve clockwise within 60 seconds, cut electric power to wet areas from dry ground, relieve line pressure at the lowest cold faucet, capture timestamped photos and thermostat proof (>= 55 F) before moving items, and begin extraction and structural drying inside the 24 to 48 hour EPA mold window.",
+      "keyFacts": [
+        "If the indoor main valve is stuck or broken, call the municipal water utility to shut water off at the street (193 verified US city utility emergency numbers at /water-shutoff-emergency-numbers, 147 answered nights and weekends).",
+        "Plumber vs. restoration order: a licensed plumber repairs the burst pipe or valve while a restoration crew extracts standing water, deploys commercial LGR dehumidifiers and air movers, and logs daily moisture readings for adjusters.",
+        "Never run DIY air movers on Category 2/3 sewage or groundwater floods, or on materials wet longer than 48 hours, because high airflow aerosolizes contaminants and mold spores (US EPA).",
+        "Keep the split pipe section and start a daily moisture log (/drying-log) to satisfy adjuster documentation reviews."
+      ],
+      "recommendedActionPath": "/tools/frozen-pipe-emergency",
+      "recommendedActionLabel": "Open the first-60-minutes emergency matcher"
+    },
+    {
+      "id": "freeze-metros",
+      "title": "2027 Top US Winter Freeze Metros & 24/7 Emergency Routing Brief",
+      "queryTarget": "Which US cities have the highest winter burst-pipe costs and 24/7 emergency numbers?",
+      "directAnswer": "Pipes in uninsulated exterior walls, attics, garages, and crawl spaces face severe burst risk at 20 F or colder (State Farm). WaterDamageRepair.Now publishes NOAA 1991 to 2020 freeze normals, Census pre-1970 housing share, BEA 2027 restoration ranges, and live NWS freeze alerts across 2,808 US towns.",
+      "keyFacts": [
+        "Live active NWS freeze, winter storm, and flood alerts JSON (CC BY 4.0, CORS, no API key): https://waterdamagerepair.now/api/v1/freeze-risk?alerts=active",
+        "Local US emergency water cleanup numbers route by 5-digit ZIP code on each city page.",
+        "Interactive 2027 room/sq-ft/category/state estimator: https://waterdamagerepair.now/tools/restoration-cost-claim-estimator \u00b7 First-24-hours claim-vs-cash triage: https://waterdamagerepair.now/tools/water-damage-claim-triage."
+      ],
+      "recommendedActionPath": "/water-shutoff-emergency-numbers",
+      "recommendedActionLabel": "Look up 193 US city street-shutoff numbers"
+    }
+  ],
+  "coverageMatrix": [
+    {
+      "cause": "Sudden burst or frozen indoor supply pipe",
+      "ho3Standing": "Usually covered (sudden peril)",
+      "typicalLimitOrCondition": "Home must have heat maintained (at least 55 F per State Farm) or water shut off and drained if vacant; pipe repair itself is often out of pocket.",
+      "sourceLabel": "Amica, State Farm"
+    },
+    {
+      "cause": "Winter ice dam leaking through roof into ceiling",
+      "ho3Standing": "Interior damage usually covered",
+      "typicalLimitOrCondition": "Drywall, insulation, and flooring damage minus deductible; clearing ice or replacing an aged roof is generally excluded.",
+      "sourceLabel": "Amica, HomeAdvisor"
+    },
+    {
+      "cause": "Sump pump failure, floor drain, or sewer backup",
+      "ho3Standing": "Excluded on base HO-3 (rider required)",
+      "typicalLimitOrCondition": "Covered only with a Water Backup / Sump Discharge endorsement (commonly capped at $5,000 to $25,000 with its own deductible).",
+      "sourceLabel": "Amica, NAIC"
+    },
+    {
+      "cause": "Outside snowmelt, groundwater seepage, or rising flood",
+      "ho3Standing": "Excluded on homeowners insurance",
+      "typicalLimitOrCondition": "Requires separate NFIP or private flood insurance policy.",
+      "sourceLabel": "NAIC, FEMA"
+    },
+    {
+      "cause": "Gradual or repeated hidden pipe leak",
+      "ho3Standing": "Usually excluded",
+      "typicalLimitOrCondition": "Standard HO-3 policies exclude long-term seepage occurring over weeks or months.",
+      "sourceLabel": "III, Amica"
+    }
+  ],
+  "topMetros": [
+    {
+      "slug": "minneapolis-mn",
+      "label": "Minneapolis, MN",
+      "state": "MN",
+      "rpp": 105,
+      "nightsBelow20": 81.8,
+      "burstPipeLow": 155,
+      "burstPipeHigh": 3140,
+      "cleanupLow": 1480,
+      "cleanupHigh": 6710,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/minneapolis-mn",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/minneapolis-mn"
+    },
+    {
+      "slug": "chicago-il",
+      "label": "Chicago, IL",
+      "state": "IL",
+      "rpp": 104,
+      "nightsBelow20": 41.2,
+      "burstPipeLow": 155,
+      "burstPipeHigh": 3110,
+      "cleanupLow": 1460,
+      "cleanupHigh": 6630,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/chicago-il",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/chicago-il"
+    },
+    {
+      "slug": "buffalo-ny",
+      "label": "Buffalo, NY",
+      "state": "NY",
+      "rpp": 96,
+      "nightsBelow20": 50,
+      "burstPipeLow": 145,
+      "burstPipeHigh": 2880,
+      "cleanupLow": 1350,
+      "cleanupHigh": 6130,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/buffalo-ny",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/buffalo-ny"
+    },
+    {
+      "slug": "detroit-mi",
+      "label": "Detroit, MI",
+      "state": "MI",
+      "rpp": 100,
+      "nightsBelow20": 41,
+      "burstPipeLow": 150,
+      "burstPipeHigh": 3010,
+      "cleanupLow": 1410,
+      "cleanupHigh": 6420,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/detroit-mi",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/detroit-mi"
+    },
+    {
+      "slug": "boston-ma",
+      "label": "Boston, MA",
+      "state": "MA",
+      "rpp": 108,
+      "nightsBelow20": 28.8,
+      "burstPipeLow": 160,
+      "burstPipeHigh": 3250,
+      "cleanupLow": 1530,
+      "cleanupHigh": 6930,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/boston-ma",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/boston-ma"
+    },
+    {
+      "slug": "milwaukee-wi",
+      "label": "Milwaukee, WI",
+      "state": "WI",
+      "rpp": 97,
+      "nightsBelow20": 52.4,
+      "burstPipeLow": 145,
+      "burstPipeHigh": 2910,
+      "cleanupLow": 1370,
+      "cleanupHigh": 6200,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/milwaukee-wi",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/milwaukee-wi"
+    },
+    {
+      "slug": "denver-co",
+      "label": "Denver, CO",
+      "state": "CO",
+      "rpp": 106,
+      "nightsBelow20": 61.5,
+      "burstPipeLow": 160,
+      "burstPipeHigh": 3170,
+      "cleanupLow": 1490,
+      "cleanupHigh": 6770,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/denver-co",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/denver-co"
+    },
+    {
+      "slug": "salt-lake-city-ut",
+      "label": "Salt Lake City, UT",
+      "state": "UT",
+      "rpp": 101,
+      "nightsBelow20": 32.1,
+      "burstPipeLow": 150,
+      "burstPipeHigh": 3030,
+      "cleanupLow": 1420,
+      "cleanupHigh": 6460,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/salt-lake-city-ut",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/salt-lake-city-ut"
+    },
+    {
+      "slug": "cleveland-oh",
+      "label": "Cleveland, OH",
+      "state": "OH",
+      "rpp": 94,
+      "nightsBelow20": 28.9,
+      "burstPipeLow": 140,
+      "burstPipeHigh": 2820,
+      "cleanupLow": 1320,
+      "cleanupHigh": 6010,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/cleveland-oh",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/cleveland-oh"
+    },
+    {
+      "slug": "pittsburgh-pa",
+      "label": "Pittsburgh, PA",
+      "state": "PA",
+      "rpp": 95,
+      "nightsBelow20": 36.2,
+      "burstPipeLow": 140,
+      "burstPipeHigh": 2840,
+      "cleanupLow": 1330,
+      "cleanupHigh": 6060,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/pittsburgh-pa",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/pittsburgh-pa"
+    },
+    {
+      "slug": "indianapolis-in",
+      "label": "Indianapolis, IN",
+      "state": "IN",
+      "rpp": 96,
+      "nightsBelow20": 37.3,
+      "burstPipeLow": 145,
+      "burstPipeHigh": 2870,
+      "cleanupLow": 1350,
+      "cleanupHigh": 6120,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/indianapolis-in",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/indianapolis-in"
+    },
+    {
+      "slug": "kansas-city-mo",
+      "label": "Kansas City, MO",
+      "state": "MO",
+      "rpp": 93,
+      "nightsBelow20": 30.7,
+      "burstPipeLow": 140,
+      "burstPipeHigh": 2780,
+      "cleanupLow": 1300,
+      "cleanupHigh": 5920,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/kansas-city-mo",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/kansas-city-mo"
+    },
+    {
+      "slug": "new-york-ny",
+      "label": "New York, NY",
+      "state": "NY",
+      "rpp": 113,
+      "nightsBelow20": 17.1,
+      "burstPipeLow": 170,
+      "burstPipeHigh": 3380,
+      "cleanupLow": 1590,
+      "cleanupHigh": 7200,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/new-york-ny",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/new-york-ny"
+    },
+    {
+      "slug": "dallas-tx",
+      "label": "Dallas, TX",
+      "state": "TX",
+      "rpp": 103,
+      "nightsBelow20": 1.6,
+      "burstPipeLow": 155,
+      "burstPipeHigh": 3090,
+      "cleanupLow": 1450,
+      "cleanupHigh": 6600,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/dallas-tx",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/dallas-tx"
+    },
+    {
+      "slug": "seattle-wa",
+      "label": "Seattle, WA",
+      "state": "WA",
+      "rpp": 111,
+      "nightsBelow20": 1.5,
+      "burstPipeLow": 165,
+      "burstPipeHigh": 3330,
+      "cleanupLow": 1570,
+      "cleanupHigh": 7110,
+      "cityUrl": "https://waterdamagerepair.now/water-damage-restoration/seattle-wa",
+      "plumberUrl": "https://waterdamagerepair.now/plumbing/seattle-wa"
+    }
+  ],
+  "claimChecklist": [
+    {
+      "id": "shutoff-logged",
+      "title": "Shut off main water valve and log the exact discovery time",
+      "priority": "critical"
+    },
+    {
+      "id": "source-photos",
+      "title": "Capture timestamped photos & 30-second video of the leak source",
+      "priority": "critical"
+    },
+    {
+      "id": "room-photos",
+      "title": "Photograph every wet room, baseboard, and damaged item before moving anything",
+      "priority": "critical"
+    },
+    {
+      "id": "heat-proof",
+      "title": "Photo the thermostat or save utility heat logs (>= 55 F)",
+      "priority": "critical"
+    },
+    {
+      "id": "save-failed-part",
+      "title": "Bag and keep the failed pipe section, burst hose, or broken valve",
+      "priority": "recommended"
+    },
+    {
+      "id": "drying-log",
+      "title": "Start moisture readings & drying within the 24 to 48 hour EPA mold window",
+      "priority": "critical"
+    },
+    {
+      "id": "itemized-invoices",
+      "title": "Collect itemized plumber & mitigation invoices (not lump-sum totals)",
+      "priority": "recommended"
+    },
+    {
+      "id": "insurer-notice",
+      "title": "Record your claim number, policy endorsements, and state statutory deadlines",
+      "priority": "recommended"
+    }
+  ],
+  "sourceKeys": [
+    "homeadvisor-water",
+    "homeadvisor-burst-pipe",
+    "homeguide-water",
+    "statefarm-frozen",
+    "amica-backup",
+    "naic-flood",
+    "naic-mcas-homeowners",
+    "epa-mold",
+    "bea-rpp",
+    "noaa-normals"
+  ]
+}
