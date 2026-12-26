@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "now.waterdamagerepair/freeze-cost-mcp",
-  "description": "2027 US water damage cost & claim estimator, winter briefs, utility shutoffs & 2,808-city MCP.",
-  "version": "1.20.0",
-  "websiteUrl": "https://waterdamagerepair.now/tools/restoration-cost-claim-estimator",
+  "description": "Live NWS freeze dispatch, 24-metro shutoff playbooks, 2027 cost/claim estimator & 2,808-city MCP.",
+  "version": "1.21.0",
+  "websiteUrl": "https://waterdamagerepair.now/freeze-dispatch",
   "repository": {
     "url": "https://github.com/founden-bot/us-water-damage-freeze-data",
     "source": "github"
