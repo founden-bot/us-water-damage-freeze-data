@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "now.waterdamagerepair/freeze-cost-mcp",
-  "description": "US burst-pipe & water-damage costs, 193-city shutoff numbers, claim triage & 2,808-city freeze MCP.",
-  "version": "1.22.0",
-  "websiteUrl": "https://waterdamagerepair.now/tools/frozen-pipe-emergency",
+  "description": "Live NWS freeze alerts, US burst-pipe costs, 193-city shutoffs, STR/landlord SOP & 2,808-city MCP.",
+  "version": "1.23.0",
+  "websiteUrl": "https://waterdamagerepair.now/weather-alerts",
   "repository": {
     "url": "https://github.com/founden-bot/us-water-damage-freeze-data",
     "source": "github"
