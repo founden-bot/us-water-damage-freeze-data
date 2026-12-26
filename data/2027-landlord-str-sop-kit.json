@@ -1,0 +1,70 @@
+{
+  "title": "2027 US Landlord, Property Manager & Short-Term Rental (Airbnb/Vrbo) Burst-Pipe & Insurance-Claim SOP Kit",
+  "license": "CC BY 4.0",
+  "publishedOn": "2026-12-26",
+  "canonicalUrl": "https://waterdamagerepair.now/tools/landlord-freeze-plan",
+  "liveAlertsHub": "https://waterdamagerepair.now/weather-alerts",
+  "helplineApi": "https://waterdamagerepair.now/api/v1/emergency-helpline",
+  "mcpServer": "https://waterdamagerepair.now/api/mcp",
+  "mcpVersion": "1.23.0",
+  "sources": [
+    "NOAA NCEI U.S. Climate Normals (1991-2020)",
+    "National Weather Service Active Alerts API (api.weather.gov)",
+    "Bureau of Economic Analysis (BEA) 2024 Regional Price Parities",
+    "State Farm Frozen-Pipe Prevention & Claim Benchmarks",
+    "Insurance Information Institute Water & Freezing Claim Benchmarks",
+    "US EPA 24 to 48 Hour Mold Drying Guidance",
+    "50-State + DC Insurance Claim Deadlines & Matching Laws"
+  ],
+  "claimEvidenceSopSteps": [
+    {
+      "step": 1,
+      "phase": "Minutes 0 to 5",
+      "title": "Shut off water and document active flow",
+      "action": "Close the main shutoff valve clockwise, switch off wet-room breakers from dry ground, and record a 15-second video showing where water originated before wiping floors.",
+      "evidenceToKeep": "Timestamped video of leak origin, standing-water depth, and shutoff valve position."
+    },
+    {
+      "step": 2,
+      "phase": "Minutes 5 to 15",
+      "title": "Prove reasonable winter heat was maintained",
+      "action": "Photograph the wall thermostat display and export smart-thermostat temperature history, recent utility bills, or fuel receipts confirming heat stayed at 55F or higher.",
+      "evidenceToKeep": "Thermostat photo, 7-day smart-thermostat log, and utility/HVAC service records."
+    },
+    {
+      "step": 3,
+      "phase": "Minutes 15 to 30",
+      "title": "Preserve the failed pipe or valve part",
+      "action": "Take close-up and wide-angle photos of the split pipe, burst hose bib, or ruptured water heater, and ask the licensed plumber to bag the failed part rather than discarding it.",
+      "evidenceToKeep": "Clear origin photos, bagged split section, and written plumber cause-of-loss report."
+    },
+    {
+      "step": 4,
+      "phase": "Hours 1 to 6",
+      "title": "Log room-by-room moisture & start drying inside 24 to 48 hours",
+      "action": "Use a pinless moisture meter and thermo-hygrometer to log baseline wall, baseboard, and subfloor moisture, and run commercial LGR dehumidifiers and air movers to stop mold (US EPA).",
+      "evidenceToKeep": "Daily moisture and relative-humidity drying log (IICRC S500 format) plus equipment placement photos."
+    },
+    {
+      "step": 5,
+      "phase": "Hours 6 to 24",
+      "title": "Separate source repair from emergency water mitigation",
+      "action": "Keep the licensed plumber pipe-repair invoice separate from water extraction, tear-out, and structural drying bills.",
+      "evidenceToKeep": "Itemized plumber invoice, itemized drying/equipment daily schedule, and before/after room photos."
+    },
+    {
+      "step": 6,
+      "phase": "Days 1 to 14",
+      "title": "Track state statutory claim deadlines & matching rules",
+      "action": "Track claim acknowledgment, decision, and payment timelines against state law and verify undamaged-material matching requirements.",
+      "evidenceToKeep": "Claim number, adjuster email trail, and state Department of Insurance consumer line."
+    },
+    {
+      "step": 7,
+      "phase": "Days 1 to 7",
+      "title": "Short-term rental guest safety, turnover logs & lost bookings",
+      "action": "Export recent cleaner checkout timestamps, guest communication logs, confirmed booking cancellations, and verify whether commercial STR or dwelling-fire coverage applies.",
+      "evidenceToKeep": "Booking calendar export, cleaner turnover checklist, and guest rebooking/refund ledger."
+    }
+  ]
+}
