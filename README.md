@@ -2,6 +2,14 @@
 
 Open **CC BY 4.0** public dataset maintained by [WaterDamageRepair.Now](https://waterdamagerepair.now/), combining federal climate normals, housing age, regional price levels, and flood insurance payout records across the United States.
 
+## 2027 US Burst-Pipe, Frozen-Pipe & Water-Mitigation Cost Benchmarks (v2027.4)
+
+- **Full 2,808-City 2027 Cost Index & Live Local Dispatch:** [waterdamagerepair.now/water-damage-freeze-cost-index-2027](https://waterdamagerepair.now/water-damage-freeze-cost-index-2027) ([Local Pipe-Repair & Water-Cleanup Help](https://waterdamagerepair.now/water-damage-freeze-cost-index-2027#help))
+- **GitHub Reference & Pages Mirror (Dataset + FAQ JSON-LD):** [2027-BURST-PIPE-WATER-MITIGATION-BENCHMARKS.md](2027-BURST-PIPE-WATER-MITIGATION-BENCHMARKS.md) | [GitHub Pages HTML](https://founden-bot.github.io/us-water-damage-freeze-data/2027-guides/burst-pipe-water-mitigation-cost-index-2027.html)
+- **Machine-Readable Data (CC BY 4.0):** [data/us-water-damage-freeze-cost-index-2027.csv](data/us-water-damage-freeze-cost-index-2027.csv) · [data/us-water-damage-freeze-cost-index-2027.json](data/us-water-damage-freeze-cost-index-2027.json) · **Zenodo Permanent DOI:** [10.5281/zenodo.25887281](https://zenodo.org/records/25887281)
+- **Key 2027 Findings:** 1,331 of 2,808 US cities & towns average ≥10 January nights ≤20°F (NOAA 1991–2020). Burst-pipe plumbing repair runs **$200–$3,000** nationally (+$100–$300 emergency visit), while water damage restoration is billed separately at **$1,409–$6,400** ($3–$4/sq ft clean-water drying).
+
+
 - **January 2027 Winter-Freeze Burst-Pipe Cost & Insurance-Claim Checklist (Homeowners, Landlords & Property Managers):** [2027-JAN-WINTER-FREEZE-CHECKLIST.md](2027-JAN-WINTER-FREEZE-CHECKLIST.md) | [30-Second Emergency Guide](https://waterdamagerepair.now/tools/frozen-pipe-emergency) ([brief.md](https://waterdamagerepair.now/tools/frozen-pipe-emergency/brief.md)) | [2027 Freeze Cost Index (2,808 cities)](https://waterdamagerepair.now/water-damage-freeze-cost-index-2027) | [100-City Water Bill Leak Adjustments](https://waterdamagerepair.now/water-bill-leak-adjustment) ([brief.md](https://waterdamagerepair.now/water-bill-leak-adjustment/brief.md))
 - **Will My Pipes Freeze Tonight? Interactive ZIP Code Check:** [GitHub Pages](https://founden-bot.github.io/us-water-damage-freeze-data/will-my-pipes-freeze-tonight.html) | [Hugging Face Space](https://huggingface.co/spaces/waterdamagerepair/will-my-pipes-freeze-tonight)
 - **Burst Pipe Water Damage Cost & Drying Calculator (50 States + DC):** [GitHub Pages](https://founden-bot.github.io/us-water-damage-freeze-data/burst-pipe-water-damage-cost.html) | [Hugging Face Space](https://huggingface.co/spaces/waterdamagerepair/burst-pipe-water-damage-cost)
